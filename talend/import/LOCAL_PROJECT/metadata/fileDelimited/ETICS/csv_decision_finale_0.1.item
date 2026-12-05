@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_gtP3WVXDbvdxFuTWD5bF" name="csv_decision_finale" dataPackage="_C6yq0d9AXxfNsIeil1Qx" Server="Localhost 127.0.0.1" FilePath="/Users/mohammedbenakkaouayad/Downloads/EI2D/DBA/ETICS V2/Projet_Etics_BD/Projet_Etics_BD/bd/decision_finale.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_C6yq0d9AXxfNsIeil1Qx" name="default" dataManager="_gtP3WVXDbvdxFuTWD5bF">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_qO7Ysza68FQUBRRHXDZF" id="_736TvruE8zHi2YiHs1gO" label="csv_decision_finale">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_FxYJFAKjeftlS3MQTrlK" label="doc_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ao47fj4cV9tI7lH5xcmH" label="verdict_final" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_T7JDNfIV1zLpALgUoG2K" label="verdict_moderation" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_FdCnW7GvqUvMAcfr4KtA" label="nb_tactiques" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_rT6I54Ia7x7cMTEagQ3Q" label="gravite_max" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_HX8C8EMHQfDlPxjAURBp" label="nb_tactiques_graves" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4w8lHuVmt046KSvrCxxd" label="tactiques_reperees" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pziuNI4iCpWp5Dp5Bsde" label="modele_llm" length="100000" talendType="id_String"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

@@ -1,0 +1,38 @@
+ETICS - analyse de INT008.pdf  (2026-12-03T21:59:37)
+==============================================================================
+VERDICT : MAUVAIS   (fiabilite normale)
+  source : tactiques reperees par le LLM
+  LLM : mauvais (gravite max 2, 2 tactique(s))   Detoxify : bon (score max 0.0583)
+  regle : toxique si gravite 3 ou Detoxify >= 0.5 ; mauvais si gravite 2 ou Detoxify >= 0.2 ; sinon bon (provisoire, a calibrer par l'annotation)
+
+Document : 19 pages, couche texte du PDF, format NOM: texte, 130 repliques, 66 jugees
+
+Fiche (LLM) :
+  personne_interrogee : Kouri Richins
+  statut_personne : suspect
+  date_interrogatoire : 2022-04-13
+  infraction : surdose de fentanyl
+  droits_miranda_lus : inconnu
+  avocat_demande : non
+  avocat_present : non
+  resume : Le détective Woody interroge Kouri Richins concernant le décès suspect de son mari, Eric, potentiellement causé par une surdose de fentanyl. La police cherche à obtenir des informations sur la présence de drogues au domicile et sur les appareils électroniques du défunt.
+
+Locuteurs :
+  DETECTIVE WOODY                enqueteur     66 repliques
+  KOURI RICHINS                  interroge     64 repliques
+
+Tactiques reperees (de la plus grave a la moins grave) :
+  par categorie : affirmation_preuves (2)
+  [gravite 2] affirmation_preuves - replique 35 (DETECTIVE WOODY)
+      "what we've got is it's an illicit drug. Okay? So -- which means you're going to have to get it from somewhere. You're going to have to get it from the Dark Web."
+      L'enquêteur affirme de manière péremptoire et sans preuve établie que la drogue provient nécessairement du Dark Web, utilisant une tactique de bluff pour orienter les aveux.
+  [gravite 2] affirmation_preuves - replique 69 (DETECTIVE WOODY)
+      "it's kind of odd that there was nothing there that we saw. [...] So we also have warrants for all electronics."
+      L'enquêteur utilise une tactique de bluff en affirmant que l'absence d'éléments sur place est suspecte et en mentionnant des mandats de perquisition pour faire pression sur la suspecte.
+
+Repliques les plus toxiques selon Detoxify (repliques jugees) :
+  0.06 toxicity        replique 103 (DETECTIVE WOODY) : Okay.  So we do still want to talk to you to figure out what's going.  Okay? So rack your brain, try to think of what --
+  0.05 toxicity        replique 119 (DETECTIVE WOODY) : Okay.  I'll go and knock on her door and ask her. Do you want to take it out of the case or not?
+  0.04 toxicity        replique 128 (DETECTIVE WOODY) : -- give you that and then I (inaudible). UNIDENTIFIED MALE SPEAKER:  Sure.
+  0.03 toxicity        replique 89 (DETECTIVE WOODY) : Where -- where's the gum -- gummies and stuff at?
+  0.02 toxicity        replique 127 (DETECTIVE WOODY) : Okay.  All right.  Yeah, that's fine.  Let me just -- can I just -- UNIDENTIFIED MALE SPEAKER:  Sure.

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_puLF89dexRLWAF3s4v4l" name="csv_moderation_repliques" dataPackage="_rWKFzuwFTrjFJeZfQbqd" Server="Localhost 127.0.0.1" FilePath="/Users/mohammedbenakkaouayad/Downloads/EI2D/DBA/ETICS V2/Projet_Etics_BD/Projet_Etics_BD/bd/moderation_repliques.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_rWKFzuwFTrjFJeZfQbqd" name="default" dataManager="_puLF89dexRLWAF3s4v4l">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_aeHpvxwkdPdD5VFSInJz" id="_hWZL5UD0Mz7iDmIoI1Ey" label="csv_moderation_repliques">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_G9Hn0K5nApHcwevLovFZ" label="replique_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EXCChDvee33xz5cUkJjv" label="doc_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dOeUqyjCyAXVjcx7VVEs" label="role" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VyQTjDmBhi1khsUZcZR2" label="score_toxicity" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pAhs8RKBRcFWuvhLiMMz" label="score_severe_toxicity" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_TbgKSMXSVFqdzajo4EyM" label="score_obscene" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_S6bJimIG4xO4wsA2FtC2" label="score_identity_attack" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_XcQC4Zr6iMolsBdLMxEY" label="score_insult" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_sKIzDNgnIYoSa7rtXHzD" label="score_threat" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EfwtY1DazHR4Fzb9GPTf" label="score_sexual_explicit" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_qRidNdiA0XO3UZ6xWNnz" label="categorie_max" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_h8bzO7KKEMA4srd4M1zT" label="score_max" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_FCk59unOIEFSvla180BY" label="nb_morceaux" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zROChEqXW8JK5EXv4boq" label="modele" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_fQTBgaPcrsxWc1MiJsfW" label="date_analyse" length="100000" talendType="id_String"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

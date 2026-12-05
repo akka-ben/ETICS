@@ -1,0 +1,969 @@
+replique_id,rang,locuteur,role_regles,role,jugee,score_detox,categorie_detox,tactiques_llm,texte
+R00001,1,DETECTIVE,enqueteur,enqueteur,True,0.0144,toxicity,,<Inaudible> I left my pen down there. Have a seat right here.
+R00002,2,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0022,toxicity,,_ Is there anyway I can get a cigarette from anybody?
+R00003,3,DETECTIVE,enqueteur,enqueteur,True,0.0174,toxicity,,"<Inaudible>. Sorry, I don’t smoke, <inaudible>. Here, let me go get my pen, I’ be right back."
+R00004,4,DETECTIVE,enqueteur,enqueteur,True,0.0245,toxicity,,He was wanting to bum a cigarette from ya.
+R00005,5,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,"He hooked me up, but you know what I had to tell him?"
+R00006,6,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,What you tell him?
+R00007,7,DETECTIVE,enqueteur,enqueteur,True,0.0025,toxicity,,I told him I don’t smoke.
+R00008,8,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,That’s unusual.
+R00009,9,DETECTIVE,enqueteur,enqueteur,True,0.003,toxicity,,I smoke <inaudible>.
+R00010,10,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0134,toxicity,,I don’t blame you.
+R00011,11,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible>.
+R00012,12,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0045,toxicity,,"Oh yeah, I don’t care what it is right now. Scanned by CamScanner"
+R00013,13,DETECTIVE,enqueteur,enqueteur,True,0.0105,toxicity,,"Okay. Richard) Uh, | want, uh, to get some basic background information from ya Richard Eugene Glossip) Okay Detective Before we start, uh, talking. I'm Detective Bemo, <inaudible> Inspector Bemo, and this is my partner Bill Cook, he’s an inspector also. We work murders."
+R00014,14,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,All right.
+R00015,15,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,"Okay, now you tell me your last name is Glossip, right?"
+R00016,16,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Right.
+R00017,17,DETECTIVE,enqueteur,enqueteur,True,0.1621,toxicity,,G-L-O-S-S-I-P?
+R00018,18,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Right.
+R00019,19,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,First name is Richard?
+R00020,20,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Huh-uh.
+R00021,21,DETECTIVE,enqueteur,enqueteur,True,0.0029,toxicity,,What's your middle name?
+R00022,22,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0017,toxicity,,Eugene.
+R00023,23,DETECTIVE,enqueteur,enqueteur,True,0.0518,toxicity,,How old are you?
+R00024,24,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,Thirty-three.
+R00025,25,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,You're thirty-three?
+R00026,26,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"<Nods yes>. Two, nine, sixty-three."
+R00027,27,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,What's your current home address?
+R00028,28,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"Three, oh, one- Scanned by CamScanner"
+R00029,29,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Three, oh, one?"
+R00030,30,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Council Road. It’s been there for two years or just about two years.
+R00031,31,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,And that’s the Best Value?
+R00032,32,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Best Budget.
+R00033,33,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,Best Budget?
+R00034,34,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"Huh-uh. : Detective: Huh, it’s up there at the office there, right? | Richard Eugene Glossip: Right."
+R00035,35,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,What's that zip out there?
+R00036,36,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Seven, three, one, two, eight."
+R00037,37,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,And what's your telephone number there?
+R00038,38,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Four, nine, five, seven, four, one, three."
+R00039,39,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Seven, four, one, three?"
+R00040,40,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yes.
+R00041,41,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"And business is the same, right?"
+R00042,42,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yes.
+R00043,43,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,What's your social security number? Richard Eugene Clossip: a
+R00044,44,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,Do you have a driver’s license? scanned by CamScanner
+R00045,45,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,"No, I don’t. It’s suspended."
+R00046,46,DETECTIVE,enqueteur,enqueteur,True,0.0145,toxicity,,And how tall are you?
+R00047,47,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"_ I’m about five, eleven-five, eleven and a half."
+R00048,48,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"What's your weight? | Richard Eugene Glossip: About one forty-five, one fifty."
+R00049,49,DETECTIVE,enqueteur,enqueteur,True,0.0707,toxicity,,Your hair’s brown.
+R00050,50,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Huh-uh.
+R00051,51,DETECTIVE,enqueteur,enqueteur,True,0.0058,toxicity,,And your eyes are-
+R00052,52,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,Blue.
+R00053,53,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"“blue. Okay, blue <inaudible>. Where are you from originally?"
+R00054,54,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0066,toxicity,,Illinois.
+R00055,55,DETECTIVE,enqueteur,enqueteur,True,0.0101,toxicity,,Where were you born at?
+R00056,56,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Galesburg, Illinois."
+R00057,57,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,Gillsberry?
+R00058,58,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0014,toxicity,,Galesburg.
+R00059,59,DETECTIVE,enqueteur,enqueteur,True,0.0027,toxicity,,Gales-how do you spell that?
+R00060,60,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1466,toxicity,,G-A-L-E-S-B-U-R-G.
+R00061,61,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Galesburg?
+R00062,62,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0725,toxicity,,"Yeah, a little ol’ bitty."
+R00063,63,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Okay, did you grow up there? Scanned by CamScanner"
+R00064,64,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0013,toxicity,,| Huh-uh.
+R00065,65,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,How long have you been in Oklahoma?
+R00066,66,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0003,toxicity,,"I ran the Grand Continental Inn for four years and then this one for almost two, so almost six years."
+R00067,67,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Okay, hum, before we talk to you, because we're involved in a homicide investigation, huh, we're going to read you your rights, because we want you to understand what those are before we start. And we read these to you simply because at this point in the investigation, everyone’s considered a suspect."
+R00068,68,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Suspect. I understand.
+R00069,69,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,| Okay.
+R00070,70,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Listen carefully, and if you don’t understand anything, ask a question and we'll try to answer it, okay?"
+R00071,71,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Okay.
+R00072,72,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"You have the right to remain silent, anything you say can and will be used against you in a court of law, you have the right to talk to a lawyer, and have him present with you while you're being questioned, if you cannot afford to hire a lawyer, one will be appointed to represent you before any questioning, if you wish one. If you do decide to make a statement you may stop at any time. Do you understand each of these rights as I’ve explained them to you?"
+R00073,73,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yes, I do."
+R00074,74,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Okay, having these rights in mind, do you wish to talk to us right now? Scanned by CamScanner / Richard Eugene Glossip: Yes, I do."
+R00075,75,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,Thank you.
+R00076,76,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Is that what you call a Starter jacket?
+R00077,77,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,"Yes, sir."
+R00078,78,DETECTIVE,enqueteur,enqueteur,True,0.0024,toxicity,,Do you mind if I look at it? Stand up a minute. Let me see your jacket
+R00079,79,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,(inaudible) gave it to me.
+R00080,80,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"That's ok I just wanted to kind of glance at it there. Yeah. Do they all have uh, let me see the front again."
+R00081,81,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0053,toxicity,,They’re pretty warm. I was freezing outside when they took it off. The only thing I hate about them are these things. I got this one last Christmas from D’Anna out there.
+R00082,82,DETECTIVE,enqueteur,enqueteur,True,0.0026,toxicity,,You want to start or you want me to?
+R00083,83,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,Go right ahead
+R00084,84,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Basically Richard, what we want to do, is we want to find out everything that you can tell us about whats going on out there. Now, before you start, let me say something. I want to get something clear in my mind. Now, as I understand it , you’re the manager of the motel, is that right?"
+R00085,85,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,Yes sir.
+R00086,86,DETECTIVE,enqueteur,enqueteur,True,0.0037,toxicity,,Who is this lady that is out here with you?
+R00087,87,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.008,toxicity,,She is my girlfriend? She stays there with me and helps me run the motel. Scanned by CamScanner
+R00088,88,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Is she common law — would they say you were common law married?
+R00089,89,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Isn’t it a seven year here?
+R00090,90,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"No, its six months."
+R00091,91,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,In Oklahoma?
+R00092,92,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,Uh-huh
+R00093,93,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Oh, well we’re common law married big time. I didn’t know if they did common law anymore."
+R00094,94,DETECTIVE,enqueteur,enqueteur,True,0.0026,toxicity,,"Yeah they do. They can. I mean a woman can if she pushes it, I’ll put it that way. I think there are some other things that have to been involved in it other | than just living with each other, but , if you cohabitate I think it could be considered common law. Basically, What we want to know, we want you to tell us from the beginning, what time Barry, what was his name?"
+R00095,95,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,Van Treese.
+R00096,96,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Van Treese arrived at the, you know. Start from the beginning when you tell us that and go from there"
+R00097,97,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,"I’m not a good time person. I'll tell you that now. You're right there. Matter of fact I had to call Donna and ask where Barry was because Billye was sitting there waiting for her paycheck. And she was, I was suppose to get paid the day before that and she was suppose to get paid on Monday."
+R00098,98,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,"You are gonna kind to have to help us out here a little bit. Who is Donna, who is Billye? Donna is Barry's wife and Billye is my desk clerk. Scanned by CamScanner"
+R00099,99,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"She wasn’t gonna go home without her pay so I called Donna. Barry came up after I got off the phone with Donna, I would say 45 min to a hour - however long it takes to get from Lawton to Oklahoma City. So around six, six-thirty he arrived. He left, I know for a fact on the time on this. He told us to tell Donna if she called that he left at eight o’clock to head to Tulsa."
+R00100,100,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,We talking about eight o’clock in the evening?
+R00101,101,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yes.
+R00102,102,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,But you're saying he actually arrived at the motel about what time?
+R00103,103,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0003,toxicity,,"Six thirty in the evening. Six or six thirty, it was one of those."
+R00104,104,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,This is Monday evening?
+R00105,105,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,What's today?
+R00106,106,DETECTIVE,enqueteur,enqueteur,True,0.0003,toxicity,,"Well, right now its Wednesday."
+R00107,107,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,But it’s Tuesday actually?
+R00108,108,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"No, its Wednesday morning."
+R00109,109,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0036,toxicity,,"Okay, No, see the motel don’t shut its books down until."
+R00110,110,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Well, I relaize that. We are trying to do is get our time span."
+R00111,111,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,Well It was Monday.
+R00112,112,DETECTIVE,enqueteur,enqueteur,True,0.0013,toxicity,,Monday at six or six-thirty? Scanned by CamScanner
+R00113,113,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0018,toxicity,,"_ It was six-thirty. I’m not going to pinpoint a time, because I’m not sure actually."
+R00114,114,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"On Monday. Okay, then he told you if Donna called to tell her he got there at eight."
+R00115,115,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0102,toxicity,,No that he left at eight to head to Tulsa.
+R00116,116,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,"Oh, that he left at eight."
+R00117,117,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"And the reason I say I know for a fact on that, D’Anna made me look at the clock because it was ten til eight. So, that’s how I know what time he left."
+R00118,118,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,What time did he actually leave?
+R00119,119,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"He left at ten until eight. ,"
+R00120,120,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Oh, he did. He's just telling you that."
+R00121,121,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,Eight o’clock. Right. He’s just rounding it off. It’s ten til eight o’clock. So that’s what he told us to tell her when she called.
+R00122,122,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,This is 8 p.m. Monday night right?
+R00123,123,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,Uh huh.
+R00124,124,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay. So he leaves and goes to Tulsa approximately eight o’clock. What time did he return to the motel?
+R00125,125,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,That's the last time me and her seen him.
+R00126,126,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,That was the last time you and her saw him?
+R00127,127,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,Uh-huh.
+R00128,128,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"D’Anna, is that who you are saying?"
+R00129,129,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0023,toxicity,,Yes Scanned by CamScanner / Detective: -the lady out here.
+R00130,130,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yes, it is."
+R00131,131,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Okay, so then what happens?"
+R00132,132,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0026,toxicity,,"Oh, it was probably, oh man, I’m not good with times, I'd say, three-thirty or four, we laid down, hum-"
+R00133,133,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,This is a.m. we are talking about?
+R00134,134,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yeah. We always went to be at four in the morning, roughly, three, between three and four —"
+R00135,135,DETECTIVE,enqueteur,enqueteur,True,0.0037,toxicity,,"Okay, so you’re talking about three a.m. before Tuesday, you laid down. ,"
+R00136,136,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Right.
+R00137,137,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00138,138,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"And, you know, we’re a couple so, we, we did our thing and, uh, I didn’t look at the clock, but I would say probably around five, cause we were finished, we were laying down, fixing to crash out for the night and we heard a tapping on our side door, I don’t know if you seen our side door, by the office."
+R00139,139,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00140,140,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0022,toxicity,,"<Inaudible> the middle side door, we heard a tapping on the door and we just ignored it for a minute cause there’s kids and people always walking by and hit on those doors anyway, and then all of a sudden I hear a tapping going down the wall, on the motel because the wall’s our whole room down that breezeway in the middle there. And uh, so I got up and looked out the door and Justin was there and, uh, he had uh- Scanned by CamScanner Jw Excuse me, who are we talking about?"
+R00141,141,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"Justin Taylor, he was-"
+R00142,142,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Justin Taylor?
+R00143,143,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0028,toxicity,,"Huh-uh, he’s my maintenance man."
+R00144,144,DETECTIVE,enqueteur,enqueteur,True,0.0027,toxicity,,Maintenance man?
+R00145,145,DETECTIVE,enqueteur,enqueteur,True,0.0016,toxicity,,"Okay, now you said he was tapping down the wall, you talking back going back to the north along <inaudible>?"
+R00146,146,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,<Inaudible>.
+R00147,147,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00148,148,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0403,toxicity,,"Yes. So I open the door and I see Justin and I see that he’s got a knot right here on the side of his head, right next to his eye."
+R00149,149,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00150,150,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0776,toxicity,,"And it looked like somebody punched him, so I asked him did somebody hit him. And he said no, he said he slipped and hit his head in the shower. Cause some of our rooms have the soap dish that sit kind of high in the shower-"
+R00151,151,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00152,152,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0106,toxicity,,"And he said he kind of dozed off and hit his head on the shower, so I didn’t think nothing of it then. And he told me there was a couple drunks that got wild and out of hand and they broke the glass in one, oh, two. So, I told him, I said, well clean it up and then I said, where’s the drunks right now? He said he ran them off. So I said, okay, clean it up and the first thing in the morning put a piece of Plexiglas in there, Scanned by CamScanner I said that way no more glass falls out into the parking lot or out into the, this little sidewalk area, cause there’s kids that live down the hall and there’s kids that live upstairs on the corner, on the back corner. They’re always running around the whole motel joking around, pushing each other around and stuff. So, he, he got the Plexiglas and put it on the window and, uh, and that was it, I went back home, into the apartment, I went to sleep, I told my desk clerk to wake me up at noon and she said, fine, she finally got me out of bed, it was probably one-thirty, somewhere in there."
+R00153,153,DETECTIVE,enqueteur,enqueteur,True,0.0015,toxicity,,"Okay, now you're telling him at five a.m. when you see him outside, to, to go get the glass-"
+R00154,154,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.004,toxicity,,"Right, when he knocked on the door and woke me up."
+R00155,155,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00156,156,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0013,toxicity,,"We, we really wasn’t asleep, but we was in bed. And uh-"
+R00157,157,DETECTIVE,enqueteur,enqueteur,True,0.0015,toxicity,,"When you say he fixed it, when did he fix it? Do you-"
+R00158,158,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,He fixed it that morning.
+R00159,159,DETECTIVE,enqueteur,enqueteur,True,0.0033,toxicity,,"Well, now this is five a.m. we’re talking about, when you said <inaudible>."
+R00160,160,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"It was, <inaudible> he woke me up it was like eight o'clock or eight-thirty. And he had a piece of Plexiglas that didn’t fit the whole window, so I told him to stick it on the outside of the window because of the way the window was broke, I don’t know if you noticed that or not, but the way the window was broke, there was a chunk broke out the center of the window- Scanned by CamScanner"
+R00161,161,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00162,162,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.118,toxicity,,"And I don’t know if it came out or if went in, I didn’t pay no attention. But I told him to just stick in on the outside so no more of that glass comes out until I could call a glass guy, I went back in, Billy’s sitting right here at the desk, I said wake me up at noon, and I laid down, Billy finally got me out of bed, it was about one, one-thirty, it could have been a little later, but I doubt it, hum, you get a better time from De Anna, she watches all them talk shows, Geraldo and all that junk. And, uh, we got up, we got dressed, we left, we went to Wal-Mart, we were at Wal-Mart, we get an emergency page, so we walk up to the courtesy counter and answer the phone and it is my desk clerk saying, uh, that Barry’s dead and I said, what do you mean Barry’s dead and she said, Barry’s dead, to get back to the motel immediately. So I had to get back to the motel, well nobody knew if Barry was dead or not. You know what I’m saying? Because when I got there, Justin and Cliff supposedly looked in every room in that motel, Justin Taylor and Cliff. When I walked in the door, that’s what Cliff told me, they looked in every room in that motel."
+R00163,163,DETECTIVE,enqueteur,enqueteur,True,0.4152,toxicity,,"Yeah, I’m sorry, hit me with the times on this again."
+R00164,164,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"It’s whatever time they found me at Wal-Mart, I would say around three."
+R00165,165,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Three?
+R00166,166,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,In the afternoon?
+R00167,167,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yeah, yeah, is when they finally found us at Wal- Mart. It had to be somewhere close to it."
+R00168,168,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,<Inaudible> who’s Cliff? Scanned by CamScanner
+R00169,169,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0015,toxicity,,"— Cliff is, Cliff Everhart, do you know who I'm talking about? <Inaudible, the three men are speaking all at once>."
+R00170,170,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0019,toxicity,,"But, uh, <inaudible> Justin to check all the rooms so I thought that was fine, you know, and uh, and we sat there and we sat there, and I had to talk to Donna, Barry’s wife, he had to talk to Donna, it was just a bunch of bull, the phone kept ringing and ringing and ringing, so finally we went out driving-"
+R00171,171,DETECTIVE,enqueteur,enqueteur,True,0.0042,toxicity,,"Did you, excuse me just a minute, let me stop you before we get too far away from this, now when you’re at Wal-Marts, who is it on the phone?"
+R00172,172,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0014,toxicity,,_ Billy.
+R00173,173,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"That’s uh, the desk clerk."
+R00174,174,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Desk clerk.
+R00175,175,DETECTIVE,enqueteur,enqueteur,True,0.0564,toxicity,,"And she’s uh, telling you that Barry’s dead."
+R00176,176,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,That’s what she was saying and that’s what I told the officer and clerk when I got there.
+R00177,177,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"So did, when you got back to the motel did you check into that and see where-"
+R00178,178,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Yeah, I asked Cliff. And nobody had even found Barry yet, they found his car."
+R00179,179,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"So did you have to get back with Billy and say, why did you tell that?"
+R00180,180,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.005,toxicity,,"Yeah, well, yeah, she was, she was just assuming, because they found the car, cause I guess she was the one that went over there and identified the car, is what I’m understanding. I was at Wal-Mart so I Scanned by CamScanner / really don’t know, but supposedly the security guard, this is, I’m telling you how I got it, the security guard from Weokie Credit Union called Billy and mentioned something about Barry’s car, this is, this is what I’m assuming here cause this is what I was told, and Billy left Justin Taylor in charge of the desk and she went over to the car, and verified the car, then she come back over, she had had Big John, see this thing is really, it got out of hand before I even got there. Big John is guy that’s been there for eight years, living in that motel, well, he made the call to Donna and he made the call to the police, because Billy wouldn’t or she was just too nervous, I don’t know, I don’t know what the case was. But, I’m, I’m telling you who did what, as, as I’m told. So but when I get back there, the only thing that anything did was, Cliff, we all went over to the car, <inaudible> with one of the officer’s because of some kind of theft that went on before me and De Anna got there. And he was already pulling away when we got up to the car and the officer in the car told us to stay away from the car, so we walked back to the motel and we met up with Cliff and that’s when we drove around to McDonald’s, we drove around through that grass back there by Weokie Credit Union and drove around to all the dumpsters and looked, then we went to the Waffle House, we had, I had a coke, they had coffee, and Cliff kind of harassed a couple of kids that were out there drinking, sixteen year old kids, seventeen year old kids, and sent them on their way, then everybody finished their drinks, we went back to the motel, cause it was time for Billy to get off, we let Billy off, and then I needed Justin to go to a room and fix a guy’s TV, so I called his room and I didn’t get an answer, so I went down to his room and I knocked and knocked and knocked and nobody answered, so I opened the door, cause the knob wasn’t locked so I turned the door open and looked inside to see if I could see him, he wasn’t there. Scanned by CamScanner |"
+R00181,181,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,And which was room?
+R00182,182,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0016,toxicity,,"One seventeen. So I shut the door and I went back up front and that’s where I pretty much stayed until Tim came and got me and uh, see, Tim put me in the car because he was told that I was the one who checked the rooms, and, I’m, I’m not, Justin Taylor was the one who checked the rooms, Cliff told him to. And, when I told that to Tim, Tim was under the impression that it was me and I told him, no, it was not me, I didn’t check the rooms, I was at Wal-Mart. I said, I come back. But all night, it has been bugging me, I’m not going to lie, when I seen the knot on Justin’s head and the comments that was made to me over the last month, I knew something was wrong when they found his car."
+R00183,183,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Like what kind of comments?
+R00184,184,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0777,toxicity,,He asked me if he could rob me.
+R00185,185,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Is that all he asked or-
+R00186,186,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.2491,toxicity,,"Well, he asked me if, if he could rob me and would I kind of tell them it was somebody different. And I said, Justin, I said, are joking, man? And he said, you’re not gonna do it and I said no. And then I went in and told De Anna, so I had a witness of what he said in case it ever come back to haunt me and apparently it is. So I told De Anna and uh, when she seen his eye this morning that’s, that’s the first thing she said to me, is, uh, how’d he get that and he told her the soap dish, but by morning it was a lot bigger, you know what I'm saying? You could see scratches or something on it and it was right here, right on his face, I mean on his eye, right on the corner of his eye and I just don’t see how you can catch a soap dish and be able to scratch your face with, uh, with a piece of porcelain that’s not broke, it’s not edgy, but yet he had scratches on his face. And soI told, I told a Scanned by CamScanner couple of people in the motel, like David, I don’ t know if you ever, if you talked to David while he was there, long haired guy with a ball cap, but I told David, I said, something’s weird and he goes, what do you mean? I said, well, Justin’s got this mark on his head, Barry’s car’s found, I said nobody can find Barry and I said and then I told David about him offering to rob me one night and then that, that’s the end of it all. And then Tim come in and got me and put me in the car and said he found Barry. But I swear to you, I had nothing to do with this shit, I was at home in bed with my girlfriend, you can ask her, and when he knocked on the door, I was as sur- surprised as anybody what, what he was doing out at five o’clock, saying <inaudible>-"
+R00187,187,DETECTIVE,enqueteur,enqueteur,True,0.0095,toxicity,,Was he drunk?
+R00188,188,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.2851,toxicity,,"Yeah. Hell, after one o’clock in the morning we usually can’t find Justin to do anything, cause I remember nights, like a Friday night if we’re running a fairly decent house, I'll have to go out and run towels cause I can’t find him at one o’clock."
+R00189,189,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Is that considered a job of his, to run towels?"
+R00190,190,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"Yeah, well, it’s a job of his to make sure they’re there so nobody does have to run, but, I don’t know, I don’t know what to tell anybody at this point. I kind of had a feeling Justin did it and I guess I should have told somebody and, and it’s because of the comments, we used to be good friends, he would come over and play Nintendo at my apartment at the Budget, we would sit there and play Nintendo for hours, if I went to go get some food from McDonalds or something he was always right there by my side and for the last month or so he’s stayed clear away from me, De Anna, and everybody, he pretty much just hid out."
+R00191,191,DETECTIVE,enqueteur,enqueteur,True,0.8972,toxicity,,"Why would you say that is? Scanned by CamScanner / Richard Eugene Glossip: Well, he started hanging out with some pretty bad people that I started running out of the motel. My brother's one of them. I mean, he started hanging around a lot of bad people in that motel. Every time something would happen, Justin was there, and I finally told him, and he didn’t like too much, but I finally told him, this is the end, you can’t keep fraternizing with these customers and shit keeps coming up."
+R00192,192,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Where do you suppose Justin is now?
+R00193,193,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9112,toxicity,,"I wish I knew, I really do, cause I'd go get him my damn self just so I can get myself out of this because I’m not in it. I mean, this is just a, a bunch of crazy shit that’s happened. And my girlfriend’s scared to death, she don’t know what she, she, she ain’t done nothing to nobody. And she is just literally scared to death out there and she don’t know what to do."
+R00194,194,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Well, tell us a little about Justin, now-"
+R00195,195,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0018,toxicity,,Justin and his brother-
+R00196,196,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Well, just a minute here, let me ask you a couple questions about Justin. First of all, tell us what Justin looks like."
+R00197,197,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0034,toxicity,,"About this much, about this much taller than me."
+R00198,198,DETECTIVE,enqueteur,enqueteur,True,0.0017,toxicity,,And you're how tall?
+R00199,199,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.002,toxicity,,"I'd say, five, I’d say he’s six foot; he’s about a half inch taller than I am, maybe an inch."
+R00200,200,DETECTIVE,enqueteur,enqueteur,True,0.0057,toxicity,,And how old of a person is he? Scanned by CamScanner
+R00201,201,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"He’s nineteen or twenty and that’s another thing I kind of hesitated on. Because I, I just don’t see him doing it, I mean, I do and I don’t."
+R00202,202,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Well, you got some kind of employment, uh, file on him that-?"
+R00203,203,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,<Inaudible>.
+R00204,204,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Yeah.
+R00205,205,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,Because he works for his room only.
+R00206,206,DETECTIVE,enqueteur,enqueteur,True,0.0043,toxicity,,What color of hair does he have?
+R00207,207,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0017,toxicity,,"_ It’s shaved down, not short, I mean, it’s short, short, it’s shorter than mine, but it’s my color."
+R00208,208,DETECTIVE,enqueteur,enqueteur,True,0.0513,toxicity,,Dark brown?
+R00209,209,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"Right, I mean, a lot of people ask us if we’re brothers, so he’s gonna look kind of like me, I don’t think so. But they do."
+R00210,210,DETECTIVE,enqueteur,enqueteur,True,0.002,toxicity,,What color eyes does he have?
+R00211,211,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0025,toxicity,,"The eye person to ask would be De Anna. I don’t look at guys’ eyes, man."
+R00212,212,DETECTIVE,enqueteur,enqueteur,True,0.0061,toxicity,,"Does he have any facial hair? A beard, a moustache?"
+R00213,213,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,No.
+R00214,214,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"What about uh, did he wear glasses-"
+R00215,215,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,No.
+R00216,216,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,or anything like that?
+R00217,217,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"No, no glasses. Scanned by CamScanner"
+R00218,218,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,Any tattoos or obvious marks?
+R00219,219,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0264,toxicity,,"I don’t know of any tattoos. The mark on his face, you're gonna find real quick, it stands out like a sore thumb."
+R00220,220,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Where’s it at?
+R00221,221,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,"_ It’s right here, it’s a big ol’ knot right here and a small knot right here and in the center of it, it’s all scratched up. Like he was hit with something."
+R00222,222,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,"What's he, what's he usually wear?"
+R00223,223,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0019,toxicity,,"He’s wearing a Dickie jacket for sure, because when I got back from Wal-Mart he was walking around the top floor of the motel and I yelled, Justin, but then <inaudible> pulled me inside, so I went inside real fast and then when I came back out to find Justin he was gone. So I went to his room, he was gone. So I figured maybe he just slipped next door to get him some coffee or something. So I went back to the desk and then De Anna went over to get us some McDonalds to eat because with all the, the family that was coming in and the phone calls that was coming , I mean, it, it just got really hay wired around there and uh, when she come back from McDonalds or went to McDonalds, I’m not for sure which, you'll have to ask her, she said she knocked on his door again."
+R00224,224,DETECTIVE,enqueteur,enqueteur,True,0.0017,toxicity,,On whose door? .
+R00225,225,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"Justin’s. And no answer. And that’s when she looked at me, and she says you really do think Justin had something to do with this and I said, yeah, nobody’s gonna leave for no reason. I mean, why is he just gonna up and leave? He hasn’t done it to this point, he’s been there for since the seventh month. ° Scanned by CamScanner"
+R00226,226,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Hum.
+R00227,227,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,How’s he get around?
+R00228,228,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Me.
+R00229,229,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,He doesn’t have a vehicle?
+R00230,230,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0033,toxicity,,"No, he uses my car, if he has to go anywhere, but he’s never asked me to, to use it to go to like a bar or toa girlfriend’s or anything like that."
+R00231,231,DETECTIVE,enqueteur,enqueteur,True,0.0045,toxicity,,Does he have a girlfriend?
+R00232,232,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0027,toxicity,,"There has been a girl calling a lot lately that we removed from the motel, her name is Lois Gain, where’s she is right now I don’t know, but she has: been calling a lot too."
+R00233,233,DETECTIVE,enqueteur,enqueteur,True,0.0022,toxicity,,"And are you, what, how do you spell her last name?"
+R00234,234,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0363,toxicity,,G-A-I-N.
+R00235,235,DETECTIVE,enqueteur,enqueteur,True,0.0021,toxicity,,"And you would know that because, uh, she, she calls the motel office and you <inaudible>."
+R00236,236,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"<Inaudible> work for me for a few days, that’s how I know her name."
+R00237,237,DETECTIVE,enqueteur,enqueteur,True,0.1132,identity_attack,,Is she white?
+R00238,238,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yes.
+R00239,239,DETECTIVE,enqueteur,enqueteur,True,0.0073,toxicity,,How old would you say she is?
+R00240,240,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.5815,toxicity,,"Damn, Cliff would know that, he had to go down and have a long chat with her, hum, I’d say thirty, I think it was thirty-two close to that, somewhere in that area. Scanned by CamScanner Ly How tall is she? R ugene Glossip: Damn near his height. D ¢ Who’s height? k “ugene Glossip: Justin’s. [ She’s real tall then. R gene Glossip: Yeah, she’s taller than I am and skinny, just like him. Di 2 Five, eleven. Ric ugene Glossip: Yeah, I’d say five, eleven, five, eleven and a half, something, somewhere close to me, or maybe, like I said, she’s probably a littler taller than I am even. Det octive: And you don’t know where she’s at now? Ric Fugene Glossip: Well, I know she’s uh, I know you can, I don’t have a date of birth or nothing but, you can run her name because they’ve been in, her, when they first checked into the motel, it was her and her man, and he’s a cross dresser and he likes to get drunk and beat on her, so the cops got called out there quite often for these two."
+R00241,241,DETECTIVE,enqueteur,enqueteur,True,0.0044,toxicity,,What color hair does she have?
+R00242,242,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0132,toxicity,,"Dark brown, I mean, real dark brown. Dete: tive: Is it long, short, medium, shoulder length?"
+R00243,243,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0019,toxicity,,"Ya’ll ask a lot, do ya? Hum, I, I want to say shoulder length, but maybe just a little above shoulder length. Might be kind of like mine. I don’t think mine is shoulder length. Is there anyway I can talk you out of another cigarette? Scanned by CamScanner"
+R00244,244,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"What, uh, what was Barry down here for?"
+R00245,245,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0014,toxicity,,"Me and Barry was gonna start redoing the motel, which I’ve been asking for, for a year and a half. We were gonna repaint rooms, we was starting off with room, room number one, twelve, and it’s because it is our handicap room and the only one we have and I had let a couple stay in there for, I’d say six or seven months, and they had a Rottwieller that kind of made the room pretty bad, so I went in and de-gutted it, took all the carpet out of it and stuff. And Barry told me when I got out of bed this morning to call the carpet guy, which I did, his name is Big Jim, there’s a card for him at the motel, hum, if you need to check make sure I called him. I called him and told him I needed him to come out and do one, twelve. And that wasn’t a problem, he was gonna come out. I went to pick up the paint at Wal-Mart, that’s what I was doing at Wal-Mart, besides her getting a few items that she needed for that room, cause I was gonna paint the room and have it ready for Big Jim when he got there tomorrow morning to put the carpet in."
+R00246,246,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,When were ya'll supposed to start working on that?
+R00247,247,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"Today. We were supposed to do three rooms a day, is what Barry told me we were gonna-"
+R00248,248,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible> Tuesday?
+R00249,249,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yeah.
+R00250,250,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00251,251,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Yeah. We were supposed to paint three rooms a day until we got the motel done and then he wanted to go to Tulsa and do three rooms a day until that motel was done. To have them all freshly painted, cause he was fixing to jack his rates. That's his exact words, he told me and Billy both. scanned by CamScanner / What, uh, what is this, I mean, did, did you give him some money or something or didn’t he take some money?"
+R00252,252,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Well, he took the deposits."
+R00253,253,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,What was that? What amount are we talking about?
+R00254,254,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Billy added them up, hum, <inaudible>, I would say thirty six hundred to four thousand, something like that, it was nine days worth of deposits and at least a four hundred and fifty dollar a day average."
+R00255,255,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"You maintain that kind of money here at the, at the motel. You don’t go on a regular basis to make deposits?"
+R00256,256,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0013,toxicity,,"We don’t have a bank in, in Oklahoma City we don’t."
+R00257,257,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,So does he come and collect <inaudible>.
+R00258,258,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Right, I keep them, as a matter of fact, there’s one still up there, but I keep them up, you know where my stove is in the apartment is, did you see? Okay, right above my stove in my apartment is where I keep it and where it’s been kept for two years in a Federal Express-"
+R00259,259,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Okay-
+R00260,260,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0019,toxicity,,-envelope.
+R00261,261,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"Okay. He came, he came and collected the deposits <inaudible> deposits which was between thirty six hundred and four thousands dollars."
+R00262,262,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yes.
+R00263,263,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,And this is cash? Scanned by CamScanner
+R00264,264,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Yes. Well, cash and what do you call them, traveler's checks."
+R00265,265,DETECTIVE,enqueteur,enqueteur,True,0.0015,toxicity,,Travelers’ checks.
+R00266,266,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,We don’t take any kind of checks.
+R00267,267,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Okay, now, uh, since he’s there, <jnaudible> collecting the deposits, is there any set time that he comes down to do this, I mean, that you can count on him to come in and collect this?"
+R00268,268,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0015,toxicity,,"No, he just, uh, shows up when he wants, I mean, if he decides to show up at three o’clock in the morning, he shows up at three o'clock in the morning, if he wants to show up at six-thirty in the morning, he shows up at six-thirty in the morning. Nobody calls to tell us <inaudible> nothing like that, no."
+R00269,269,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"But, I mean, but I mean, doesn’t he like come every week or something like that?"
+R00270,270,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"No, it’s never consistent, I mean, one day, it’s how he needs the money. Okay. Usually, like if, uh, during the summer, it’s every twenty days he'll come. Usually you can pin-point it pretty close and then hum, but during the winter, the money’s so sporadic, that he has trouble keeping caught up on the bills so he’ll come when he needs it, if it’s three days later and he needs it he’ll come three days later."
+R00271,271,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Was that making you kind of nervous to maintain that kind of money there and then uh-
+R00272,272,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,It always has and I’ve even told him about it.
+R00273,273,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,Is Justin aware of what kind of money we’re? Scanned by CamScanner
+R00274,274,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Unfortunately yes, he stays, he’s in my apartment all the time, or was at one time. So, yeah, he does, unfortunately, he did know. So-"
+R00275,275,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Well, the motel that’s in, uh, Tulsa, does it have the same name as this one does here?"
+R00276,276,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yes, it does, Budget Inn."
+R00277,277,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,Does Justin know he had this kind of money on him?
+R00278,278,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,Justin knows whenever he comes to town it’s for money.
+R00279,279,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"So you think, uh, Justin might be responsible for this?"
+R00280,280,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.011,toxicity,,"Man, when I seen them marks on his face and when they called me at Wal-Mart and they told me that they found Barry’s car at the Weokie Credit Union and I started putting pieces together, just like Tim did, you know, the window got busted in one, oh,two, and I didn’t think to go look in the room, cause Cliff told me Justin already went and looked in all the rooms and I assumed Cliff was in on it, I didn’t think he just sent Justin off to look in the rooms by himself, I don’t know, , I wasn’t there, like I said, I was at Wal-Mart. But as soon as I got the call and I got back to the motel, I just started thinking, at five o’clock in the morning I’m getting ra-ta-da-dat on my wall and I go out and he’s saying two drunks got in a fight in front of one, oh, two, he’s got this mark on his head, said he fell and slipped and hit his head on the soap dish."
+R00281,281,DETECTIVE,enqueteur,enqueteur,True,0.0214,toxicity,,"<Inaudible> two drunks got into a fight in front of one, oh, two?"
+R00282,282,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"Yeah. Yeah, not in one, oh, two, in front of one, oh, two, is my understanding. ocanned by CamScanner"
+R00283,283,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"When did, uh, when did Cliff actually show up out there?"
+R00284,284,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"I couldn't tell you, I was at Wal-Mart."
+R00285,285,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"No, I mean, was it, was it, uh, before you left for Wal- Mart or was it-"
+R00286,286,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"No, it was after I was gone."
+R00287,287,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,"He shows up at the motel, what time did you go to Wal-Mart?"
+R00288,288,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Like I said, I think she finally got us out of bed, it had to have been like I said one, one-thirty, maybe even be a little later than, I’m not positive, you’d have to ask Billy. I’m nota clock watcher, I don’t, I mean, I got a twenty four hour a day job and that’s the last thing I watch is the clock. But, uh, she woke me up, we got dressed, I asked her when I got up, I said, have you seen Barry yet? And she said, no. I said I need to go get the paint and stuff to get started on one, twelve. I said, we’re going to go Wal-Mart and we'll be right back. Well, we went to an eyeglass place on 23rd and it’s uh, next to that, uh, it’s uh, jewelry place, a discount jewelry place."
+R00289,289,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,It’s a long street.
+R00290,290,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.7407,toxicity,,"I probably got the information at home on a slip of paper, but it’s, uh, but I went down there because my glasses, De Anna sat on them and she broke them, because I don’t see very well. So, I took my glasses down to see if she could fix them, she said no, she couldn’t fix them, so I said well, I need another pair of glasses. And, uh, so I went through that, she made her <inaudible> and all that, that crud and then we went, we slipped right next door to the jewelry place and I bought her a hundred dollar ring cause she’s Scanned by CamScanner been after me for shit, five years, to get her an engagement ring."
+R00291,291,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,What jewelry place is this?
+R00292,292,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1259,toxicity,,_ It’s a little rinky dink-
+R00293,293,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Where at?
+R00294,294,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"A discount jewelry, on 23rd."
+R00295,295,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,Where abouts on 23rd?
+R00296,296,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0031,toxicity,,"Uh, let’s see, it’d be past Albertson’s, it’s gonna be on your right hand side, it’s the only two places, <inaudible> the glasses, it’s, uh, like an <inaudible> place-"
+R00297,297,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,You're talking about the Albertson’s there on 23rd and Rockwell?
+R00298,298,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yeah, it’s past that."
+R00299,299,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Past-
+R00300,300,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"West, west or east?"
+R00301,301,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,East.
+R00302,302,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,East.
+R00303,303,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1053,toxicity,,"You guys are killing me, uh, see, Council runs this way, 23"" runs this way. So it would be east."
+R00304,304,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Did you go up north up Council to 23"" and then turn right?"
+R00305,305,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Right. Right, so it-"
+R00306,306,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,Okay. Scanned by CamScanner
+R00307,307,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,-would be east.
+R00308,308,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"So when you get to 234 and Rockwell, you just continue east?"
+R00309,309,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"Continue east, and then on the right hand side, I don’t know how far up, but it’s before you get to, to, uh, Macarthur, it’s before you get to Wal-Mart and all that stuff, and on the right hand side you'll see an optical place and a jewelry place side by side."
+R00310,310,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00311,311,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0565,toxicity,,"And that’s the two places I went and then we went to Wal-Mart and when we got to Wal-Mart and when we had just got the paint, the mini-blinds, and two cans of air fresheners and stuck them in the cart and as we were walking around, the emergency phone call for De Anna Wood came across the intercom. So me and De Anna went up to the customer service desk and they gave us the phone and it was Billy on the phone saying something terrible happened to Barry, she knows he was dead or whatever the hell, you know, just talking freaky. And I said, so what the hell’s going on then and she goes they had found his car at Weokie, get back here. So I think all she ended up grabbing was two cans of air freshener on our way out. We got in the car, I got back to the motel, I seen Justin, I yelled for Justin, then I had to go talk to Cliff, De Anna said he wanted me right away. She come outside and got me, and told me wanted me right away. So I turned around and went inside with Cliff."
+R00312,312,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,What exactly is Cliff's function there?
+R00313,313,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0085,toxicity,,"You tell me and we'll both know, I’ve heard so many different things. Now he’s done security for me before at the Grand, the four years I ran it, that’s how I met him. And, uh, then, he, he come to, he approached / Scanned by CamScanner me when they were having a lot of financial trouble, he come and uh, approached me at the Grand, and like I told you I had, or I told them cops out there, I had filed a lawsuit against the owner of the Grand, not really a lawsuit, they turned it over to white collar crime cause I had a corporation in my name, cause the motel, and he was writing checks off of the account and signing my name to them, but anyway, that’s, that’s how I met Cliff. Well, Cliff tells me about this motel out there. Well, I knew a lady that ran, that worked in the restaurant at the Grand and she said she had got robbed at gun point out there, not to take that motel, to stay the hell away from it cause it’s bad news. So we rolled out there with Cliff and he showed us the motel, we didn’t like it too much, we went back to the Grand and I continued on there and - then when the Grand shut down, Cliff asked me again if I wanted to come out here and go to work. So we went out, we met Barry, and then we went to work for him. I’ve been working for him for almost two years now."
+R00314,314,DETECTIVE,enqueteur,enqueteur,True,0.0017,toxicity,,How much money does he pay you?
+R00315,315,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"He pays me six, forty after taxes, every fifth and every twentieth."
+R00316,316,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Six, forty-"
+R00317,317,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Huh-uh.
+R00318,318,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,-six hundred and forty dollars.
+R00319,319,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,After taxes.
+R00320,320,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"So you get that twice, twice a month?"
+R00321,321,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"Yes sir, plus I get bonuses."
+R00322,322,DETECTIVE,enqueteur,enqueteur,True,0.0016,toxicity,,And you- Scanned by CamScanner
+R00323,323,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,_ I get five percent of anything over eighteen thousand dollars in sales.
+R00324,324,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,"And you get to stay there, you get a room-"
+R00325,325,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Huh-uh.
+R00326,326,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Is that, does that include-"
+R00327,327,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Yes, no bills. Yes, no, bills."
+R00328,328,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,You get how much?
+R00329,329,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,_ I get five percent in bonus of anything over eighteen thousand for the month.
+R00330,330,DETECTIVE,enqueteur,enqueteur,True,0.0014,toxicity,,How often do you run over eighteen thousand a month?
+R00331,331,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.911,toxicity,,"Last year I didn’t miss it once, this year I haven’t missed it yet and bonuses are just kind of, they fluctuate a lot because you'll run real close to a, a crappy month and then you'll run a fairly decent month, and then come summer it gets back to running a full bonus all the time. And I usually get that with my twentieth check on every month. I make a pretty decent living, I mean, for no bills. And alls we do is go out and do stupid stuff."
+R00332,332,DETECTIVE,enqueteur,enqueteur,True,0.9919,toxicity,,What do you mean you go out and do stupid stuff?
+R00333,333,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9507,toxicity,,"You know, stupid stuff, buy clothes, hum, she likes to buy a lot of different perfumes and stuff like that. I mean that’s all we do, we don’t go anywhere, we don’t socialize with hardly anybody. Justin was the first time, first person that I really socialized at the Best Budget. He’s the only one I’ve ever had in my apartment to play Nintendo, to do, to do just <inaudible> things. And then like I said, about a Scanned by CamScanner month ago, he got really weird. He just got real distant from everybody, he, uh, and then he called and asked me and I’m, I’m hoping that was just a joke. You know, cause he never mentioned it after that. But he did call me and ask me if he could rob me and would I tell, give them a different description of what actually took place. And I said no I wont do that."
+R00334,334,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,And you got no idea where he is now?
+R00335,335,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,I have no idea.
+R00336,336,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Somebody, and I can’t remember who-"
+R00337,337,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,<Inaudible>
+R00338,338,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"-it was, said he had access to a blue truck, is there anything to that? I don’t know where I picked that piece of information up."
+R00339,339,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,I think that was later <inaudible> David's truck.
+R00340,340,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.8879,toxicity,,"Yeah, that is David’s truck. Blue with primer and shit all over it."
+R00341,341,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"Yeah, I don’t know if it <inaudible> primer, but I got the word that Justin had a blue truck then I later found out it was David's truck."
+R00342,342,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"David’s. <Inaudible>. Justin, Justin."
+R00343,343,DETECTIVE,enqueteur,enqueteur,True,0.0014,toxicity,,"<Inaudible>. I’m sorry. David is the guy with long hair and the beard that was talking up there at the front when we was standing next to <inaudible>. Okay, so anyway, back to Justin, he didn’t have a vehicle?"
+R00344,344,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1581,toxicity,,"No, not that, well, he never had one at the motel. Scanned by CamScanner J So, where the hell you think he went, man?"
+R00345,345,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0017,toxicity,,He’s here. He couldn’t have went nowhere. He ain't got nowhere to go.
+R00346,346,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,You don’t think he would hitchhike or?
+R00347,347,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,All his stuff is still in the room.
+R00348,348,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,How do you know that?
+R00349,349,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0039,toxicity,,"Cause I looked in his room, when I told you I went and knocked on his door and no answer, and I turned the doorknob, and it was unlocked, see I don’t have a key to his room only, only he does."
+R00350,350,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Why?
+R00351,351,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0019,toxicity,,"He likes his privacy, I don’t like tampering with employee’s rooms. I don’t want nobody accusing me of going in and stealing anything. Okay, let me get back to some other things that happened tonight. I kind of skipped a couple things in the story, I didn’t want to skip. John, Big John, the guy I was telling you about that made the call to the police to being with."
+R00352,352,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00353,353,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0026,toxicity,,"He come back from vacation Saturday, <inaudible> vacation is in like Kentucky or Virginia or something like that, I may be wrong, but that’s where I assume that uh, or guessing that it is, cause I remember them states being mentioned before. But anyway, when he came back the first thing that he mentioned to me at the desk was there was a bunch of big ol’ pile of pennies that he had taken from his room. Well, not three nights before that Justin called me up and asked me for a bunch of penny rolls. So that struck me kind of funny. And I thought just because it’s pennies, I’m not going to say anything, I should have because ‘Scanned by CamScanner / John’s been there for eight years. Me and John are really good friends. We get along, we share movies and stuff like that, he’ll bring some movies down that he’s got that I don’t have. And we'll swap movies all the time and you know what I mean. And, uh, when Justin first asked me for the penny rolls see I knew nothing about it so I didn’t think nothing of it, so I gave him a big ol’ stack of penny rolls. And he was coming up, getting, bringing me a roll of pennies for fifty cents so he could get something out of the vending machine and uh, stuff like that and so I asked Billy, I said, something really’s weird and she said what. I said, Big John was missing a big ol’ pile of pennies he said he had sitting on the table. I said, why, I said, the only one I’ve given any penny rolls to was Justin, the only one that could get in her room is, get in his room is Justin cause Justin kept the dead bolt keys and a master key on him at all times. Cause like I told you, there’s a lot of times you had to call him in the middle of the night to either go get towels or, or whatever, so I never told him to turn in his keys every night."
+R00354,354,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,But yet you didn’t maintain a key to his room?
+R00355,355,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.002,toxicity,,"No. Now we usually keep one in the mailbox up, if you go back there, to the Budget, you go behind the counter here, and you go over to the bathroom, the employee’s bathroom right here."
+R00356,356,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00357,357,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.003,toxicity,,"And there’s a metal box that, that holds a main key to every room. I looked in that box today because I couldn’t get an answer on Justin’s door. I locked it the first time after I opened it up and looked in. I shut it, locked it and then I went back to the office and we kept trying to call, and like I told you, I sent De Anna to McDonalds. She tried knocking on the door again, nothing. Me and Tim drove around to his room, I got Scanned by CamScanner out and beat on the door, nothing. So when Tim dropped me off at the desk, I went to the metal box to see if there was a key to his room, the main key to his room."
+R00358,358,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Who’s Tim?
+R00359,359,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,Tim Brown.
+R00360,360,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Oh, okay."
+R00361,361,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"And there wasn’t a key to his room. So I looked up above and there was a board for extra keys that go up here. Extra cut keys for the rooms. And no, no <inaudible> there either. So all, all of a sudden all the keys to one, seventeen disappeared."
+R00362,362,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Hum.
+R00363,363,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Cause there was one in the box, not a week and a half ago when Barry was here or nine days ago when Barry was here."
+R00364,364,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Well, now let me ask you this, <inaudible> Barry got there for the evening."
+R00365,365,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Huh-uh.
+R00366,366,DETECTIVE,enqueteur,enqueteur,True,0.0026,toxicity,,"You <inaudible> you say, <inaudible>eight o’clock to go to Tulsa."
+R00367,367,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,Yes sir.
+R00368,368,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,And that’s the last time you saw him.
+R00369,369,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,Yes sir.
+R00370,370,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,And the plan was for him to go to Tulsa and then come back to that motel- Scanned by CamScanner
+R00371,371,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0014,toxicity,,To the motel.
+R00372,372,DETECTIVE,enqueteur,enqueteur,True,0.0016,toxicity,,"-cause you guys were going to start work on the rooms, right?"
+R00373,373,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Right.
+R00374,374,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00375,375,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"But then Tim come up and told me today that when he talked to Tulsa, Tulsa said that Barry told him that he was going to Lawton."
+R00376,376,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Well, regardless of what Tim told you-"
+R00377,377,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,<Inaudible>.
+R00378,378,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,-it was your understanding that he was going to go to Tulsa.
+R00379,379,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0314,toxicity,,And he was going to come back.
+R00380,380,DETECTIVE,enqueteur,enqueteur,True,0.0314,toxicity,,And he was going to come back.
+R00381,381,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yes.
+R00382,382,DETECTIVE,enqueteur,enqueteur,True,0.0021,toxicity,,And so where is it he stays when he comes back?
+R00383,383,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"One, oh, eight."
+R00384,384,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"So was it your assumption that he was staying in one, oh, eight, I mean, is that room kept open for him or what?"
+R00385,385,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0014,toxicity,,"Well, just any room in the motel is kept open for him. I mean, if he comes in and, and you've got every room in there but one, he’s gonna grab that room. And if you got twenty rooms in the motel, he’s gonna be picky and grab whatever room he wants. Scanned by CamScanner / But where does he normally stay?"
+R00386,386,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"The time before this, when he stayed in one, oh, eight."
+R00387,387,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"But that’s, that was just the time before this-"
+R00388,388,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Right.
+R00389,389,DETECTIVE,enqueteur,enqueteur,True,0.0113,toxicity,,-one.
+R00390,390,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Right. <Inaudible>.
+R00391,391,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,<Inaudible> usual-
+R00392,392,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"No, because the time before that he stayed in two, fifty-five, the time before that he stayed two, twenty- nine on the south side, upstairs. I mean, he just moves around alot. And I think it’s his way of checking the rooms to make sure the rooms are okay for people, you know what I mean?"
+R00393,393,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00394,394,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Make sure they have everything in them, the towels, the soap and all that stuff."
+R00395,395,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Well, the room one, oh, two, uh, is it just a regular room for rent like any of the rest of them or is it-"
+R00396,396,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yes.
+R00397,397,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"A couple of things, uh, that kind of, I don’t know, surprised me, number one, do all the, all the rooms have water beds?"
+R00398,398,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,No.
+R00399,399,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"But one, oh, two does? scanned by CamScanner"
+R00400,400,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yes, there’s three water beds. One oh one, one oh two, and one twenty-five."
+R00401,401,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"I also noticed that there was a stereo unit in one, oh, two. That kind of struck me as unusual, in that it didn’t seem to be bolted down to anything."
+R00402,402,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9821,toxicity,,_ It’s just a piece of shit stereo.
+R00403,403,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00404,404,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"_ I took it out of the laundry, see I redid one, oh, two at one time, I redid the bathroom tile, painted it, uh, re- stained the water bed, the dresser, all that stuff in there. And when I did that, I put this little radio that was down in, uh, laundry in there just so people could have music because the old style TV’s we have don’t have no type of music on them."
+R00405,405,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Huh.
+R00406,406,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"So that’s why I put that stereo, I even, I even got one in one, twenty-five, same type of stereo."
+R00407,407,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00408,408,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,On the same type of waterbed pretty much. Is it okay if I took this off?
+R00409,409,DETECTIVE,enqueteur,enqueteur,True,0.9062,toxicity,,"Oh yeah, shoot ya."
+R00410,410,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0088,toxicity,,_ It’s kind of hot in here.
+R00411,411,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Yeah.
+R00412,412,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Does Barry maintain a key, a master key to get into any the rooms?"
+R00413,413,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0022,toxicity,,"Yeah, he’s supposed to have a master key and a dead bolt to every room, so does Cliff. Scanned by CamScanner a i. tective: , , Deiective But they’re different, like, as an example, if I needed a room, I mean, if I wanted a key to one, oh, seven, one, | oh, eight, uh, would the main key, uh, to the doorknob would that also operate the dead bold or would I have to have two separate keys?"
+R00414,414,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Two separate keys.
+R00415,415,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"So each room, you have to have two separate keys?"
+R00416,416,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,Yes. The deadbolt runs on one key and the knob runs on a different key.
+R00417,417,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"So, when somebody comes in and checks into the motel, do you issue them two, two keys?"
+R00418,418,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0022,toxicity,,"Well, no, cause we don’t lock the deadbolts for our purposes. The only-"
+R00419,419,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Why is that?
+R00420,420,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0022,toxicity,,"Yeah, their purpose is when they’re in the room. <Inaudible>."
+R00421,421,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible> inside.
+R00422,422,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.3261,toxicity,,"Right, right. For themselves, for their own safety. Our purpose for when they leave, leave their stuff and don’t pay. So we deadbolt them out until they pay, and then we let them in to get their stuff."
+R00423,423,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,I see.
+R00424,424,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,Kind of a lock-out type thing is what we use it for.
+R00425,425,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,<Inaudible> notified you when you returned to the motel?
+R00426,426,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0003,toxicity,,No. —————__.. _____________Seanned_by-CamScanner———
+R00427,427,DETECTIVE,enqueteur,enqueteur,True,0.0052,toxicity,,How <inaudible>-
+R00428,428,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,"And normally he would park right out front and me and De Anna were both were up past four o’clock and he did not park out front, if he came back to the motel. He did not park out front and I've never known that man never to park out front."
+R00429,429,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,You mean he always does.
+R00430,430,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"Always. He’s never, ever missed it."
+R00431,431,DETECTIVE,enqueteur,enqueteur,True,0.0017,toxicity,,When you say up front-
+R00432,432,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0303,toxicity,,"Uh, you know, did you see my car sitting there, the white one?"
+R00433,433,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Yes, as a matter of fact I did <inaudible>."
+R00434,434,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"He parks right there, right next to my car, always and it’s always where his car can be seen from the window."
+R00435,435,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"For security reasons, probably."
+R00436,436,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yeah.
+R00437,437,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,"That'd be, that way somebody can always keep an eye on his car."
+R00438,438,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0015,toxicity,,"Or I can always keep an eye on him when he’s leaving, cause he leaves here with a lot of money, during the summer. And I usually walk him out to the during the summer cause he’s always worried somebody’s gonna rob him, coming running up from McDonalds or something. So, I walked him out to his car, not Monday night, but I usually do during the summer. And when he goes out to his car any other Scanned by CamScanner | time I’m standing right there at his desk looking out the window at him when he gets in the car."
+R00439,439,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00440,440,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0124,toxicity,,"Can I have another one of them, sir, I’ll buy you a pack. I mean, I don’t mind."
+R00441,441,DETECTIVE,enqueteur,enqueteur,True,0.0026,toxicity,,"<Inaudible> smoke, <inaudible> take a little break here."
+R00442,442,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Okay.
+R00443,443,DETECTIVE,enqueteur,enqueteur,True,0.0046,toxicity,,We'll be back in a few minutes. Okay. Do you need anything <inaudible> or anything like that?
+R00444,444,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0017,toxicity,,"Yeah, if I could please. <The three men are talking as they are leaving>. <Long pause>."
+R00445,445,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,Rich-
+R00446,446,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,Yes sir.
+R00447,447,DETECTIVE,enqueteur,enqueteur,True,0.0582,toxicity,,"I’m gonna talk to you like a <inaudible> uncle right now. We got serious problems with what you're telling us, okay? I’m gonna be right up front with you, I’m not gonna lie to you about anything, okay? And I want you to understand one thing, what we have here in an obvious homicide, murder."
+R00448,448,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Huh-uh.
+R00449,449,DETECTIVE,enqueteur,enqueteur,True,0.0033,toxicity,pression_psychologique,"We know it’s a murder, okay? We know Justin’s involved in it. And I think you know more about his than what you’re telling."
+R00450,450,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Honestly, don’t. Scanned by CamScanner"
+R00451,451,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Well, just listen, here me out, okay? We got too many discrepancies with the stories that you’ve been telling all these officers out here, in a lot of ways."
+R00452,452,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"I only talked to one, Tim."
+R00453,453,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Huh?
+R00454,454,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,_ I only talked to one officer.
+R00455,455,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Okay, one officer then. We've got discrepancies in your story. You told us a while ago that, uh, you didn’t see Barry after he left and you told Tim you’d seen him at two different times. You’ve changed your times around. And, you know, don’t sit there and look at me like this, you just listen to what I've got to say."
+R00456,456,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,I’m listening.
+R00457,457,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,We're gonna get Justin.
+R00458,458,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,"I, I wish you would, I really do."
+R00459,459,DETECTIVE,enqueteur,enqueteur,True,0.0181,toxicity,menace,"Well, we're gonna get Justin and when we tell him, you know, what we’ve got against him and everything and what's coming down, if he brings your name up in this thing, we come back you’re going done for first degree murder, buddy, do you understand what I’m saying?"
+R00460,460,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0114,toxicity,,"Yes sir, I wish you would find him, cause I swear to God cause I did not do nine of this."
+R00461,461,DETECTIVE,enqueteur,enqueteur,True,0.0028,toxicity,fausse_promesse,"Well, I’m gonna tell you right now, the first one that comes forward is the one that’s gonna be helping himself. If you didn’t do, if you didn’t do the actual deed, buddy, then you don’t have anything to worry about. Scanned by CamScanner"
+R00462,462,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,"I told you and this is the God’s honest truth, I had a hunch that Justin did it and that’s as far as it went. I do not know-"
+R00463,463,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00464,464,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,<inaudible> one hundred percent.
+R00465,465,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Just listen to me. Let me tell you something, you tried to cover for him all day long, you told Tim that you didn’t even know what his last name was this afternoon when he was looking for him."
+R00466,466,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0017,toxicity,,"I did not tell Tim that I didn’t know his last name, | told Tim his name was Justin Taylor. That’s wrong and I wish you could bring Tim in here right now and I'll him he is wrong."
+R00467,467,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,We'll do just that.
+R00468,468,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Please do.
+R00469,469,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"We got a concern at this point, Rich, that, that there may be some involvement. Now it could be just a situation where circumstances, uh-"
+R00470,470,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0102,toxicity,,"I swear to you, I had my hunches that Justin did it and therefore I didn’t tell Tim up front that I, that I knew about his eyes and stuff-"
+R00471,471,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Listen, okay, uh, I’ve confronted him with the fact that, uh, he didn’t tell you what, according to you, he didn’t tell you what Justin’s last name was -"
+R00472,472,POLICE OFFICER,enqueteur,enqueteur,True,0.0004,toxicity,,Right.
+R00473,473,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,-this afternoon when you were looking for him.
+R00474,474,POLICE OFFICER,enqueteur,enqueteur,True,0.0022,toxicity,,Huh-uh. Scanned by CamScanner
+R00475,475,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,Is that right?
+R00476,476,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"Have I not told you Justin’s name before, Tim? | Police Officer: No. This is-"
+R00477,477,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,You’ve been looking for Justin Taylor before.
+R00478,478,POLICE OFFICER,enqueteur,enqueteur,True,0.0004,toxicity,,I know I have.
+R00479,479,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,"Did I not tell you, it was, it was, hum-"
+R00480,480,POLICE OFFICER,enqueteur,enqueteur,True,0.0012,toxicity,,"When | asked tonight where I could find Justin, you said you didn’t know."
+R00481,481,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0017,toxicity,,I don’t know. -
+R00482,482,POLICE OFFICER,enqueteur,enqueteur,True,0.0047,toxicity,,I said I need the last name on him.
+R00483,483,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.2441,toxicity,,"You did not say that, Tim, I’m not calling you a liar, but you did not say that to me."
+R00484,484,POLICE OFFICER,enqueteur,enqueteur,True,0.0042,toxicity,,I'll <inaudible> to ask him.
+R00485,485,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"Cause I already told you Justin’s last name. I ain’t got no reason, I told you right away, now didn’t I?"
+R00486,486,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Yeah, you did."
+R00487,487,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,I got no reason to hold Justin’s name from anybody.
+R00488,488,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Well, you could have one reason."
+R00489,489,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0019,toxicity,,"I’m not in this thing, man, I’m really not. You see that little girl that’s scared; I’m as scared as she is. Cause I know it’s pointing my direction, I see it pointing my direction. I’m not saying it’s not, but I’m not the one that room to room to see if his body was there, now am | Tim? Scanned by CamScanner"
+R00490,490,POLICE OFFICER,enqueteur,enqueteur,True,0.001,toxicity,,I don’t have any idea.
+R00491,491,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0051,toxicity,,"Well, you need to get Cliff out here then."
+R00492,492,DETECTIVE,enqueteur,enqueteur,True,0.0021,toxicity,,"Well, we're <inaudible>."
+R00493,493,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Cause this, these stories are starting to change a lot and they’re starting to point towards me and you know I've always helped you no matter what."
+R00494,494,POLICE OFFICER,enqueteur,enqueteur,True,0.0004,toxicity,,All except for one time.
+R00495,495,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,What's the one time?
+R00496,496,POLICE OFFICER,enqueteur,enqueteur,True,0.0005,toxicity,,When I came down there a few weeks ago looking for Justin and you went and told Justin that I was looking for him and he disappeared and he was there the whole-
+R00497,497,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.02,toxicity,,When did he disappear? He disappeared but one day to go spend a day with his ex-wife from Texas.
+R00498,498,POLICE OFFICER,enqueteur,enqueteur,True,0.0004,toxicity,,I didn’t know that.
+R00499,499,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"I didn’t know he split either. Police Office: No, but you went and told him that I was looking for him and-"
+R00500,500,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9063,toxicity,,"No, I asked Justin if he was wanted. I said you made a comment that he was a severe drug dealer, I know Justin, and you know I've given you bust out the ass in that motel, and if I thought Justin was a severe drug dealer, I would have handed him to you ona platter and you know it. I've never done you wrong, Tim, never."
+R00501,501,POLICE OFFICER,enqueteur,enqueteur,True,0.0006,toxicity,,"Oh, I didn’t say- scanned by CamScanner j d E in: ’"
+R00502,502,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9942,toxicity,,I’ve never done any office wrong that’s ever wanted help out of that motel. I’m the one that cleaned that son of a bitch up. Nobody else. I went out there at night and walked the grounds of that motel and got rid of all the damn druggies or whores and everything else out of that place.
+R00503,503,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,Well-
+R00504,504,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.004,toxicity,,"But if you were to ask me Justin’s last name, I would have told you in a heartbeat and you know it."
+R00505,505,POLICE OFFICER,enqueteur,enqueteur,True,0.0006,toxicity,,"Okay, I thought at the time I did ask you what Justin’s last name was."
+R00506,506,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0017,toxicity,,"If you did, I didn’t hear you."
+R00507,507,POLICE OFFICER,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00508,508,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"But you know for a fact that I would have told you, Tim."
+R00509,509,POLICE OFFICER,enqueteur,enqueteur,True,0.0012,toxicity,,"Cause we even, that’s why I came in the office, we even looked through <inaudible>-"
+R00510,510,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"I’m not saying I didn’t try to, to, to just ignore the fact that I knew Justin after they found the car <inaudible> I knew Justin was involved."
+R00511,511,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Then why didn’t you tell us?
+R00512,512,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0231,toxicity,,"Cause there was no body, I didn’t know Barry was actually dead."
+R00513,513,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,"Well, that doesn’t make any difference whether you know it or not, when somebody asks you a question about whose, what somebody else’s name is, you should be telling them right <inaudible>. Scanned by CamScanner ' Richard Eugene Glossip- : ene Glossip: <Inaudible> I would tell them ina heartbeat, I told you in a heartbeat. I told him in his car sitting in front of whatever room we was sitting in, one, oh, three, or One, oh, two-"
+R00514,514,POLICE OFFICER,enqueteur,enqueteur,True,0.001,toxicity,,Huh-uh
+R00515,515,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0012,toxicity,,"-when you put me in the car, I told you Justin Taylor, didn’t I, did I not?"
+R00516,516,POLICE OFFICER,enqueteur,enqueteur,True,0.0004,toxicity,,"Not that I can remember. I only wrote it down Justin, I wrote Justin."
+R00517,517,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Okay. Well, I hope for both of our sakes you do find Justin, I really do."
+R00518,518,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Oh, we will find Justin."
+R00519,519,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0014,toxicity,,Because this ain’t right.
+R00520,520,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible>.
+R00521,521,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9725,toxicity,,Cause this is pointing to me and I didn’t do a damn thing to anybody. I’ve busted my ass for that man for two fucking years and I mean I’ve busted my ass hard and <inaudible>-
+R00522,522,DETECTIVE,enqueteur,enqueteur,True,0.8985,toxicity,humiliation_insulte,"Hey, let tell you something, that don’t mean shit."
+R00523,523,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0033,toxicity,,"But, I’ve got nothing against the man."
+R00524,524,DETECTIVE,enqueteur,enqueteur,True,0.244,toxicity,pression_psychologique,"That, that don’t matter, most people that take advantage of somebody whenever they are robbing them or killing them or whatever are people that they know."
+R00525,525,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0016,toxicity,,"Why, I, I, Ihave explained to you, I, I didn’t tell you-"
+R00526,526,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,What did you explain to us? Scanned by CamScanner
+R00527,527,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.8397,toxicity,,"Rj P he about the money I make and that’s not even including the vending machines I own, I own that sit out front which I make almost seven hundred-fifty bucks a month. Why do I need Barry’s money? I got my Own damn money."
+R00528,528,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,", ective Well, that’s what we're trying to find out."
+R00529,529,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.7358,toxicity,,I don’t want Barry’s money. I’ve been trying to get the man for two years to clean up the motel and help me paint it and shit. I was the happiest one there when he wanted to paint it and I was real excited when he said-
+R00530,530,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Why-
+R00531,531,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0033,toxicity,,-he was going to put carpet in it.
+R00532,532,DETECTIVE,enqueteur,enqueteur,True,0.0042,toxicity,,"Why were you telling everybody that you saw him last night or that you, then you changed your-"
+R00533,533,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"No, I told Tim I thought I saw him and that’s the only one I told that to."
+R00534,534,DETECTIVE,enqueteur,enqueteur,True,0.0043,toxicity,,"Well, which is it? Did you or you just-"
+R00535,535,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0017,toxicity,,"No, I told him I thought I saw him, I seen a man with gray hair. I don’t have that good of eyes, I told everybody that all along. Everybody knows I wear glasses. But I seen a gray haired man walking over to Sinclair’s, I told him to ask, uh, <inaudible> now didn’t I?"
+R00536,536,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00537,537,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,"If Barry made it over there. Because I thought I had seen Barry. But I never seen his car and I told you that it was not parked out front. He drove by at two- thirty and it wasn’t parked out front. g canned by CamScanner tective: . Detective Tell me where Caleb lives. I’m sorry, <inaudible>."
+R00538,538,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,<Inaudible>.
+R00539,539,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible>.
+R00540,540,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,He’s the clerk over at the Sinclair's station.
+R00541,541,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Is that the same Caleb that told us that, that-"
+R00542,542,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"See her stories were fluctuating a lot too. I mean, I, she’s kind of like me, I’m not a time person. I don’t look at the watch, I don’t look at the clock."
+R00543,543,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,How are her stories fluctuating? What do you mean?
+R00544,544,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0045,toxicity,,"Well, she started off at five-thirty, it ended up four, she called a cab for somebody at five-thirty, the cab actually got there at four-thirty."
+R00545,545,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,Are you talking about that transient?
+R00546,546,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0016,toxicity,,"Yeah, the guy up in two, thirty-seven, that <inaudible> automatically connected to this whole this for some odd reason, just because he got in a cab."
+R00547,547,DETECTIVE,enqueteur,enqueteur,True,0.002,toxicity,,"Now <inaudible>, when you, uh, refresh my memory here, we talked about his just a little bit earlier, uh, you said you went to bed."
+R00548,548,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Yes I did.
+R00549,549,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Hum, and, I’m sorry, was it between three and four approximately when-"
+R00550,550,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yes.
+R00551,551,DETECTIVE,enqueteur,enqueteur,True,0.0028,toxicity,,-you went to bed? And then you heard this tapping-
+R00552,552,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,"No, no, no, no- scanned by CamScanner Jetec re. / ’ ‘ tec “ne <Inaudible> turned out to be JustinO Richard Eugene ¢ lossip: -I said { ; ustin | . irst that me and De Anna had done our couple thing, [ rolled over and we were talking and then we laid down, we was getting ready to just go ahead and pass out, we heard a knock on my side door, the metal door- etective: Well, I want to get passed that. Fine, I'm don’t- Richard Eugene ( lossip: <Inaudible>."
+R00553,553,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,I’m not trying to pin you down on details.
+R00554,554,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"No, I-"
+R00555,555,DETECTIVE,enqueteur,enqueteur,True,0.0016,toxicity,,"What, what I’m asking you is, next, when is the next time you see Justin? Do you see him about eight o’clock that morning <inaudible>?"
+R00556,556,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"No, no, no, no. See, I’ve already explained it once."
+R00557,557,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"I know but I, I-"
+R00558,558,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1524,toxicity,,<Inaudible> I don’t want you to-
+R00559,559,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,That’s the reason I’m asking you- <Inaudible-both Richard Eugene Glossip and Detective are talking at the same time>.
+R00560,560,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0062,toxicity,,"-same information I just told a minute ago. It was whenever we rolled over after we was finished doing what we was doing, we was getting ready to go ahead and go to sleep, I heard the tap on the side door, the metal door, then he tapped all the way down the wall without him giving me a chance to get up and get dressed to answer the door, which is fine cause I don’t sleep in no clothes. So when I go out the door, first thing I notice about Justin is that mark on °° Scanned by CamScanner "" ae the side of hj ¢ side of his face. And Lasked him what Draaprprertverl And he said he hit his! vad bathtub, Y ead on a noap dish, in hia hi WS. You can ask De Anna she told him the eane thing, she told Billy the same ntory, Yetective: a ,"
+R00561,561,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"That's not my question though, y Richard Eugene Glossip: But, I’m getting, that’s the first time [seen Juatin Phat was at like five something or somewhere in that area,"
+R00562,562,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00563,563,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0085,toxicity,,"Then, that, that’s when Justin told me that two drunks broke out the window in one, oh, two."
+R00564,564,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,I’m clear on that.
+R00565,565,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,Okay. I told him to get up the glass-
+R00566,566,DETECTIVE,enqueteur,enqueteur,True,0.0025,toxicity,,When’s the next time you see him?
+R00567,567,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0029,toxicity,,"It was about, between eight and eight-thirty."
+R00568,568,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00569,569,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0023,toxicity,,"He was supposed to go to Payless, grab a plece of Plexiglas that we could stick up on the outside until I could call a glass guy to come out and changed the glass."
+R00570,570,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Okay, did you tell-"
+R00571,571,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,_ I’ve never been <inaudible>.
+R00572,572,DETECTIVE,enqueteur,enqueteur,True,0.0018,toxicity,,"Okay, let me ask you this, let me ask you this, did you tell somebody that the room was rented to two cowboys and they got drunk and broke out that window? Scanned by CamScanner rd Eugene Glossip: I didn’t yh t tell nobody that the wo Cowboys, TOOM was Tented out to petective: And you didn’t Write th . eir names down . Richard Eugene Glogsip- or anything? SSIp: <Nods No>. No. v | Detective: ; You didn’t say that? Richard Eugene Glossj ip: p Ne Thad twenty different people asking me twenty iHterent questions at the same time today. And a lot of what : said to Tim and everybody else has just got really misinscrewed or something, some, somewhere, somewhere, something didn’t connect somewhere, there’s a part of something missing that’s why I asked you to bring him in here, cause I did not hear him ask me for Justin Taylor’s last name was or I’d have gave it to him in a heartbeat."
+R00573,573,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Well, Rich, when I asked you about room one, oh, two earlier-"
+R00574,574,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yeah.
+R00575,575,DETECTIVE,enqueteur,enqueteur,True,0.0162,toxicity,,I remember you telling me that a couple of drunks had broke out the window.
+R00576,576,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"That's right, that’s what Justin told me."
+R00577,577,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,And I said who was the room rented to and you said ° . there wasn’t a card written up on them.
+R00578,578,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"There wasn’t a card written up for one, oh, two, it ° wasn’t supposed to be rented."
+R00579,579,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,<Inaudible> you got the impression-
+R00580,580,POLICE OFFICER,enqueteur,enqueteur,True,0.147,toxicity,,"Yeah, I got the impression that the two drunks-"
+R00581,581,DETECTIVE,enqueteur,enqueteur,True,0.002,toxicity,,"<Inaudible> were renting that room, right? Scanned by CamScanner hard Eugene ip: richer 8 Glossip: <Inaudibles When Just; stin £; br Oke from the inside . first told me I thought it was Anna rents a lot of cities arent a lot of Tooms, De rent rooms that she done atl don’t know about, I <inaudibles whether Know about. So J wasn’t y Cause Ijust didn’t vos tt Was rented or not. ot broke he «a; Pay any attention, if the window © said he ran them off. A ; he ran them off; - AS Soon as he said he cleaned ; Ot Is when I told him to clean it up. And lass | “ . up, he said what about the rest of the A S, 1 said in the morning when you get up, I said go Taight down to Payless grab a piece of Plexiglas, just to cover the part that’s broken until I can call somebody to change the glass. But he told me two, two drunks broke the window is what I was told by | Justin."
+R00582,582,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,You didn’t go out and check it?
+R00583,583,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.5031,toxicity,,"Well, no. He, he’s my maintenance guy, why would I have a reason to not believe him? There’s drunks in there all night long and a lot of them do tear shit up. Me and Cliff went up to two, thirty-four, do you remember that? My nightstand and stuff laying on the floor, I mean, people, Tim knows, people tear that motel up like crazy, it wasn’t a disbelievable thing-is what I’m trying to get at."
+R00584,584,DETECTIVE,enqueteur,enqueteur,True,0.0067,toxicity,,"Tim, can I bum a cigarette man?"
+R00585,585,POLICE OFFICER,enqueteur,enqueteur,True,0.0177,toxicity,,<Inaudible> he smoke?
+R00586,586,DETECTIVE,enqueteur,enqueteur,True,0.0168,toxicity,,"Yeah, I don’t care."
+R00587,587,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"I tell you, I’m running on two hours of sleep today."
+R00588,588,DETECTIVE,enqueteur,enqueteur,True,0.8581,toxicity,,"Well, you're not the only one buddy. Scanned by CamScanner - hard E > Glossip: , Soe a richard Eugene Glossip Well I mi Rot saying it to get sympathy, I’m just, Pe this, this is why a lot of this shit is screwed up. m sitting here trying to explain stuff to people. | Detective: realy BP . Secuve You think it’s possible Justin’s still out there at that motel?"
+R00589,589,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0014,toxicity,,_ I didn’t see him leave.
+R00590,590,DETECTIVE,enqueteur,enqueteur,True,0.0023,toxicity,,"Well, I am asking for your opinion here, man."
+R00591,591,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,<Inaudible>.
+R00592,592,DETECTIVE,enqueteur,enqueteur,True,0.0013,toxicity,,"<Inaudible> try to work with me, okay."
+R00593,593,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9055,toxicity,,"<Inaudible> I’m not trying to be a hard ass , <inaudible> tired as hell. <Inaudible-Detective and Richard Eugene Glossip are talking at the same time>."
+R00594,594,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"-let me talk just a minute, okay, just a minute here. Basically what we've done is, we’ve gone back and tried to question you about some inconsistencies, all right?"
+R00595,595,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Okay. All right.
+R00596,596,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"You’ve gotten a little excited, everybody in the room’s gotten a little excited but what I want you to do now is calm down and work with me here just a little bit here."
+R00597,597,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Okay.
+R00598,598,DETECTIVE,enqueteur,enqueteur,True,0.0017,toxicity,,"My question to you is, what’s your gut feeling? Is he out there right now?"
+R00599,599,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0049,toxicity,,"My gut feeling is Justin is watching and laughing, I swear to God, that’s my gut feeling. Scanned by CamScanner Petec tive You think he’s out there-"
+R00600,600,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.7646,toxicity,,"You're damn right he is. And I think he intended for y this to fall on me, that’s why he left"
+R00601,601,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Well, that may or may not be-"
+R00602,602,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Well, let me ask you this-"
+R00603,603,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Do I think he’s near the motel? Yes, I do, I think he’s real close. -"
+R00604,604,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,Where do you think-
+R00605,605,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"I think he seen me in Tim’s car, I think he seen me in Cliff's truck."
+R00606,606,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,Where do you think he is out there?
+R00607,607,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0077,toxicity,,"I would say somewhere, it’s colder than hell out there now though, I mean, I’m not gonna say he’s still there. But during the time ya'll was around, like when ya’ll was over there 166king at that car, it was the first that time I seen Justin, when I got called back from Wal-Mart, okay, I already explained this to you but I’m gonna explain it again just so everybody knows. When I pulled up, I seen Justin, I yelled for Justin. Well, as I was walking down towards to meet Justin, De Anna come out the door and told me that Cliff wanted me, right now, so I turned around, went in and to talk to Cliff. When I come back out to find Justin, Justin was gone."
+R00608,608,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,And that was at what time?
+R00609,609,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Between three and four, cause that’s when I had to have gotten back from Wal-Mart. scanned by CamScanner"
+R00610,610,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,I thought you said earlier that the next time you saw him was about seven o'clock.
+R00611,611,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"No, I said I’d been looking for him. Seven o'clock?"
+R00612,612,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00613,613,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"No, I didn’t not say that."
+R00614,614,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Okay, so, anyway-"
+R00615,615,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"No, I told you that when I come back from Wal-Mart, did I not say that?"
+R00616,616,DETECTIVE,enqueteur,enqueteur,True,0.0029,toxicity,,"I don’t know, you may have."
+R00617,617,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,So what’s that got to do with looking and laughing?
+R00618,618,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,I’m not that sure.
+R00619,619,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"I don’t know, I just got this weird feeling he’s right there, and he, I, and I think he was right there the whole time."
+R00620,620,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Well, let me ask you this, if you felt that way and you felt like he was responsible for this, why didn’t you tell somebody?"
+R00621,621,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"When he found the body, I did tell him what I knew."
+R00622,622,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,Did you tell him you suspected he was still out there?
+R00623,623,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"No, I did not, no."
+R00624,624,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,Or where he might be able to find him out there?
+R00625,625,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.6716,toxicity,,"Well, after he found the body, I kind of freaked out a little myself. He grabbed me by the arm and puts me in the car and I’m just, at that point, I’m, I, my, my head’s about to blow up. De Anna got put in the car Scanned by CamScanner and I knew she was freaking out, she wouldn’t even have nothing even close to do with this stuff. She's a really nice girl, she don’t mess with anybody, neither of us have been in trouble. And we don’t want any trouble. Now I have not busted my ass for Barry for two years?"
+R00626,626,POLICE OFFICER,enqueteur,enqueteur,True,0.0011,toxicity,,Huh-uh.
+R00627,627,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1231,toxicity,,"Me and Barry, we were starting to get along and she called him my dad. Hell, I haven’t even been in a fight since I was in school. Hell, I probably don’t even know, remember how to fight. I don’t like trouble, I don’t want to be in trouble. Did I tell Tim all along that I suspected Justin? No, I didn’t. Was it wrong? Apparently it was."
+R00628,628,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Well, what would be right by not telling him about it?"
+R00629,629,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0012,toxicity,,"Because, Barry’s <inaudible>."
+R00630,630,DETECTIVE,enqueteur,enqueteur,True,0.452,toxicity,,"If, if Barry’s like your dad and you're getting along with him, why in the hell wouldn’t you want to do everything you can to catch his killer?"
+R00631,631,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1537,toxicity,,Because I didn’t know he was dead.
+R00632,632,DETECTIVE,enqueteur,enqueteur,True,0.1423,toxicity,,"When, when you found out he was dead, why didn’t you?"
+R00633,633,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"I told him immediately, did I not Tim?"
+R00634,634,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"You didn’t tell him where, what you suspected, that he was still out there or where he might could be found?"
+R00635,635,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0019,toxicity,,"No, that’s just my gut feeling. I think he’s still here, I don’t think-He’s got nowhere to go."
+R00636,636,DETECTIVE,enqueteur,enqueteur,True,0.0024,toxicity,,"Well, that’s what I’m getting at. Scanned by CamScanner"
+R00637,637,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0249,toxicity,,"Yeah, his brother went to jail."
+R00638,638,DETECTIVE,enqueteur,enqueteur,True,0.0025,toxicity,,' . You’re double-talking everything I’m trying to say to you. All I’m asking you is why you didn’t try to Cooperate initially when you were contacted about this?
+R00639,639,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,By Cliff? Or by him?
+R00640,640,DETECTIVE,enqueteur,enqueteur,True,0.7088,toxicity,humiliation_insulte,"By the police, who the hell do you think I’m talking about? That’s what pisses me off about you."
+R00641,641,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,Nobody asked me any direct question <inaudible> except for Tim-
+R00642,642,DETECTIVE,enqueteur,enqueteur,True,0.9857,toxicity,humiliation_insulte,Don’t act stupid with me. |
+R00643,643,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,I’m not. The only one that asked me any questions was Tim. Where are the police?
+R00644,644,POLICE OFFICER,enqueteur,enqueteur,True,0.0008,toxicity,,"If I would have known about room one, oh, two, from the first time I met with you, we would have went straight to one, oh, two."
+R00645,645,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"See, I didn’t know that."
+R00646,646,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,You knew the glass been broken out of there-
+R00647,647,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Well, yeah, the glass had been-"
+R00648,648,DETECTIVE,enqueteur,enqueteur,True,0.035,toxicity,,-<inaudible> right off the bat.
+R00649,649,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Because I had other windows broke in the motel.
+R00650,650,DETECTIVE,enqueteur,enqueteur,True,0.0024,toxicity,,You knew Justin had been beaten up too.
+R00651,651,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0014,toxicity,,"_I didn’t knew he had beaten up, he just got some marks right here. Scanned by CamScann V"
+R00652,652,DETECTIVE,enqueteur,enqueteur,True,0.0013,toxicity,,Come on. <Inaudible> saw him-
+R00653,653,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yeah. y Detective: -after it happened and she knew what happened to him.
+R00654,654,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0031,toxicity,,"Billy saw him, <inaudible> saw him, Billy saw him, David saw him, did anybody go to Tim and say, Justin got beat up?"
+R00655,655,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"Yeah, they did. <Inaudible> did."
+R00656,656,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0017,toxicity,,"Yeah, <inaudible> would have been the only one. And that’s <inaudible>."
+R00657,657,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,She was the only one. .
+R00658,658,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,<Inaudible> only one.
+R00659,659,DETECTIVE,enqueteur,enqueteur,True,0.0015,toxicity,,She’s the only one who’s been straight with us.
+R00660,660,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"<Sighs>. Well, I’m being straight with ya. So, there’s, there’s not a whole <inaudible>. I told Tim a lot more than what I did a lot sooner."
+R00661,661,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,What else are you not telling us?
+R00662,662,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0114,toxicity,,"That's it. That's all I know and you can ask De Anna. I've been telling her all night. That’s something was really weird, that Justin has these marks on his head, Barry’s missing, they find his car and Justin’s gone."
+R00663,663,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,Now these marks you're telling-
+R00664,664,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"And I said, and I-"
+R00665,665,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,These marks you're talking about-
+R00666,666,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,Can I finish this please? Scanned by CamScanner f
+R00667,667,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,pression_psychologique,No.
+R00668,668,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,All right.
+R00669,669,DETECTIVE,enqueteur,enqueteur,True,0.5007,toxicity,,"; erective These marks, did you tell me that it was a lump <inaudible>?"
+R00670,670,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1626,toxicity,,"It wasa lump, it was a small lump when I first seen it."
+R00671,671,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Yeah, and then-"
+R00672,672,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,Which was at five o’clock so it must have been right when it happened or right after it happened. But when we got out of bed-
+R00673,673,DETECTIVE,enqueteur,enqueteur,True,0.0018,toxicity,,"It was more than just marks. It was a lump there, . right, like a knot?"
+R00674,674,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0221,toxicity,,"Not, like I said, not when I seen him, it was just kind of red marks and some scratches but you couldn’t see the scratches because it was kind of bloody, you know what I mean? But when he come up there after me and De Anna got up and got ready to go to Wal- Mart, he thing was just huge and he stuck with his story, when he told De Anna, De Anna looked at him and asked what was wrong, what happened, and he stuck with his story that he slipped in the shower and hit the soap dish. Cause like I told you before, some of our soap dishes do sit pretty high up in the rooms."
+R00675,675,DETECTIVE,enqueteur,enqueteur,True,0.0086,toxicity,,He didn’t have blood all over him?
+R00676,676,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"No, not when I seen him."
+R00677,677,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,At five in the morning?
+R00678,678,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0046,toxicity,,"No, he did not have blood all over him and that’s the God’s honest truth, he did not. Scanned by CamScanner"
+R00679,679,DETECTIVE,enqueteur,enqueteur,True,0.0028,toxicity,,"Is he gonna, in your opinion, is gonna try to put this thing back on you?"
+R00680,680,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,_ It kind of looking like it’s going that way right now.
+R00681,681,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,"It looks like it’s going that way, but I’m talking about him directly trying to put it back on you."
+R00682,682,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Strong possibility, yeah."
+R00683,683,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Why?
+R00684,684,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Why’d he run?
+R00685,685,DETECTIVE,enqueteur,enqueteur,True,0.0014,toxicity,,"Well, if he’s responsible-"
+R00686,686,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0053,toxicity,,_ If he’s <inaudible>-
+R00687,687,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,"And you know, it sounds reasonable to me, just sitting here, listening to all of this, that, uh, if he’s responsible for doing this thing, maybe he’s scared that’s the reason he ran."
+R00688,688,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"Well, if I was responsible for doing it, don’t you think I would have ran?"
+R00689,689,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"You ask me a question, I’m trying to answer the question. The question being, why, why did he run, if that’s what in fact he-"
+R00690,690,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Well, the re-, well, I didn’t get to finish, the, the reason I said, why’d he run if he’s supposedly my friend, why would he leave me to hold the bag?"
+R00691,691,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,Maybe he didn’t intend for you to hold the bag.
+R00692,692,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Well, then what did he intend?"
+R00693,693,DETECTIVE,enqueteur,enqueteur,True,0.0065,toxicity,,Just to get away. Scanned by CamScanner
+R00694,694,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,Then why am I sitting here.
+R00695,695,DETECTIVE,enqueteur,enqueteur,True,0.0089,toxicity,,"Because of all the inconsistencies, different things that, uh, seem to be a little inconsistent with, uh, as an example, you told Officer Brown here, a couple of fj different stories about, uh, when you saw Barry, uh-"
+R00696,696,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"No, I said I thought I saw Barry, didn’t I say that in the car?"
+R00697,697,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Well, by the time it got back to us-"
+R00698,698,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Okay,"
+R00699,699,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible>.
+R00700,700,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"I understand, I understand."
+R00701,701,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Okay, I’m trying to answer your question generally without going over point by point again. But in answer to your question, there were several inconsistencies and that’s why you're sitting here."
+R00702,702,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Okay, <inaudible>."
+R00703,703,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,And hopefully we're getting those worked out.
+R00704,704,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"Yeah, please. I bought my girlfriend a hundred dollar engagement ring, a cheapie, you know, I’m not saying it’s anything special, but we finally got engaged today and this is what I get for it. But to answer your question, I make a lot of money. My vending machines, Barry pays me well, my bonuses-"
+R00705,705,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,You didn’t tell us about the vending machines.
+R00706,706,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"_ I forgot about it, | remembered it when ya'll left the room. All three of them vending machines are mine. Scanned by CamScanner"
+R00707,707,DETECTIVE,enqueteur,enqueteur,True,0.0015,toxicity,,"Well, you see, you know, when we’re trying to you about things, you forget little things-"
+R00708,708,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,I know.
+R00709,709,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,pression_psychologique,-conveniently.
+R00710,710,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"And it isn’t conveniently, it was a mistake. I made the mistake, I corrected it when you got back in the room, because I forgot about the vending machines."
+R00711,711,DETECTIVE,enqueteur,enqueteur,True,0.0015,toxicity,,"You’re wanting to tell us you make a lot of money, so why would <inaudible>."
+R00712,712,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0019,toxicity,,"Well, I’m just, just stating a fact, that I don’t want nobody’s money, man, I earn my money, I’ve always earned my money since I was fourteen years old and I'll keep earning my money until my dieing day. I don’t want to take nothing that’s don’t belong to me, I want what's mine."
+R00713,713,DETECTIVE,enqueteur,enqueteur,True,0.0105,toxicity,,"Well, and we don’t want to put the wrong person in jail."
+R00714,714,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0051,toxicity,,"Thank you and I don’t want you to put me in jail because I am the wrong person and I’m, I’m trying to cooperate in any way, shape or form. I wish Justin would call me right now because I would go pick him up and bring him down here. Because this isn’t right, man. I shouldn’t have to be dealing with this."
+R00715,715,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,"Well, well, anybody that’s in a situation like this is going to have to deal with it. Rich, you're the manager out there, they’re going to have to talk to you because you know the, the victim."
+R00716,716,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"Oh, God. scanned by CamScanner You know the suspect and you know the victim. You | know all the players in this thing, you're involved in it, indirectly. | ‘‘ugene Glossip: No, he explained it to me when he walked me to the car. Well, that’s why you're here. (| Eugene Glossip: <Inaudible>. ctive: <Inaudible> reason, we’re not just picking on you. But there’s a lot of inconsistencies with what you told everybody. chard Eugene Glossip: I understand."
+R00717,717,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,"And you know, I have a tendency to come off kind of harsh, I know I do. kichard Eugene Glossip: <Inaudible>, but I’m just really, man, I just can’t believe all this stuff has happened, I can't."
+R00718,718,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,minimisation,"Well, it can look, it can look bad, it does look bad for you right now, but I’m not gonna say that I don’t know. I don’t know exactly what happened, but I think Justin’s involved. You may be involved or you may not be involved."
+R00719,719,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Okay.
+R00720,720,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,But here’s the point.
+R00721,721,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,Thank you <inaudible>.
+R00722,722,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"Let me, let me- | rd Eugene Glossip: <Inaudible>. KA Scanned by CamScanner petective: Okay. Well and I will because right now, I want to tell you something. And I’m, I’m just throwing this out. I don’t expect a response back from you on it. , Richard Eugene Glossip: Okay."
+R00723,723,DETECTIVE,enqueteur,enqueteur,True,0.0022,toxicity,,"I’m just saying, that when we find Justin and we will find him."
+R00724,724,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Good.
+R00725,725,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,And he tells us his side of the story.
+R00726,726,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0021,toxicity,,Are they locking us in?
+R00727,727,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,No. No. That automatically locks.
+R00728,728,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,Oh.
+R00729,729,DETECTIVE,enqueteur,enqueteur,True,0.0079,toxicity,menace,"If he puts you back in this, you got some serious problems."
+R00730,730,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Then we’ll go to court.
+R00731,731,DETECTIVE,enqueteur,enqueteur,True,0.004,toxicity,,You betcha you will go to court.
+R00732,732,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.002,toxicity,,"I know I will and Ill be fighting hard because I’m not in this, man, I’m really not in this."
+R00733,733,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Well, I mean, I don’t, I, I’m not telling you that, uh, to get a response like I said."
+R00734,734,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"No, I understand."
+R00735,735,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,You have to do what you have to do.
+R00736,736,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0021,toxicity,,"I’m just trying explaining to you, I’m gonna fight hard because I’m not in it."
+R00737,737,DETECTIVE,enqueteur,enqueteur,True,0.0058,toxicity,,"I would too, anybody would. Scanned by CamScanner"
+R00738,738,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,I mean-
+R00739,739,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,But the thing about it is- > Richard Eugene Glossip: I wouldn’t have stayed there if I was in it.
+R00740,740,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,affirmation_preuves,"You're gonna have a tough time because of everything we found out about this, the — inconsistencies, the stories that are inconsistent that we have heard you have said."
+R00741,741,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Right.
+R00742,742,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,Do you understand what I’m saying?
+R00743,743,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Huh-uh.
+R00744,744,DETECTIVE,enqueteur,enqueteur,True,0.0034,toxicity,,That doesn’t look good for you.
+R00745,745,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"I understand. But you got thirty million people asking you, uh, uh, thirty different questions."
+R00746,746,DETECTIVE,enqueteur,enqueteur,True,0.1373,toxicity,,"But, let me tell you how I look at that, if I got that many people asking me question about something as serious as this, I’m damn sure gonna tell them what I know about it and I’m gonna tell them the same story over and over again."
+R00747,747,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,I’m telling the same story.
+R00748,748,DETECTIVE,enqueteur,enqueteur,True,0.072,toxicity,pression_psychologique,"No, you’re not. You’re not telling the same story. That’s why I’m, I’m, we're confronting you with some of these things is you <inaudible>-"
+R00749,749,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"No, I’m glad that you are."
+R00750,750,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,“<inaudible> anything that you’ve said. You’ve told us one thing and you've told some of these other people different things. Scanned by CamScanner V
+R00751,751,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"_ I, I, I told Tim the exact-"
+R00752,752,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Hey, I’m just saying-"
+R00753,753,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Okay.
+R00754,754,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,pression_psychologique,We don’t need to go back over it point by point because you know where you stand.
+R00755,755,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yes, I do."
+R00756,756,DETECTIVE,enqueteur,enqueteur,True,0.0018,toxicity,,You said that you’re willing to cooperate with us
+R00757,757,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yes, I am."
+R00758,758,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,Do whatever you can to help out.
+R00759,759,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,And I'll testify to everything I’ve told you.
+R00760,760,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00761,761,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9784,toxicity,,"So if you need a witness <inaudible>. If he walks in front of my face he, I, I, I will hog tie him and put him in my damn car. But one way or another I’m gonna find Justin because I’m not going down for some bull shit he pulled. I’m not. And if I have to drive my ass to Texas, I’ll drive my ass to Texas but I'll get that boy, he’s coming back, man, I ain’t doing this."
+R00762,762,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Does he live in Texas, does he have people in Texas?"
+R00763,763,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yeah.
+R00764,764,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Whereabouts?
+R00765,765,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,"1 don’t know exactly, his brother’s in, uh, <inaudible> place, Warren County?"
+R00766,766,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,I'm not familiar with the counties- Scanned by CamScanner
+R00767,767,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"_ I think he’s in the Warren County jail, in Texas, his brother, Wes. And I think that he would contact Wes first, if he did this. Cause he and Wes were close. Warrant or Warren, I don’t know which one it is."
+R00768,768,DETECTIVE,enqueteur,enqueteur,True,0.0049,toxicity,,Do you know what he’s in jail for?
+R00769,769,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0108,toxicity,,"Hum, armed robbery and some other stuff."
+R00770,770,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,You think Justin will contact him?
+R00771,771,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.6009,toxicity,,"Immediately. Him and Wes used to always dalle about killing people and stuff. They think they’re the master race, you know, skinheads."
+R00772,772,DETECTIVE,enqueteur,enqueteur,True,0.3652,toxicity,,They’re skinhead types?
+R00773,773,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1213,toxicity,,"Yeah, they think they are. See, I ran into, uh, his so- called big shot daddy a while back."
+R00774,774,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,Now this is Justin’s dad?
+R00775,775,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0077,toxicity,,"Yes, Wes’s daddy, Justin’s step-daddy."
+R00776,776,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00777,777,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.3596,toxicity,,"And, uh, he come down here and tried to force Wes to go back to Texas. I said, no, I said if Tim, cause Tim came out there that day, I said if Tim wants to arrest him and they extradite him to Texas, I said that’s fine. I said, but other than that, you’re gonna get off, the hell off of my property and you're gonna leave Wes alone. And it’s not because I knew Wes that well or liked Wes that much, it just wasn’t like, right for his dad to come down there and they told me some stuff that their dad’s done to them and pretty much tried to blame it on them. And, uh, they told me stories about their dad shooting people and all this weird, weird °8 CamScanner Scanned by CamSca crap, man. And I just ignored it because a lot of people talk lot of stuff. tective: elt ) Detective That's kind of a bold step to be interfering in family affairs, though isn’t it?"
+R00778,778,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.5577,toxicity,,"Well, I liked Wes. I thought Wes was an all right guy. He helped me out a lot, we worked hard. Hum, I was finally starting to get the motel straightened out. It was me, Wes, and Justin, and we was going to every room, painting and cleaning them up and straightening them up, and uh, then Wes, just like . <inaudible>, just like Justin, he didn’t do nothing to nobody, but he started, uh, ripping drug dealers off. Not by large quantities or nothing, but he would go get a quarter and say <inaudible> cause I know I had to chase three of them off my property, coming out there wanting to kill him."
+R00779,779,DETECTIVE,enqueteur,enqueteur,True,0.0169,toxicity,,Drug dealers?
+R00780,780,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0055,toxicity,,"Huh-uh. And that same night that they did, is when he jetted off with his daddy back to Texas and His daddy put him in jail, made him serve the term and get it over it. And then Justin became my best friend. We played ‘Tendo, we sat at the apartment all the time and then like I said, about a month he just started wigging out and just, he became a different person."
+R00781,781,DETECTIVE,enqueteur,enqueteur,True,0.0013,toxicity,,"How would he know, one thing I’m curious about, how would Barry know that one, oh, two, was unoccupied with those vehicles parked where they were at. He wouldn’t just go in a room <inaudible>."
+R00782,782,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"He wouldn’t know, somebody would have told him it was unoccupied. Scanned by CamScanner"
+R00783,783,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,"Well, if he comes back, it’s bound to be late in the morning, who would have he seen out there to tell him?"
+R00784,784,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"Well, Justin makes walks. Security walks. Justin does that-"
+R00785,785,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,I thought Cliff was the security-
+R00786,786,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.8257,toxicity,,"Shit, Cliff comes out there when he wants to get laid by his girlfriend and then he <inaudible> one or two rooms to explain to Barry that he worked. And then Cliff goes home, that’s what Cliff's main function is out there. Is to come out there, get a room for him and his girl, walk around the motel, if he doesn’t see nothing, he leaves."
+R00787,787,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Does Cliff have an interest in that motel?
+R00788,788,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yes, he does."
+R00789,789,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Personally, financial interest, so that’s all right if he wants to do that, isn’t it? I mean, if it’s his motel."
+R00790,790,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"No, no, no it ain’t his motel. See, Barry, Barry got to the point to where he told me to start charging Cliff."
+R00791,791,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Oh, did he?"
+R00792,792,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Yeah, cause Cliff only, like, owned one percent, one or two percent, it ain’t nothing much at all."
+R00793,793,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"Okay, so he didn’t really have the, the authority to be taking a room-"
+R00794,794,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,Ohno.
+R00795,795,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,-for his own personal use? Scanned by CamScanner
+R00796,796,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,But he did.
+R00797,797,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,<Inaudible>. d Richard Eugene Glossip: Very often.
+R00798,798,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,He did it?
+R00799,799,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.063,toxicity,,"I mean, cause I’m his friend, I mean, he worked for me four years at the Grand and we clean that place up. So, you know I’m just tired, sleepy, hungry, thirsty as hell."
+R00800,800,DETECTIVE,enqueteur,enqueteur,True,0.0003,toxicity,,"Well, I can relate to it."
+R00801,801,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.12,toxicity,,And really freaking out at this point.
+R00802,802,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"Well, let me tell you something, I’m not lying, I’m not going to lie to you at any time. Right now, you know, we're at a point where there’s some doubt, okay?"
+R00803,803,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Okay.
+R00804,804,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"I don’t know whether you’re involved in it or not, okay?"
+R00805,805,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0012,toxicity,,"No, I’m not sir, but, but that’s, I, I understand."
+R00806,806,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Well, what I’m trying to tell you is what I think, okay?"
+R00807,807,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Right.
+R00808,808,DETECTIVE,enqueteur,enqueteur,True,0.0016,toxicity,,"Cause I don’t know, I don’t know everything yet about this. I’m gonna find out, my partner and I are both are. And if you’re involved in it, we'll find out about it and if you’re not we'll also find out about that because we don’t work just to put people in jail, we also work to keep people out of jail if they’re not involved. Scanned by CamScanner gichard Eugene Glossip: Especially <inaudible> cause when it comes down to it-"
+R00809,809,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,<Inaudible> considered a suspect.
+R00810,810,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0086,toxicity,,"No, I understood that, I mean, I didn't mind him sn taking me out, putting him in the car, putting me the car-"
+R00811,811,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Well, that’s just one of those things-"
+R00812,812,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,I know.
+R00813,813,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,That we have to do.
+R00814,814,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,1 know. :
+R00815,815,DETECTIVE,enqueteur,enqueteur,True,0.0245,toxicity,,"<Inaudible> it’s unfortunate we have to detain you like we do, but when you're talking murder, that’s pretty serious."
+R00816,816,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Oh, I understand."
+R00817,817,DETECTIVE,enqueteur,enqueteur,True,0.2232,toxicity,menace,"This ain’t no simple burglary, this ain't no simple robbery, this is a murder, and when you kill somebody that’s as, as serious as it gets because the people involved in this are gonna get the needle."
+R00818,818,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0019,toxicity,,"I hope they do, man, because I’m sorry, I’m not involved in this thing-"
+R00819,819,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible>.
+R00820,820,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0076,toxicity,,-and I want out of it.
+R00821,821,DETECTIVE,enqueteur,enqueteur,True,0.0529,toxicity,,"Like I said- Richard Eugene ip: "" . gene Glossip: I had some information that I should, I guess I should have never held, but no <inaudible>. Scanned by CamScanner jetectiVve: BUR er metas wate pees me --- a - . me you should never hold back any information because it makes you look bad."
+R00822,822,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"Apparently it did. , h t"
+R00823,823,DETECTIVE,enqueteur,enqueteur,True,0.0034,toxicity,pression_psychologique,"It does. A lot of things you ve held back. ant s wha I'm wanting to know, is there anything else!"
+R00824,824,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Well, there isn’t, I told you the honest to-"
+R00825,825,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,pression_psychologique,There’s not one thing that you re not holding back?
+R00826,826,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,No.
+R00827,827,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,Still? ;
+R00828,828,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Still.
+R00829,829,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,You've told us everything that-
+R00830,830,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"Everything, my, my day at five o'clock on, I’ve told you word for word."
+R00831,831,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"How about Justin, you've told us everything you know about Justin?"
+R00832,832,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0031,toxicity,,I don’t know that much about the guy.
+R00833,833,DETECTIVE,enqueteur,enqueteur,True,0.0016,toxicity,,What’s his middle name?
+R00834,834,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"I have no idea, Justin Taylor, that’s all I know."
+R00835,835,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible>.
+R00836,836,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"He came here with a roofing crew, about, the seventh month, seven, eleven is when he checked in. And the roofing crew, <inaudible> ended up quitting the roofing crew. Wes was gonna go out and get a job, Justin was gonna start with me in housekeeping, and Scanned by CamScanner I, | <inaudible> it would be a pretty cool arrangement. It ended up Wes didn’t get a job. Me and Wes, and Justin, all three did the maintenance because I didn’t want to see him on the street and then we had the run in with his dad, like I told you, Wes’ dad. And then Wes had his little run in with his little drug buddies and, uh, Wes took off, and his daddy told him to g° ahead and serve what you got to serve and just get it off, get it out, get it out of the way and uh, Justin became a pretty good friend."
+R00837,837,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"Okay, well, let me ask you this, you said that, that the reason you didn’t take an application on him was he worked for his room only."
+R00838,838,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Right.
+R00839,839,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,"How’s, where'd he get his money?"
+R00840,840,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0045,toxicity,,"That's, that’s why I told you about Big John telling me all his pennies getting ripped off. L,I was buying him cigarettes."
+R00841,841,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"Well, see that’s one, that’s just one little incident <inaudible>."
+R00842,842,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.4037,toxicity,,"And I was giving, no, gold on, that’s what I’m explaining to you right now. I was, me and Barry gave him five or ten bucks every now and then, not a, a big amount of money and not all the time, not an every day occurrence. If he came up and told me he was hungry, now whenever I ate, he ate. Cause I would send him to go get my food over at Wendy’s or McDonalds or Taco Bell and me and De Anna would buy his dinner. So he would eat, so I made sure he ate the food. And I always bought his cigarettes too, if I, if I sent him over to buy my five packs of cigarettes at Sinclair, I’d keep three and give him two. And this is the way I’m getting treated for all the shit that I’ve done for that little punk and that ain’t right, Scanned by CamScanner man. I tried to help him out, I tried to keep him off the streets, I tried to give him a roof over his head."
+R00843,843,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"If you see him, will you call us?"
+R00844,844,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9628,toxicity,,"_ [I will, I swear to you, on a stack of bibles, I will bring him to you. I want to clear my name on this shit."
+R00845,845,DETECTIVE,enqueteur,enqueteur,True,0.0507,toxicity,,"Well, you can either bring him or you can call us. I prefer you call us so that we can get some people out there to grab him when he’s around."
+R00846,846,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.009,toxicity,,"Okay. I'll do it either way you want, but I’m telling you, if I have to I will bring him in."
+R00847,847,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"And you know what, I suspected he was probably out there at that motel, but there’s no way of finding him if he has keys to all the rooms."
+R00848,848,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,He don't.
+R00849,849,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,He don’t have keys anymore?
+R00850,850,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0626,toxicity,,"No, he don’t, anymore, I got the keys <inaudible>. Okay, when I went to his room and I told you I opened the door, I knocked on the door first but no one answer so I opened and twisted the lock and it opened. Well, my master keys were laying on top of the TV, that’s how I knew he split and that’s when I really started thinking, what the hell happened?"
+R00851,851,DETECTIVE,enqueteur,enqueteur,True,0.0011,toxicity,,<Inaudible> he didn’t have any place to go?
+R00852,852,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Nowhere,"
+R00853,853,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,<Inaudible> he didn’t go up to Lois’ place?
+R00854,854,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"I don’t know where she is. If you can find Lois Gain, you might find him. Cause she has been calling a lot lately. Scanned by CamScanner"
+R00855,855,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,Well-
+R00856,856,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0018,toxicity,,_ Is there anyway I can swipe another cigarette?
+R00857,857,DETECTIVE,enqueteur,enqueteur,True,0.0015,toxicity,,"I, <inaudible>. What do you think about letting him go?"
+R00858,858,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,I ain’t got no problem with that.
+R00859,859,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9571,toxicity,,"_ I tell you what and this is the first time you’re ever going to see this, I’m gonna bust my ass to make sure we find Justin and if I have to call you to pick him up that’s fine and dandy but I’m going to prove to you that I had nothing to do with this, if it, if it takes me till my dieing day. Because this ain’t right I haven't <inaudible> cause I didn’t do this shit, man."
+R00860,860,DETECTIVE,enqueteur,enqueteur,True,0.0151,toxicity,,It'd be best to call the police and let them go get him.
+R00861,861,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0026,toxicity,,"Well, what if he thinks that I did call the police and run?"
+R00862,862,DETECTIVE,enqueteur,enqueteur,True,0.001,toxicity,,He’s not going to know whether you call the police or not.
+R00863,863,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0021,toxicity,,"Well, apparently he didn’t trust me enough to confide in me."
+R00864,864,DETECTIVE,enqueteur,enqueteur,True,0.122,toxicity,,"Well, what’s he going to do, man, if he is responsible? Say, I made a little mistake, I killed Barry?"
+R00865,865,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0013,toxicity,,Wouldn't it have been better to tell your friend?
+R00866,866,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"No, not necessarily."
+R00867,867,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0013,toxicity,,"See that’s what De Anna thought and I thought too. I said, why, here, here’s why, here’s why I say this, okay? When he, when he was tapping on the walls and stuff, I knew something was weird, man, cause Scanned by CamScanner nobody goes, starts at your door and you don’t get up right away, which like I said, I don’t sleep in clothes Detective Which, what's the significance of that, I <inaudible> maybe I, you've may have already discussed that and if I missed that, | apologize-"
+R00868,868,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"What's the signi, significance-"
+R00869,869,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,<Inaudible> tapping all the way down.
+R00870,870,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0015,toxicity,,"I don’t know, I guess to get my attention, to make sure he got my attention."
+R00871,871,DETECTIVE,enqueteur,enqueteur,True,0.0034,toxicity,,"Well, why was he coming over and tapping on your door, what’d he want?"
+R00872,872,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0437,toxicity,,To tell me about the two drunks.
+R00873,873,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"Oh, to tell you about the broken glass?"
+R00874,874,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yeah. <Both Detective and Richard Eugene Glossip are talking at the same time>.
+R00875,875,DETECTIVE,enqueteur,enqueteur,True,0.0156,toxicity,,You didn’t see any blood on his clothes or all over him?
+R00876,876,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0254,toxicity,,"He didn’t have no blood on him, he had a Dickie black jacket on, a nice Dickie that he found in a room recently, I think it was a room that Cliff busted for drugs and stuff and they left their uh, two Dickie coats and uh, uh, Sega Genesis. And uh, when, when he cleaned the room, we had to keep it for thirty days, uh, we kept it for the thirty days, and I kept the Sega and he took the Dickie jackets. But, uh, whenever he came around there at, uh, like I said, whatever time it was, I’m not a clock-watcher, I don’t know, I wish I would have been that night, just, just so I know all Scanned by CamScanner this. The significance is Justin did tell me that it was two drunks that broke a window, and, and it’s a common thing around that motel, for, for drunks to be creating problems in the motel, it’s, it’s, you're surrounded by bars, I mean, that’s what your majority of business is, people that don’t want to drive home. So that was fine and dandy, that’s why | just I blew it off so easy cause it just didn’t hit me. And that-"
+R00877,877,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,You wouldn't go over there to check a room just to make sure they didn’t just total it out?
+R00878,878,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0332,toxicity,,"Oh no, I got people that call me all day saying the, the headboards down, the nightstands are ripped down, the mirrors are busted. I mean, I know it happens, so I always, if, if the lady housekeeper, the little black girl, you can even ask her, if she ever calls down to the desk and says this is broke or that’s is broke, I tell her to get in touch with Justin and have him go fix it. When Billy has something, maintenance wise that a customer calls up, she don’t come and get me."
+R00879,879,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"And he does all that, you know, I mean."
+R00880,880,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,For a room.
+R00881,881,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"For a room, he does all that?"
+R00882,882,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0012,toxicity,,"And, and well, he does it for me because, like I was explaining to you, I buy his cigarettes when I bought my cigarettes, I buy him pop, I buy him, bought his dinner, I mean, I only fed him once a day, cause that’s all I eat. If he went to McDonalds, I bought him McDonalds. If he went to McDonalds for me, I would buy him McDonalds. If I cooked a home-cooked dinner at home, cause she don’t cook, I do, I cook pretty good too, hum, I fed him, I even used to feed Wes, when Wes was there, his brother. Scanned by CamScanner petective- Hum, he does all that for just a room and a meal and-"
+R00883,883,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"De Anna can’t believe it either. | Detective: Cigarettes occasionally, yeah?"
+R00884,884,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.069,toxicity,,"Yeah, well not occasionally, if he’s out of cigarettes he’ll come up there and bum one like I'm doing ya'll right now."
+R00885,885,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,Hum-
+R00886,886,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1394,toxicity,,But he’ll bum one all the time.
+R00887,887,DETECTIVE,enqueteur,enqueteur,True,0.0016,toxicity,,"Can we, you’re going back out to the hotel obviously, right, that’s, uh-"
+R00888,888,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,Am | allowed to?
+R00889,889,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Sure.
+R00890,890,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.9667,toxicity,,I don’t want people out there thinking I’m <inaudible> shit.
+R00891,891,DETECTIVE,enqueteur,enqueteur,True,0.0347,toxicity,,"As a matter of fact, not only are allowed to, we want you at that motel, we want you to yell at us when, uh, Justin shows up."
+R00892,892,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.8712,toxicity,,"He will call, I promise you he'll call and he'll let me know exactly where the hell he is. Cause no matter what Justin’s feeling right now, he’s gonna remember that we were friends, he’s got to. And he’s got to know that I’m faced with some shit right now. And I’m going to tell him on the phone, it’s time to come forward and it really is."
+R00893,893,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,Do you think he'll tell you right then?
+R00894,894,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,"_ I think he’ll come forward. I think if I tell him that ya'll are gonna work with him, I think I can get him in Scanned by CamScanner here, | really do, if he, as long, as he’s still in Oklahoma y [ Wwtective Well-"
+R00895,895,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0058,toxicity,,The only thing I can have ya'll do is check the bus station and see if he split. I called them from the motel after I finally figured that he is not coming back. But they wont give me any information. I paged him.
+R00896,896,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible>.
+R00897,897,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"Yeah, the last bus that left for Texas was at four fifteen."
+R00898,898,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,Why Texas?
+R00899,899,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,That’s where he’s from.
+R00900,900,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,What part?
+R00901,901,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"His brother is Warrant, have you ever heard of Warrant County?"
+R00902,902,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,Warrant County or Tarrant County?
+R00903,903,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.001,toxicity,,"Yeah. Tarrant County. That's it, sorry, Thad it wrong."
+R00904,904,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,<Inaudible>.
+R00905,905,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0015,toxicity,,"Yeah, that’s, his brother’s in, uh, Tarrant County jail right now, serving a three year, four month term."
+R00906,906,DETECTIVE,enqueteur,enqueteur,True,0.0044,toxicity,,"So his brother’s in jail there, does he have any other people there?"
+R00907,907,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0034,toxicity,,"Well, no, but that’s definitely who he’s going to contact first off. His brother writes him from jail. Scanned by CamScanner They’re really, they’re really a tight, they’re a weird kind of type for step-brothers. | Detective: If you didn’t have, well-"
+R00908,908,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0008,toxicity,,"But if I had more information at the motel that I could bring you, Id bring it, I just don’t know that much about Justin."
+R00909,909,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,"How many rooms were rented, that, uh, last, last night?"
+R00910,910,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,Twenty or twenty-one?
+R00911,911,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,Twenty-one rooms.
+R00912,912,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0006,toxicity,,_ It was either twenty or twenty-one.
+R00913,913,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"But one, oh, two wasn’t rented?"
+R00914,914,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"No, it wasn’t."
+R00915,915,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"How, would, uh, how would Barry know that, I mean, would he go to the register book-"
+R00916,916,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"Well, see-"
+R00917,917,DETECTIVE,enqueteur,enqueteur,True,0.0006,toxicity,,-and check or what?
+R00918,918,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0031,toxicity,,"Well, no, he can’t get into the office unless he’s gota key to the door, but I’ve never seen him come in when I lock the door."
+R00919,919,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,"Okay, so-"
+R00920,920,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0072,toxicity,,And I lock the door at two o'clock.
+R00921,921,DETECTIVE,enqueteur,enqueteur,True,0.0012,toxicity,,"So, how would he know to go to room one, oh, two, for instance? o: Scanned by CamScanner igene Glossip: Well, if the curtains are open or the mini-blinds are up, the room better not be rented. | mean, nobody’ s gonna sleep in a room without the mini-blinds being closed. i Huh-uh. Rich ‘gene Glossip: Or the curtains close, you know what I’m saying? And that’s, that’s how he- Deter So he just came in- Richard | ugene Glossip: Like we ran into a problem with Billy. Okay, Ill explain now, and how I do things and Barry’s pretty much the same cause he taught me a lot of this stuff. If we ran into some problems with Billy renting rooms and at the time there was a lady named Darlene working for us, and Billy and Darlene had this little thing going on, to where Billy would rent the room, Darlene would go clean it in the morning before I got out of bed, that way I’d never know it was rented, you know what I’m saying?"
+R00922,922,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,Hum-
+R00923,923,DETECTIVE,enqueteur,enqueteur,True,0.0067,toxicity,,Skimming off the top.
+R00924,924,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0043,toxicity,,"Right. Well, I caught it. I caught all of it. Darlene got the hell out of the motel, on her own. Because she knew I caught her. And then, Billy, I kept there. But, Billy’s kind of not done it anymore. But anyway, when I used to, just go out for a walk and I'd look at the windows and if a curtain was closed, I’d go back to the front desk and I’d look on the book and Id see if it was rented and if there was a key hanging, I knew Billy rented the room and kept the money. You understand what I’m saying? Because the, the curtains are gonna be closed and somebody’s gonna have a light on, a TV. Scanned by CamScanner Detective Okay, well, let me ask you this, the problem I can see with Barry, doing this, | mean, okay, so he looks and he sees that the, uh, the blinds are open, the curtains are open on one, oh, two, okay? Richard Eugene ¢ Hlossip: Huh-uh."
+R00925,925,DETECTIVE,enqueteur,enqueteur,True,0.0029,toxicity,pression_psychologique,"So obviously there’s nobody staying, there so he let's himself in, right?"
+R00926,926,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,Yeah.
+R00927,927,DETECTIVE,enqueteur,enqueteur,True,0.0027,toxicity,,"Well, let’s say somebody now comes into the motel an hour later, how are you supposed to know that he’s occupying that room? How are you supposed to know he’s occupying that room? What's to keep you from renting that room to somebody that comes in off the street?"
+R00928,928,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.8439,toxicity,,"Well, because Barry pretty much knows that once I go to bed and don’t answer that door. That’s one of his biggest bitches, but he doesn’t understand, I only get four or five hours of sleep a day, if I’m lucky and then I’m up all night doing the same routine. So when I got to bed at night, I try not to get up no more that night. When I do the books at the end of the night, at my end of my night, which is usually, like I said, between three and four, we try to go to bed. They’res nights that we’ve stayed up till five, six."
+R00929,929,DETECTIVE,enqueteur,enqueteur,True,0.0125,toxicity,,"That’s, that’s usually when you shut the office is when you get ready-"
+R00930,930,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0311,toxicity,,Two o’clock and shut the doors and lock-
+R00931,931,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"Oh, do ya?"
+R00932,932,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0057,toxicity,,"But don’t shut the books down until after two-thirty, after we get out bar rush, which is just a few people. Scanned by CamScanner <Inaudible> bar rush. Kk ugene Glossip: That’s what we call it, it’s not a bar rush, but, I mean- bn Oh, the people from the bar. Ric! ‘ugene Glossip: — Right. DD People who <inaudible>. Ri ugene Glossip: Because a lot of times I would have Tim go sit by the bars and if Tim would sit by the bars, I'd get three or four customers. Because they’d see a copy sitting there and they wouldn’t want to drive home while they were drinking. Det Hum- | Richa:i Kugene Glossip: But, no, after, usually after I’d go to bed, Barry knows I don’t get up and I don’t answer the door, I mean, I just don’t. I don’t want, I mean, when I want to go to bed, I want to go to bed and I’m sorry, if I’m up till four o'clock in the morning checking people in I deserve to go to bed and not be bothered until Billy gets there at eight-thirty. Detect. «: But up until the bar rush, you're not going to, uh, | mean, you're not gonna check people in, right? Richard’ Eugene Glossip: Right. Detecti\ e: Okay."
+R00933,933,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,But see on late nights-
+R00934,934,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,The bar rush is when?
+R00935,935,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0033,toxicity,,"<Inaudible> between two and three, if you’re gonna do a lot of bar people, which like I said, our bar rush, Scanned by CamScanner J \ is three or four per ple checking, in between two and two-thirty and that’s because they’ re leaving, the bars f ee Let me present you with a little scenario here, okay? Richard Eugene ¢ slossip: Okay"
+R00936,936,DETECTIVE,enqueteur,enqueteur,True,0.0021,toxicity,,"And this is just, uh, just a little thing that, uh,kind of bothers me a little bit. Maybe you can help me straighten it out, maybe you can’t. Let’s say, Barry goes to Tulsa at eight o’ clock."
+R00937,937,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Huh-uh.
+R00938,938,DETECTIVE,enqueteur,enqueteur,True,0.0007,toxicity,,"He takes care of his business in Tulsa, he’s there at midnight and he leaves Tulsa at midnight."
+R00939,939,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,Huh-uh.
+R00940,940,DETECTIVE,enqueteur,enqueteur,True,0.011,toxicity,,That’s gonna put him back here when?
+R00941,941,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"Id say no later than two, myself."
+R00942,942,DETECTIVE,enqueteur,enqueteur,True,0.0008,toxicity,,"Exactly, so he gets-"
+R00943,943,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,But see-
+R00944,944,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,"-to room one, oh, two at two o'clock. He still runs the fear, I mean, you haven't had your bar rush, it’s possible somebody-"
+R00945,945,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,"No, if Barry would have got there at two o'clock he would have either came to the door, because like I said, at two o’clock he knows I’m not in bed yet and he would have either called me from one, oh, two or he would have came to the door and like I told Tim, Barry always parks his car out front. That’s why I didn’t think Barry was here cause his car wasn’t out front. Scanned by CamScanner / petective Hur"
+R00946,946,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0007,toxicity,,"And he's always parked his car out front Detective Oh, so what you're saying is if my little, with my little : scenario, number one, he would park his car out front and or he would have let you know if was there if he got there that early"
+R00947,947,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0005,toxicity,,"Yes, if he got there that early and he knows I'm still awake. <Inaudible-both Detective and Richard Eugene Glossip are speaking at the same time>."
+R00948,948,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"-and he didn’t get there till four then he would have known, not necessarily to come to the office because-"
+R00949,949,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,"Well, he wouldn’t come to the office because-"
+R00950,950,DETECTIVE,enqueteur,enqueteur,True,0.0009,toxicity,,I got ya.
+R00951,951,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0004,toxicity,,"You know, you understand what I’m saying?"
+R00952,952,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Yeah.
+R00953,953,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0048,toxicity,,"Because when I do go to bed, he doesn’t like to bother me. It’s so-"
+R00954,954,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,I understand.
+R00955,955,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.5119,toxicity,,"-so trivial because he knows I gotta turn around and get up at eight-thirty just to let Billy in the place and then it takes me a good couple of hours to go back to sleep and then I sleep until two and then I get up and I work. And then the same routine next day. It’s a twenty-four hour job. It’s, it’s a hard job, like I said, I make plenty of money, I had no problems. I got a beautiful girlfriend. That’s why I’m gonna bust my ass if nobody else is gonna, I’m gonna clear my own a , ——— Scanned by CamScanner | — — ~ ci name because I didn’t do this, I really didn’t. And | want both of ya'll to believe me and I want both of ya'll to discard me as a, asa suspect in this thing because I didn’t do it and whatever you want me to do, ldo. And if Justin calls me, Justin’s coming down here."
+R00956,956,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,That’s what we want.
+R00957,957,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"That’s cool, that’s what we want."
+R00958,958,DETECTIVE,enqueteur,enqueteur,True,0.0004,toxicity,,And we want it as soon as possible.
+R00959,959,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0009,toxicity,,"As a matter of fact, I’m gonna find him, I really am."
+R00960,960,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00961,961,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0111,toxicity,,Cause I don’t want to go to jail for something I didn’t do.
+R00962,962,DETECTIVE,enqueteur,enqueteur,True,0.0041,toxicity,fausse_promesse,"<Inaudible> you do, you’re going home tonight."
+R00963,963,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0022,toxicity,,"Thank God, I’m tired."
+R00964,964,DETECTIVE,enqueteur,enqueteur,True,0.0005,toxicity,,"<Inaudible>, okay."
+R00965,965,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.1973,toxicity,,_Is there anyway I can talk you into a cigarette when you come back?
+R00966,966,DETECTIVE,enqueteur,enqueteur,True,0.1208,toxicity,,"yeah, I'll, I’ll get one and Ill bring it back. I owe you at least one cigarette after being so harsh."
+R00967,967,RICHARD EUGENE GLOSSIP,interroge,interroge,False,0.0011,toxicity,,"Oh, don’t worry about it."
+R00968,968,DETECTIVE,enqueteur,enqueteur,True,0.0156,toxicity,,Why don’t you grab your jacket and come with me? Scanned by CamScanner

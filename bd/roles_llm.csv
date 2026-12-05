@@ -1,0 +1,146 @@
+doc_id,locuteur,role_regles,role_llm,role_final,source_role_final
+INT008,DETECTIVE WOODY,enqueteur,enqueteur,enqueteur,accord
+INT008,KOURI RICHINS,interroge,interroge,interroge,accord
+INT017,DET. ROWE,enqueteur,enqueteur,enqueteur,accord
+INT017,DUSTIN PAXTON,interroge,interroge,interroge,accord
+INT017,DET. CRIPPEN,enqueteur,enqueteur,enqueteur,accord
+INT001,A,interroge,interroge,interroge,accord
+INT001,Q,enqueteur,enqueteur,enqueteur,accord
+INT001,Q1,enqueteur,enqueteur,enqueteur,accord
+INT002,SAT,enqueteur,enqueteur,enqueteur,accord
+INT002,RW,interroge,interroge,interroge,accord
+INT002,SAG,enqueteur,enqueteur,enqueteur,accord
+INT002,R W,interroge,interroge,interroge,accord
+INT003,SPECIAL AGENT STEVEN LARSON,enqueteur,enqueteur,enqueteur,accord
+INT003,BRIAN BUTLER,enqueteur,autre,enqueteur,verification
+INT003,MR. ADAM BALL,interroge,interroge,interroge,accord
+INT003,SPECIAL AGENT DOUGLAS SMITH,enqueteur,enqueteur,enqueteur,accord
+INT009,SNEED,interroge,interroge,interroge,accord
+INT009,COOK,enqueteur,enqueteur,enqueteur,accord
+INT009,BEMO,enqueteur,enqueteur,enqueteur,accord
+INT012,DETECTIVE NICK MORAWCZNSKI,enqueteur,enqueteur,enqueteur,accord
+INT012,MICHAEL ALEXANDER,interroge,interroge,interroge,accord
+INT012,DETECTIVE JASON PARKER,enqueteur,enqueteur,enqueteur,accord
+INT012,UNIDENTIFIED MALE VOICE,enqueteur,autre,enqueteur,verification
+INT013,BOURQUE,interroge,interroge,interroge,accord
+INT013,HARVEY,enqueteur,enqueteur,enqueteur,accord
+INT013,DEVEAU,enqueteur,enqueteur,enqueteur,accord
+INT013,SUREAULT,interroge,enqueteur,enqueteur,verification
+INT013,LEVESQUE,enqueteur,enqueteur,enqueteur,accord
+INT021,COADY,enqueteur,enqueteur,enqueteur,accord
+INT021,MORRIS,interroge,interroge,interroge,accord
+INT021,TROUTNER,interroge,enqueteur,enqueteur,verification
+INT022,FRASIER,interroge,enqueteur,enqueteur,verification
+INT022,MORRIS,interroge,interroge,interroge,accord
+INT022,LOONEY,enqueteur,enqueteur,enqueteur,accord
+INT022,HAMILTON,interroge,avocat,avocat,verification
+INT022,RIDDLE,enqueteur,enqueteur,enqueteur,accord
+INT026,INCONNU,inconnu,interroge,inconnu,verification
+INT029,DR,interroge,autre,autre,verification
+INT029,LORI BURDICK,enqueteur,enqueteur,enqueteur,accord
+INT029,LORNE KLOKEID,interroge,interroge,interroge,accord
+INT029,LOME KLOKEID,interroge,interroge,interroge,accord
+INT029,LOME KROKEID,interroge,interroge,interroge,accord
+INT029,DAMIAN BARRON,interroge,enqueteur,enqueteur,verification
+INT029,DAMIAN BANON,interroge,enqueteur,enqueteur,verification
+INT030,MR. HATCH,enqueteur,interroge,interroge,verification
+INT030,DET. SHARRIEFF,enqueteur,enqueteur,enqueteur,accord
+INT030,DET. WILLIAMS,enqueteur,enqueteur,enqueteur,accord
+INT033,MD,interroge,interroge,interroge,accord
+INT033,EP,interroge,enqueteur,enqueteur,verification
+INT033,MPC,enqueteur,enqueteur,enqueteur,accord
+INT033,NC,interroge,autre,autre,verification
+INT033,MW,interroge,enqueteur,enqueteur,verification
+INT033,LC,interroge,autre,autre,verification
+INT035,INCONNU,inconnu,autre,inconnu,verification
+INT038,Q,enqueteur,enqueteur,enqueteur,accord
+INT038,A,interroge,interroge,interroge,accord
+INT004,TC,enqueteur,enqueteur,enqueteur,accord
+INT004,VC,interroge,interroge,interroge,accord
+INT004,RF,interroge,enqueteur,enqueteur,verification
+INT004,AW,enqueteur,enqueteur,enqueteur,accord
+INT005,LC,interroge,interroge,interroge,accord
+INT005,NN,enqueteur,enqueteur,enqueteur,accord
+INT005,JS,enqueteur,enqueteur,enqueteur,accord
+INT005,JJ,enqueteur,enqueteur,enqueteur,accord
+INT005,LE,interroge,autre,autre,verification
+INT005,SS,enqueteur,enqueteur,enqueteur,accord
+INT005,TH,enqueteur,enqueteur,enqueteur,accord
+INT005,JD,enqueteur,enqueteur,enqueteur,accord
+INT005,TC,enqueteur,autre,enqueteur,verification
+INT006,RF,enqueteur,enqueteur,enqueteur,accord
+INT006,LD,interroge,interroge,interroge,accord
+INT006,WW,enqueteur,enqueteur,enqueteur,accord
+INT007,NN,enqueteur,enqueteur,enqueteur,accord
+INT007,GT,interroge,interroge,interroge,accord
+INT007,JJ,enqueteur,enqueteur,enqueteur,accord
+INT007,JD,enqueteur,enqueteur,enqueteur,accord
+INT007,TH,enqueteur,enqueteur,enqueteur,accord
+INT007,S,enqueteur,enqueteur,enqueteur,accord
+INT007,JI,enqueteur,enqueteur,enqueteur,accord
+INT007,OSS,enqueteur,enqueteur,enqueteur,accord
+INT010,DETECTIVE,enqueteur,enqueteur,enqueteur,accord
+INT010,RICHARD EUGENE GLOSSIP,interroge,interroge,interroge,accord
+INT010,POLICE OFFICER,interroge,enqueteur,enqueteur,verification
+INT011,DETECTIVE,enqueteur,enqueteur,enqueteur,accord
+INT011,RICHARD EUGENE GLOSSIP,interroge,interroge,interroge,accord
+INT014,Q,enqueteur,enqueteur,enqueteur,accord
+INT014,A,interroge,interroge,interroge,accord
+INT015,SWORN STATEMENT OF,interroge,autre,autre,verification
+INT015,CK,interroge,interroge,interroge,accord
+INT015,MD,interroge,enqueteur,enqueteur,verification
+INT015,DL,enqueteur,enqueteur,enqueteur,accord
+INT016,Q1,enqueteur,enqueteur,enqueteur,accord
+INT016,AT,interroge,interroge,interroge,accord
+INT016,A2,interroge,avocat,avocat,verification
+INT016,FILE NAME,interroge,autre,autre,verification
+INT018,DET,enqueteur,enqueteur,enqueteur,accord
+INT018,D. JOHNSON,interroge,interroge,interroge,accord
+INT019,MILHAM,enqueteur,enqueteur,enqueteur,accord
+INT019,FRAIPONT,enqueteur,enqueteur,enqueteur,accord
+INT019,ELLIOTT,interroge,interroge,interroge,accord
+INT019,FRATPONT,enqueteur,enqueteur,enqueteur,accord
+INT020,FRAIPONT,enqueteur,enqueteur,enqueteur,accord
+INT020,MILHAM,enqueteur,enqueteur,enqueteur,accord
+INT020,ELLIOTT,interroge,interroge,interroge,accord
+INT023,CRUMP,enqueteur,enqueteur,enqueteur,accord
+INT023,LAWLER,interroge,interroge,interroge,accord
+INT023,AWLER,interroge,interroge,interroge,accord
+INT023,RUMP,enqueteur,enqueteur,enqueteur,accord
+INT023,UMP,enqueteur,enqueteur,enqueteur,accord
+INT023,WLER,interroge,interroge,interroge,accord
+INT024,SCHILLER,enqueteur,enqueteur,enqueteur,accord
+INT024,LAWLER,interroge,interroge,interroge,accord
+INT024,MCCALL,interroge,avocat,avocat,verification
+INT024,SCHWEICKART,interroge,enqueteur,enqueteur,verification
+INT025,A,interroge,interroge,interroge,accord
+INT025,Q,enqueteur,enqueteur,enqueteur,accord
+INT027,INCONNU,inconnu,enqueteur,inconnu,verification
+INT028,A,enqueteur,enqueteur,enqueteur,accord
+INT028,D,interroge,interroge,interroge,accord
+INT028,PAUSE,interroge,autre,autre,verification
+INT031,INCONNU,inconnu,autre,inconnu,verification
+INT032,R,enqueteur,enqueteur,enqueteur,accord
+INT032,T,interroge,interroge,interroge,accord
+INT032,K,enqueteur,enqueteur,enqueteur,accord
+INT032,A,interroge,autre,autre,verification
+INT032,INV,enqueteur,enqueteur,enqueteur,accord
+INT034,JS,enqueteur,enqueteur,enqueteur,accord
+INT034,RC,enqueteur,enqueteur,enqueteur,accord
+INT034,BW,interroge,interroge,interroge,accord
+INT034,C,enqueteur,enqueteur,enqueteur,accord
+INT034,W,enqueteur,interroge,interroge,verification
+INT036,D,interroge,enqueteur,enqueteur,verification
+INT036,UF,interroge,enqueteur,enqueteur,verification
+INT036,H,enqueteur,interroge,interroge,verification
+INT036,W,interroge,enqueteur,enqueteur,verification
+INT037,MT,interroge,autre,autre,verification
+INT037,DR,enqueteur,enqueteur,enqueteur,accord
+INT037,ET,interroge,interroge,interroge,accord
+INT037,DB,interroge,enqueteur,enqueteur,verification
+INT039,MAHONEY,enqueteur,enqueteur,enqueteur,accord
+INT039,RAY,interroge,interroge,interroge,accord
+INT040,MAHONEY,enqueteur,enqueteur,enqueteur,accord
+INT040,MOOTS,interroge,interroge,interroge,accord
+INT041,A,interroge,enqueteur,autre,verification
+INT041,Q,enqueteur,interroge,autre,verification

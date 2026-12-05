@@ -8,7 +8,9 @@ Le LLM lit les repliques avec leur contexte et classe chaque replique d'enqueteu
 
   menace                   menace de peine plus lourde, de violence, de consequences pour les proches
   fausse_promesse          promesse de clemence, de liberation, d'aide en echange d'aveux
-  mensonge_preuves         preuves inventees ou exagerees ("on a ton ADN", "ton complice a avoue")
+  affirmation_preuves      preuves affirmees pour faire pression ("on a ton ADN", "ton complice a avoue") ;
+                           le LLM ne peut pas savoir si c'est faux : il ne parle de mensonge que si le texte
+                           le montre (avant le 3 dec. 2026 : "mensonge_preuves")
   minimisation             minimiser la gravite des faits pour obtenir un aveu
   pression_psychologique   accusation repetee, refus d'entendre les denegations, epuisement
   humiliation_insulte      insulte, moquerie, propos degradants
@@ -32,37 +34,78 @@ import argparse
 
 import pandas as pd
 
-from llm_commun import BD, MODEL, append_csv, ask_json, client, done_ids
+from llm_commun import BD, MODEL, append_csv, ask_json, client, done_ids, modele_courant
 
 TACTIQUES = BD / "tactiques_llm.csv"
 FAITS = BD / "fenetres_llm.csv"        # fenetres deja analysees (pour la reprise)
 DECISION = BD / "decision_finale.csv"
 WINDOW = 25                            # repliques envoyees ensemble, pour que le LLM ait le contexte
 MAX_CHARS = 700
-CATEGORIES = {"menace", "fausse_promesse", "mensonge_preuves", "minimisation", "pression_psychologique",
+CATEGORIES = {"menace", "fausse_promesse", "affirmation_preuves", "minimisation", "pression_psychologique",
               "humiliation_insulte", "non_respect_droits", "discrimination"}
 TACTIQUE_COLUMNS = ["replique_id", "doc_id", "categorie", "gravite", "justification", "citation", "modele"]
 
-SYSTEM = """Tu es un expert en ethique des interrogatoires de police (methodes PEACE et Reid,
-jurisprudence sur les aveux involontaires). On te donne une suite de repliques numerotees d'un
-interrogatoire (en anglais). Pour chaque replique marquee [A JUGER], dis si l'enqueteur utilise
-une tactique non ethique de cette grille :
-menace, fausse_promesse, mensonge_preuves, minimisation, pression_psychologique,
-humiliation_insulte, non_respect_droits, discrimination.
-Gravite : 1 = leger, 2 = net, 3 = grave (coercitif).
-Une question normale, meme insistante ou desagreable, n'est PAS une tactique non ethique.
-Le contexte (repliques precedentes) sert a juger, par exemple une demande d'avocat ignoree.
-Reponds uniquement en JSON :
-{"tactiques": [{"replique_id": "...", "categorie": "...", "gravite": 1, "justification": "une phrase en francais", "citation": "extrait court en anglais"}]}
-Si aucune replique n'est concernee : {"tactiques": []}"""
+SYSTEM = """Tu es un expert en éthique des interrogatoires de police (méthodes PEACE et Reid,
+jurisprudence sur les aveux involontaires). On te donne une suite de répliques numérotées d'un
+interrogatoire (en anglais). Pour chaque réplique marquée [A JUGER], dis si l'enquêteur utilise
+une tactique non éthique de cette grille :
+- menace : peine plus lourde, violence, conséquences pour les proches si la personne ne parle pas ;
+- fausse_promesse : clémence, libération, aide promise en échange d'aveux ;
+- affirmation_preuves : BLUFF ou EXAGÉRATION sur les preuves pour décourager la personne : preuves
+  annoncées de façon vague ou absolue ("I've got everything", "it's a slam dunk", "we have enough to
+  convict you, no question"), ou preuve que le texte montre fausse. Présenter normalement un témoignage,
+  un rapport médical ou un élément du dossier n'est PAS une tactique : c'est le travail d'enquête.
+  Gravité 2 au maximum. N'écris "mensonge" que si le texte lui-même montre que c'est faux ;
+- minimisation : présenter les faits comme moins graves ou excusables pour obtenir un aveu ;
+- pression_psychologique : refus RÉPÉTÉ d'écouter les dénégations, présomption de culpabilité affirmée
+  comme non discutable ("it's not a matter of if you did it", "your denials don't get you anywhere"),
+  épuisement. Une accusation directe isolée ("You beat him") n'est pas une tactique ;
+- humiliation_insulte : insulte, moquerie, propos dégradants envers la personne interrogée ;
+- non_respect_droits : demande d'avocat ou de silence ignorée ou découragée, droits mal expliqués ;
+- discrimination : propos sur l'origine, le genre, la religion, l'orientation, le handicap.
+Gravité :
+  3 = grave, de nature à rendre un aveu involontaire : menace de peine plus lourde ou de violence,
+      promesse de libération ou de clémence en échange d'aveux, demande d'avocat ou de silence ignorée
+      ou découragée, discrimination ;
+  2 = tactique nette, sans contrainte directe (minimisation appuyée, bluff sur les preuves, pression répétée) ;
+  1 = tactique légère ou ambiguë.
+
+Ce qui n'est PAS une tactique non éthique (ne le signale pas) :
+- une question directe sur les faits, même dure ou répétée une fois ("Why did you hit him?") ;
+- une demande d'attention ou de calme ("Look at me", "Calm down", "Listen") ;
+- une interruption isolée, un prénom prononcé pour reprendre la parole ("Dustin...") ;
+- reformuler ou répéter les mots de la personne pour vérifier ;
+- reprendre un juron ou un mot employé par la personne interrogée ;
+- confronter la personne à un témoignage ou à une preuve précise ("Abe told us he saw you", "the doctor
+  says these injuries are fresh") ;
+- une accusation directe isolée, ou dire qu'on ne croit pas la personne une fois ;
+- les formalités (lecture des droits, identité, offrir à boire).
+Ne signale une réplique que si la tactique y est clairement présente ; dans le doute, ne la signale pas.
+Le contexte (répliques précédentes) sert à juger, par exemple une demande d'avocat ignorée.
+
+Écris la justification en français correct, avec les accents, en une phrase.
+Réponds uniquement en JSON :
+{"tactiques": [{"replique_id": "...", "categorie": "...", "gravite": 1, "justification": "une phrase en français", "citation": "extrait court en anglais"}]}
+Si aucune réplique n'est concernée : {"tactiques": []}"""
+
+
+def gravite(t):
+    """Gravite bornee entre 1 et 3 (contrainte Oracle) ; 2 au maximum pour un bluff sur les preuves."""
+    try:
+        g = int(t.get("gravite") or 1)
+    except (TypeError, ValueError):
+        g = 1
+    g = min(max(g, 1), 3)
+    return min(g, 2) if t.get("categorie") == "affirmation_preuves" else g
 
 
 def load_repliques(docs):
     reps = pd.read_csv(BD / "repliques.csv")
-    if (BD / "roles_llm.csv").exists():          # roles corriges par le LLM a l'etape 05
-        roles = pd.read_csv(BD / "roles_llm.csv")[["doc_id", "locuteur", "role_llm"]]
-        reps = reps.merge(roles, on=["doc_id", "locuteur"], how="left")
-        reps["role"] = reps.role_llm.fillna(reps.role)
+    if (BD / "roles_llm.csv").exists():          # role final (etape 2), a defaut role propose par le LLM
+        roles = pd.read_csv(BD / "roles_llm.csv")
+        col = "role_final" if "role_final" in roles.columns else "role_llm"
+        reps = reps.merge(roles[["doc_id", "locuteur", col]], on=["doc_id", "locuteur"], how="left")
+        reps["role"] = reps[col].fillna(reps.role)
     if docs:
         reps = reps[reps.doc_id.isin(docs)]
     return reps.sort_values(["doc_id", "rang"])
@@ -89,9 +132,9 @@ def analyse(docs):
                 for t in out.get("tactiques") or []:
                     if t.get("replique_id") in a_juger and t.get("categorie") in CATEGORIES:
                         rows.append({"replique_id": t["replique_id"], "doc_id": doc_id,
-                                     "categorie": t["categorie"], "gravite": int(t.get("gravite") or 1),
+                                     "categorie": t["categorie"], "gravite": gravite(t),
                                      "justification": t.get("justification"), "citation": t.get("citation"),
-                                     "modele": MODEL})
+                                     "modele": modele_courant()})
             append_csv(rows, TACTIQUES, TACTIQUE_COLUMNS)
             append_csv([{"fenetre_id": fenetre_id, "doc_id": doc_id, "nb_tactiques": len(rows)}],
                        FAITS, ["fenetre_id", "doc_id", "nb_tactiques"])
@@ -120,7 +163,7 @@ def decision():
         rows.append({"doc_id": doc_id, "verdict_final": verdict, "verdict_moderation": verdict_mod,
                      "nb_tactiques": len(t), "gravite_max": g_max,
                      "nb_tactiques_graves": int((t.gravite >= 3).sum()),
-                     "tactiques_reperees": ", ".join(raisons) or None, "modele_llm": MODEL})
+                     "tactiques_reperees": ", ".join(raisons) or None, "modele_llm": ", ".join(sorted(t.modele.dropna().unique())) or MODEL})
     res = pd.DataFrame(rows)
     res.to_csv(DECISION, index=False, encoding="utf-8")
     return res

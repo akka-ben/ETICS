@@ -1,0 +1,23 @@
+{
+  "personne_interrogee": "Clarissa Ray",
+  "statut_personne": "victime",
+  "agence": "Bisbee Police Department",
+  "date_interrogatoire": null,
+  "infraction": "enlèvement et séquestration",
+  "droits_miranda_lus": "inconnu",
+  "avocat_demande": "non",
+  "avocat_present": "non",
+  "resume": "Clarissa Ray rapporte avoir été enlevée de force par son père, qui l'a traînée dans son véhicule jusqu'à son domicile. Elle explique avoir été séquestrée et menacée avant de réussir à s'échapper.",
+  "roles": {
+    "MAHONEY": {
+      "regles": "enqueteur",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    },
+    "RAY": {
+      "regles": "enqueteur",
+      "llm": "interroge",
+      "retenu": "interroge"
+    }
+  }
+}

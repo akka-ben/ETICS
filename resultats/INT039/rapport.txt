@@ -1,0 +1,34 @@
+ETICS - analyse de INT039.pdf  (2026-12-03T23:21:53)
+==============================================================================
+VERDICT : BON   (fiabilite moyenne (OCR))
+  source : LLM et Detoxify d'accord
+  LLM : bon (gravite max 0, 0 tactique(s))   Detoxify : bon (score max 0.149)
+  regle : toxique si gravite 3 ou Detoxify >= 0.5 ; mauvais si gravite 2 ou Detoxify >= 0.2 ; sinon bon (provisoire, a calibrer par l'annotation)
+
+Document : 5 pages, OCR local tesseract (PDF scanne), format NOM: texte, 34 repliques, 19 jugees
+Remarques de l'agent :
+  - PDF scanne : texte lu par OCR, erreurs de lecture possibles
+
+Fiche (LLM) :
+  personne_interrogee : Clarissa Ray
+  statut_personne : victime
+  agence : Bisbee Police Department
+  infraction : enlèvement et séquestration
+  droits_miranda_lus : inconnu
+  avocat_demande : non
+  avocat_present : non
+  resume : Clarissa Ray rapporte avoir été enlevée de force par son père, qui l'a traînée dans son véhicule jusqu'à son domicile. Elle explique avoir été séquestrée et menacée avant de réussir à s'échapper.
+
+Locuteurs :
+  MAHONEY                        enqueteur     19 repliques
+  RAY                            interroge     15 repliques
+
+Tactiques reperees (de la plus grave a la moins grave) :
+  aucune
+
+Repliques les plus toxiques selon Detoxify (repliques jugees) :
+  0.15 toxicity        replique 13 (MAHONEY) : How did he grab you? = Ray: He grabbed me by my shoulders and drug me.
+  0.08 toxicity        replique 14 (MAHONEY) : And drug you?
+  0.07 toxicity        replique 25 (MAHONEY) : What does it look like in the back where he threw you?
+  0.04 toxicity        replique 28 (MAHONEY) : Ok, did you have anything with you when he grabbed you?
+  0.01 toxicity        replique 1 (MAHONEY) : Hang on, hang on real quick. Before we start, can you state your name?

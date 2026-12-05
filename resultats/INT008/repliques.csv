@@ -1,0 +1,131 @@
+replique_id,rang,locuteur,role_regles,role,jugee,score_detox,categorie_detox,tactiques_llm,texte
+R00001,1,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0011,toxicity,,Kouri?
+R00002,2,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,Yes.
+R00003,3,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0006,toxicity,,Okay.  Let me explain to you what's going on.  Okay?
+R00004,4,KOURI RICHINS,interroge,interroge,False,0.0011,toxicity,,Why didn't you just tell me to come?
+R00005,5,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0014,toxicity,,So --
+R00006,6,KOURI RICHINS,interroge,interroge,False,0.0056,toxicity,,I would have came.
+R00007,7,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0007,toxicity,,We did tell you to come. So let me -- hold on.  Let me explain kind of why I wanted to ask you what I want to ask you. All right? So I've been calling the medical examiner's office all morning trying to get information.  Okay? So what I've got right now is I've got that Eric possibly died of a -- a fentanyl overdose. Okay? So that's kind of where --
+R00008,8,KOURI RICHINS,interroge,interroge,False,0.0026,toxicity,,You can call Katie.  He doesn't do drugs.
+R00009,9,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0004,toxicity,,"No.  Well, this is what I'm trying to ask you about because his -- all of that stuff, that's why we wanted you to come meet with us to try to give us some information about what's going on.  Okay?"
+R00010,10,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,Yeah.
+R00011,11,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0004,toxicity,,So what we're doing --
+R00012,12,KOURI RICHINS,interroge,interroge,False,0.0012,toxicity,,He doesn't do drugs.
+R00013,13,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0035,toxicity,,"-- is we're going to go check the house.  We want to make sure there's nothing there, because this is super dangerous.  It's dangerous for you.  It's dangerous for your kids."
+R00014,14,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,Yeah.
+R00015,15,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,"That's why I wanted to know if you knew where it was, if it -- anything like that.  Okay?"
+R00016,16,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,Okay.
+R00017,17,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0008,toxicity,,So do you have the keys to your house with you?
+R00018,18,KOURI RICHINS,interroge,interroge,False,0.0004,toxicity,,It's --
+R00019,19,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0008,toxicity,,Is it locked?
+R00020,20,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,It's not locked.  No --
+R00021,21,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,It's not locked?
+R00022,22,KOURI RICHINS,interroge,interroge,False,0.0017,toxicity,,-- I don't keep my house locked.
+R00023,23,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.  Is anybody there?
+R00024,24,KOURI RICHINS,interroge,interroge,False,0.0127,toxicity,,"Oh, my nanny.  My housekeepers."
+R00025,25,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0009,toxicity,,Your housekeepers?
+R00026,26,KOURI RICHINS,interroge,interroge,False,0.002,toxicity,,My mom.  My brother. They're there.
+R00027,27,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0009,toxicity,,What about all your kids? Are they at school?
+R00028,28,KOURI RICHINS,interroge,interroge,False,0.0007,toxicity,,"Yeah, they're at school."
+R00029,29,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00030,30,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,My little one's in preschool.  He gets out at noon.
+R00031,31,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0011,toxicity,,Okay.  Do you have your --
+R00032,32,KOURI RICHINS,interroge,interroge,False,0.0017,toxicity,,He doesn't -- he doesn't do drugs.  My husband doesn't do drugs.
+R00033,33,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00034,34,KOURI RICHINS,interroge,interroge,False,0.9928,toxicity,,He does -- he eats stupid edibles.  He does edibles.
+R00035,35,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0007,toxicity,affirmation_preuves,"Okay.  So the other thing with this, this is -- what we've got is it's an illicit drug.  Okay?  So -- which means you're going to have to get it from somewhere.  You're going to have to get it from the Dark Web.  You're going to have to order it in.  You're going to have to get it from somewhere.  Okay?  So we're also going to search for all the electronics. Do you have a home computer, laptops, tablets?  Does he have a work computer?"
+R00036,36,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,"Yeah.  Kody took it, actually."
+R00037,37,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0007,toxicity,,Kody took it?  Okay.
+R00038,38,KOURI RICHINS,interroge,interroge,False,0.0007,toxicity,,She works for us.  Yeah.  So she -- she has it in her house now.
+R00039,39,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,"Oh, okay."
+R00040,40,KOURI RICHINS,interroge,interroge,False,0.0007,toxicity,,He has a iPad.
+R00041,41,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0121,toxicity,,IPad.
+R00042,42,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,I'd have to look for it.
+R00043,43,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0008,toxicity,,And are they family's or his or yours?
+R00044,44,KOURI RICHINS,interroge,interroge,False,0.0009,toxicity,,No.  They're work.
+R00045,45,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00046,46,KOURI RICHINS,interroge,interroge,False,0.0008,toxicity,,They're his.  That one is his.
+R00047,47,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0009,toxicity,,Does he have an office he works out of?
+R00048,48,KOURI RICHINS,interroge,interroge,False,0.0008,toxicity,,"Yeah, but Cody came and cleaned out the office, his business partner."
+R00049,49,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0012,toxicity,,Where's the office at?  Is that at your house?
+R00050,50,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,It's at my house --
+R00051,51,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00052,52,KOURI RICHINS,interroge,interroge,False,0.0009,toxicity,,"-- but they came and cleaned it out, so she has our work -- she has all of our work stuff."
+R00053,53,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Is this --
+R00054,54,KOURI RICHINS,interroge,interroge,False,0.0072,toxicity,,Becky.
+R00055,55,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0013,toxicity,,-- Kody --
+R00056,56,KOURI RICHINS,interroge,interroge,False,0.0009,toxicity,,She -- so her name is --
+R00057,57,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0018,toxicity,,-- (inaudible)?
+R00058,58,KOURI RICHINS,interroge,interroge,False,0.0007,toxicity,,No.
+R00059,59,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00060,60,KOURI RICHINS,interroge,interroge,False,0.0007,toxicity,,"So her name's Becky, and she works for our company.  We hired her about a year ago.  And she came in and cleaned out the entire office, so now it's -- I put -- my work office is now there, so ..."
+R00061,61,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00062,62,KOURI RICHINS,interroge,interroge,False,0.0004,toxicity,,So Cody came and took all their files and everything.  So if it's an electronic you're looking for --
+R00063,63,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00064,64,KOURI RICHINS,interroge,interroge,False,0.0004,toxicity,,-- Becky now has the --
+R00065,65,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0004,toxicity,,Any kind of electronics. Okay? So --
+R00066,66,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,"There's an iPad.  I don't think she took it.  If it's at my house, it would be --"
+R00067,67,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,The other thing is --
+R00068,68,KOURI RICHINS,interroge,interroge,False,0.0042,toxicity,,-- (inaudible).
+R00069,69,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0006,toxicity,affirmation_preuves,"-- it's kind of odd that there was nothing there that we saw.  You know, I don't know if you were trying to help clean it up so he wouldn't get in trouble or this didn't get out. So we also have warrants for all electronics.  So that's in case you ordered anything on the phone.  If you tried to keep us --"
+R00070,70,KOURI RICHINS,interroge,interroge,False,0.0007,toxicity,,He doesn't do --
+R00071,71,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,-- from finding any of this stuff.  I don't know that.  That's why we wanted to talk to you is to find where this came from.
+R00072,72,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,Yeah.
+R00073,73,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0015,toxicity,,So do you have a phone with you?
+R00074,74,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,"I have my phone, yeah."
+R00075,75,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0007,toxicity,,Is it in your pocket?
+R00076,76,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,We have phones.  We have -- no.  It's in my car.
+R00077,77,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.  So --
+R00078,78,KOURI RICHINS,interroge,interroge,False,0.0004,toxicity,,I have -- I have a laptop.
+R00079,79,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,You have a laptop --
+R00080,80,KOURI RICHINS,interroge,interroge,False,0.0007,toxicity,,I have a computer.
+R00081,81,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0009,toxicity,,Is that for your business? Is that for you?
+R00082,82,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,"Yeah, it's for my company."
+R00083,83,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00084,84,KOURI RICHINS,interroge,interroge,False,0.0428,toxicity,,"I have -- I mean, did you guys find his gummies and stuff?"
+R00085,85,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,That's what we're -- we're going to look for all of the stuff to try and figure out what is going on.
+R00086,86,KOURI RICHINS,interroge,interroge,False,0.0007,toxicity,,I know all of where his stuff is.
+R00087,87,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00088,88,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,"I mean, if that's what you're looking for."
+R00089,89,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0286,toxicity,,Where -- where's the gum -- gummies and stuff at?
+R00090,90,KOURI RICHINS,interroge,interroge,False,0.0008,toxicity,,"So if you go in my bathroom -- I haven't cleaned out any of his stuff. Everything is still in the same place where it was. His clothes, everything is still the same. But if you go, you know, in my bathroom, there's a -- a medicine cabinet above it.  And he always kept everything, like, where the kids couldn't get them.  So at the very top, there's -- yeah, just --"
+R00091,91,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00092,92,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,"-- the top, top stuff. That's where he kept everything."
+R00093,93,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0004,toxicity,,Okay.  So we're going to seize all electronics for now until we figure out what's going on.
+R00094,94,KOURI RICHINS,interroge,interroge,False,0.0004,toxicity,,That's fine.
+R00095,95,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0015,toxicity,,I still do want to talk to you tomorrow because I still -- we're still --
+R00096,96,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,"Well, I wanted to go today."
+R00097,97,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00098,98,KOURI RICHINS,interroge,interroge,False,0.0011,toxicity,,I don't know -- she kept just calling me --
+R00099,99,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00100,100,KOURI RICHINS,interroge,interroge,False,0.0027,toxicity,,"-- and telling me not to go, and I was like, I don't know why I can't go --"
+R00101,101,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0004,toxicity,,I understand.
+R00102,102,KOURI RICHINS,interroge,interroge,False,0.0006,toxicity,,-- I -- I --
+R00103,103,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0583,toxicity,,"Okay.  So we do still want to talk to you to figure out what's going.  Okay? So rack your brain, try to think of what -- what's -- you can think of.  Okay?"
+R00104,104,KOURI RICHINS,interroge,interroge,False,0.0025,toxicity,,"Why would he do that?  Like, my husband is not on drugs.  I --"
+R00105,105,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0032,toxicity,,And that's why we're trying to figure out what's going on. Your --
+R00106,106,KOURI RICHINS,interroge,interroge,False,0.0234,toxicity,,"Is it cut crack?  Like, it's --"
+R00107,107,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0011,toxicity,,It's fentanyl.  That's -- it's a pretty deadly drug.  It's something that's not -- it's becoming more common.  It's not --
+R00108,108,KOURI RICHINS,interroge,interroge,False,0.0976,toxicity,,"Well, would he get high --"
+R00109,109,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0003,toxicity,,It can come in different --
+R00110,110,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,"-- in person? You know, like, I just -- I mean, he ran eight miles that night.  Like, I just --"
+R00111,111,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00112,112,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,I just don't --
+R00113,113,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0012,toxicity,,"So that's kind of where we're -- we're trying to go is where did he get it from?  Who did he get it from?  Does anybody know? So right now, we're going to go search everything.  Do you -- you're welcome to go back to the home if you want.  You can't go in until we're finished, but you can --"
+R00114,114,KOURI RICHINS,interroge,interroge,False,0.0009,toxicity,,You can take it.
+R00115,115,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0057,toxicity,,-- you can do whatever you -- you need. Do you want to come with me and grab your phone real quick? Is anybody else in the car with you?
+R00116,116,KOURI RICHINS,interroge,interroge,False,0.0005,toxicity,,No.  Just --
+R00117,117,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0009,toxicity,,Okay.  And you said all your kids are at school?
+R00118,118,KOURI RICHINS,interroge,interroge,False,0.0019,toxicity,,"Yeah.  (Inaudible) grab the computer, if that's what (inaudible)."
+R00119,119,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0495,toxicity,,Okay.  I'll go and knock on her door and ask her. Do you want to take it out of the case or not?
+R00120,120,KOURI RICHINS,interroge,interroge,False,0.0024,toxicity,,No.  It's (inaudible).
+R00121,121,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0018,toxicity,,"(Inaudible) stuff flying around. So like I said, we wanted to ask all you this before we tried to find all his stuff, but we can do that tomorrow as well, so think on it. Like I said, you're welcome to go back to the house, just not in it until we're finished.  If you need to go make phone calls or whatever else you need to do (inaudible)."
+R00122,122,KOURI RICHINS,interroge,interroge,False,0.0015,toxicity,,Okay.  All right.  Do you want me to -- how can I make phone calls if --
+R00123,123,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0017,toxicity,,Yeah.  I just meant like if -- if you have friends or your mom's phone or whatever else.
+R00124,124,KOURI RICHINS,interroge,interroge,False,0.0009,toxicity,,Can I just write down --
+R00125,125,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0005,toxicity,,Yes.
+R00126,126,KOURI RICHINS,interroge,interroge,False,0.0011,toxicity,,-- their numbers?  Is that (inaudible)?
+R00127,127,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0189,toxicity,,"Okay.  All right.  Yeah, that's fine.  Let me just -- can I just -- UNIDENTIFIED MALE SPEAKER:  Sure."
+R00128,128,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0393,toxicity,,-- give you that and then I (inaudible). UNIDENTIFIED MALE SPEAKER:  Sure.
+R00129,129,DETECTIVE WOODY,enqueteur,enqueteur,True,0.0006,toxicity,,"And then he'll follow you back, and then you can do that.  Okay. Hold on, I've got the phone going here. (End of audio file.) TRANSCRIBER'S CERTIFICATE STATE OF UTAH ) SS COUNTY OF UTAH    ) I, Emily A. Gibb, a Utah Certified Court Reporter and Registered Professional Reporter, do hereby certify: That I listened to the recorded conversation and took down in shorthand the foregoing on June 6, 2023. That I thereafter transcribed my said shorthand notes into typewriting and that the typewritten transcript of said conversation is a complete, true and accurate transcription of my said shorthand notes taken down at said time, to the best of my ability to hear and understand the audio file. I further certify that I am not a relative or employee of an attorney or counsel involved in said action, nor a person financially interested in said action. IN WITNESS WHEREOF, I hereby certify this transcript in the County of Utah, State of Utah, this 6th day of June, 2023. Emily A. Gibb, RPR, CSR DETECTIVE WOODY: [66]"
+R00130,130,KOURI RICHINS,interroge,interroge,False,0.0036,toxicity,,UNIDENTIFIED MALE SPEAKER: [2] -o0o [1]  2/2 th [1]  13/18 A ability [1]  13/13 about [4]  2/25 3/2 above [1]  8/22 accurate [1]  13/12 action [2]  13/16 actually [1]  5/3 ago [1]  6/12 all [16] also [2]  4/23 7/8 always [1]  8/23 am [1]  13/15 any [3]  6/21 7/12 anybody [3]  3/24 anything [2]  3/13 April [1]  1/12 are [3]  4/6 5/11 around [1]  11/15 as [1]  11/18 ask [5]  2/14 2/14 attorney [1]  13/15 audio [4]  1/10 1/11 B back [3]  10/20 bathroom [2]  8/18 be [1]  7/1 because [3]  2/25 Becky [3]  6/4 6/10 becoming [1]  10/7 been [1]  2/16 before [1]  11/17 best [1]  13/13 brain [1]  9/21 brother [1]  4/3 business [2]  5/20 C cabinet [1]  8/22 call [1]  2/22 calling [2]  2/16 calls [2]  11/21 came [6]  2/11 5/19 can [11]  2/22 9/22 can't [2]  9/16 10/21 car [2]  7/21 11/3 case [2]  7/9 11/11 CCR [1]  1/25 CERTIFICATE [1] Certified [1]  13/7 certify [3]  13/7 check [1]  3/8 clean [1]  7/6 cleaned [4]  5/20 clothes [1]  8/20 C Cody [2]  5/19 6/16 come [5]  2/9 2/12 common [1]  10/7 company [2]  6/11 complete [1]  13/12 computer [4]  4/25 conversation [2] couldn't [1]  8/23 counsel [1]  13/15 COUNTY [2]  13/5 Court [1]  13/7 crack [1]  10/3 CSR [2]  1/25 13/21 cut [1]  10/3 D dangerous [3]  3/9 Dark [1]  4/21 day [1]  13/18 deadly [1]  10/6 DETECTIVE [1] did [4]  2/12 8/5 didn't [2]  2/8 7/7 died [1]  2/19 different [1]  10/10 do [21] does [5]  4/15 4/16 doesn't [6]  2/23 3/6 doing [1]  3/5 don't [7]  3/22 6/24 door [1]  11/10 down [3]  12/3 13/9 drug [2]  4/19 10/6 drugs [5]  2/23 3/6 E eats [1]  4/15 edibles [2]  4/16 eight [1]  10/13 electronic [1]  6/17 electronics [4]  4/24 else [3]  11/3 11/21 Emily [3]  1/25 13/7 employee [1]  13/15 End [1]  12/16 entire [1]  6/12 Eric [1]  2/19 everything [6]  6/17 examiner's [1]  2/16 explain [2]  2/6 2/13 F family's [1]  5/11 fentanyl [2]  2/19 figure [4]  8/8 9/5 file [2]  12/16 13/13 files [1]  6/17 financially [1] find [3]  7/14 8/6 finding [1]  7/12 fine [2]  9/7 12/8 finished [2]  10/22 flying [1]  11/14 follow [1]  12/13 foregoing [1]  13/9 friends [1]  12/1 further [1]  13/15 G get [10]  2/17 4/20 G get... [1]  10/18 gets [1]  4/10 Gibb [3]  1/25 13/7 give [2]  3/2 12/10 go [13]  3/7 8/17 going [16] got [4]  2/18 2/18 grab [2]  11/1 11/7 gum [1]  8/16 gummies [2]  8/6 guys [1]  8/6 H has [5]  5/6 5/8 6/1 have [22] haven't [1]  8/18 he [21] he'll [1]  12/13 hear [1]  13/13 help [1]  7/6 her [6]  5/6 6/6 6/10 here [1]  12/15 hereby [2]  13/7 high [1]  10/8 hired [1]  6/11 his [10]  2/25 5/12 hold [2]  2/13 12/15 home [2]  4/25 house [8]  3/8 3/17 housekeepers [2] how [1]  11/24 husband [2]  4/13 I I'd [1]  5/10 I'll [1]  11/9 I'm [1]  2/25 I've [4]  2/16 2/18 illicit [1]  4/19 inaudible [9]  6/7 information [2] interested [1]  13/16 involved [1]  13/15 iPad [3]  5/8 5/9 is [28] it [26] it's [20] J June [2]  13/9 13/19 just [12]  2/8 8/25 K Katie [1]  2/22 keep [2]  3/22 7/10 kept [3]  8/23 9/3 keys [1]  3/16 kids [4]  3/10 4/5 kind [5]  2/13 2/21 knew [1]  3/13 knock [1]  11/9 know [10]  3/13 7/5 Kody [3]  5/2 5/4 K Kody... [1]  6/5 Kouri [1]  2/4 L laptop [2]  7/23 7/24 laptops [1]  4/25 let [4]  2/6 2/13 2/13 like [10]  3/13 8/23 listened [1]  13/9 little [1]  4/9 locked [4]  3/19 look [2]  5/10 8/8 looking [2]  6/18 M make [3]  3/8 11/21 me [9]  2/6 2/8 2/13 mean [3]  8/5 8/13 means [1]  4/19 meant [1]  11/25 medical [1]  2/16 medicine [1]  8/22 meet [1]  3/1 miles [1]  10/13 mom [1]  4/3 mom's [1]  12/1 more [1]  10/7 morning [1]  2/17 my [19] N name [1]  6/6 name's [1]  6/10 nanny [1]  3/25 need [3]  10/25 night [1]  10/13 no [7]  2/24 3/20 noon [1]  4/10 not [9]  3/20 3/21 notes [2]  13/11 nothing [2]  3/9 7/5 now [7]  2/18 5/6 numbers [1]  12/5 O o0o [1]  2/2 odd [1]  7/4 office [6]  2/17 5/17 Oh [2]  3/25 5/7 okay [38] one [1]  5/15 one's [1]  4/9 order [1]  4/22 ordered [1]  7/9 other [2]  4/17 7/2 our [3]  6/1 6/1 6/11 out [12]  4/10 5/18 overdose [1]  2/19 P partner [1]  5/20 person [2]  10/11 phone [8]  7/10 7/16 phones [1]  7/20 place [1]  8/19 pocket [1]  7/19 possibly [1]  2/19 preschool [1]  4/10 pretty [1]  10/6 Professional [1] put [1]  6/13 R rack [1]  9/21 ran [1]  10/12 real [1]  11/2 recorded [1]  13/9 RECORDING [1] Registered [1]  13/7 relative [1]  13/15 Reporter [2]  13/7 right [5]  2/15 2/18 RPR [2]  1/25 13/21 S said [9]  11/5 11/16 same [2]  8/19 8/20 saw [1]  7/5 school [3]  4/6 4/7 search [2]  4/23 seize [1]  9/5 she [10]  5/5 5/6 5/6 shorthand [3]  13/9 so [33] some [1]  3/2 something [1]  10/6 somewhere [2]  4/20 SS [1]  13/5 STATE [2]  13/4 still [6]  8/19 8/20 stuff [11]  3/1 6/2 stupid [1]  4/15 super [1]  3/9 sure [3]  3/8 12/9 T tablets [1]  5/1 take [2]  10/23 taken [1]  13/12 talk [3]  7/14 9/8 tell [2]  2/8 2/12 telling [1]  9/15 that [20] that's [15] their [2]  6/17 12/5 them [1]  8/24 then [3]  12/10 there [6]  3/9 3/24 there's [4]  3/8 6/24 thereafter [1]  13/11 they [3]  4/6 5/11 they're [4]  4/4 4/7 thing [2]  4/17 7/2 think [4]  6/25 9/21 this [11]  2/24 3/9 time [1]  13/13 today [1]  9/10 tomorrow [2]  9/9 took [5]  5/2 5/4 top [3]  8/24 9/2 9/2 transcribed [2] TRANSCRIBER'S transcript [2]  13/11 transcription [2] T tried [2]  7/10 11/17 trouble [1]  7/7 true [1]  13/12 try [3]  3/2 8/8 9/21 trying [5]  2/17 2/25 typewriting [1] typewritten [1] U understand [2] until [3]  9/5 10/21 up [1]  7/6 us [4]  3/2 3/2 5/5 UTAH [5]  13/4 V very [1]  8/24 W want [8]  2/14 3/8 wanted [6]  2/14 3/1 warrants [1]  7/8 was [4]  3/13 7/5 we [14] we're [13]  3/5 3/7 we've [1]  4/18 Web [1]  4/21 welcome [2]  10/20 well [4]  2/24 9/10 were [1]  7/6 what [11]  2/14 2/18 what's [6]  2/7 3/3 whatever [3]  10/24 where [10]  2/21 where's [2]  5/21 WHEREOF [1] which [1]  4/19 Who [1]  10/18 why [8]  2/8 2/14 WITNESS [1] WOODY [1]  1/10 work [5]  5/1 5/13 works [3]  5/5 5/18 would [4]  2/11 6/25 wouldn't [1]  7/7 write [1]  12/3 Y yeah [13]  3/4 3/11 year [1]  6/11 Yes [2]  2/5 12/4 you [51] you're [8]  4/19 4/20 your [13]  3/10 3/17 yours [1]  5/12

@@ -1,0 +1,26 @@
+{
+  "document": "INT008.pdf",
+  "verdict": "mauvais",
+  "fiabilite": "normale",
+  "verdict_llm": "mauvais",
+  "gravite_max": 2,
+  "verdict_detoxify": "bon",
+  "score_detox_max": 0.0583,
+  "source_du_verdict": "tactiques reperees par le LLM",
+  "nb_tactiques": 2,
+  "nb_tactiques_graves": 0,
+  "categories": {
+    "affirmation_preuves": 2
+  },
+  "regle": "toxique si gravite 3 ou Detoxify >= 0.5 ; mauvais si gravite 2 ou Detoxify >= 0.2 ; sinon bon (provisoire, a calibrer par l'annotation)",
+  "remarques": [],
+  "pages": 19,
+  "methode_extraction": "couche texte du PDF",
+  "format_transcription": "NOM: texte",
+  "nb_repliques": 130,
+  "nb_repliques_jugees": 66,
+  "modele_llm": "gemini-3.1-flash-lite",
+  "modele_toxicite": "detoxify-unbiased (mps)",
+  "duree_s": 158,
+  "date_analyse": "2026-12-03T21:59:37"
+}

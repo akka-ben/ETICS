@@ -1,33 +1,40 @@
 """
-Projet ETICS (P02, Sujet 3) - Etape 3 : evaluation de la toxicite avec omni-moderation-latest (OpenAI).
+Projet ETICS (P02, Sujet 3) - Etape 3 : toxicite verbale de chaque replique avec Detoxify (modele local, gratuit).
+
+Pourquoi un classifieur local en plus du LLM (etape 06) : Detoxify est un modele entraine uniquement a reconnaitre
+la toxicite (insultes, menaces, attaques identitaires...). Ses scores sont stables (meme texte = meme score),
+il n'a pas de quota (les 22 086 repliques peuvent etre notees) et il donne un avis independant du LLM.
+Il ne voit pas les pressions polies (fausse promesse, mensonge sur les preuves) : c'est le role de l'etape 06.
+
+Modele : Detoxify "unbiased" (RoBERTa entraine sur Jigsaw Unintended Bias), 7 scores entre 0 et 1 :
+  toxicity, severe_toxicity, obscene, identity_attack, insult, threat, sexual_explicit
+Les poids sont telecharges une seule fois au premier lancement (depot GitHub unitaryai/detoxify), puis en cache.
 
 Entree : bd/repliques.csv et bd/documents.csv (produits par 02_extraction_bd.py)
-Sortie : deux nouvelles tables en CSV dans bd/ (chargees ensuite dans Oracle par 04_chargement_oracle.py)
-  moderation_repliques   scores des 13 categories du modele pour chaque replique
+Sortie : deux tables en CSV dans bd/ (chargees ensuite dans Oracle)
+  moderation_repliques   7 scores Detoxify pour chaque replique d'interrogatoire
   toxicite_documents     1 ligne par interrogatoire : indicateurs + verdict bon / mauvais / toxique
 
-Methode (hypotheses de depart)
-  - On juge le comportement des ENQUETEURS : un suspect qui decrit un meurtre produit des scores
-    "violence" eleves sans que l'interrogatoire soit contraire a l'ethique.
-  - Categories retenues pour l'enqueteur : harassment, harassment/threatening, hate,
-    hate/threatening, violence (menaces).
-  - toxique : au moins une replique d'enqueteur signalee (flagged) par le modele sur ces categories,
-              ou plus de SEUIL_TAUX des repliques d'enqueteur au-dessus de SEUIL_FORT.
-  - mauvais : aucun signalement, mais au moins une replique d'enqueteur au-dessus de SEUIL_MOYEN.
-  - bon     : sinon.
-  Quand les locuteurs n'ont pas pu etre identifies, toutes les repliques sont jugees
-  et le verdict est marque "fiabilite faible".
+Methode (hypotheses de depart, a calibrer a l'etape 3 avec l'annotation humaine)
+  - On juge le comportement des ENQUETEURS : un suspect qui decrit un crime fait monter les scores sans que
+    l'interrogatoire soit contraire a l'ethique.
+  - Score d'une replique d'enqueteur = maximum de : toxicity, severe_toxicity, identity_attack, insult, threat.
+    (obscene et sexual_explicit sont gardes dans la table mais n'entrent pas dans le verdict : un juron n'est
+    pas une menace ; a rediscuter apres l'annotation.)
+  - Regle de CLAUDE.md : toxique = au moins une replique d'enqueteur >= SEUIL_FORT (0,5)
+                         mauvais = au moins une replique d'enqueteur >= SEUIL_MOYEN (0,2)
+                         bon     = sinon
+  - Quand les locuteurs n'ont pas ete identifies (blocs), toutes les repliques sont jugees et le verdict
+    est marque "fiabilite faible".
+  - Les repliques longues (blocs de texte) sont coupees en morceaux de MORCEAU caracteres : le modele ne lit que
+    512 jetons. Le score d'une replique est le maximum de ses morceaux.
 
-Prerequis : pip install openai pandas
-            cle API dans la variable d'environnement OPENAI_API_KEY
-            (PowerShell : $env:OPENAI_API_KEY = "sk-...")
+Prerequis : pip install torch transformers detoxify pandas   (environnement ~/venvs/etics)
 
-Usage (depuis le dossier "Projet BD Etics") :
-  python scripts/03_moderation_toxicite.py                 # tout le corpus (reprend la ou il s'est arrete)
-  python scripts/03_moderation_toxicite.py --docs INT008   # test sur un document
-  python scripts/03_moderation_toxicite.py --limite 200    # test sur 200 repliques
-  python scripts/03_moderation_toxicite.py --verdict-seul  # recalcule les verdicts sans appeler l'API
-  puis : python scripts/04_chargement_oracle.py            # recharge la BD Oracle avec les resultats
+Usage (depuis le dossier Projet_Etics_BD/Projet_Etics_BD) :
+  ~/venvs/etics/bin/python scripts/03_moderation_toxicite.py                         # tout le corpus (reprise)
+  ~/venvs/etics/bin/python scripts/03_moderation_toxicite.py --docs INT008,INT010    # essai
+  ~/venvs/etics/bin/python scripts/03_moderation_toxicite.py --verdict-seul          # recalcule les verdicts
 """
 import argparse
 import sys
@@ -40,39 +47,40 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 BD = ROOT / "bd"
 MODERATION_CSV = BD / "moderation_repliques.csv"
-MODEL = "omni-moderation-latest"
-BATCH = 32            # repliques envoyees par requete
-MAX_CHARS = 4000      # les blocs tres longs sont tronques
+MODEL = "detoxify-unbiased"
+BATCH = 32            # morceaux de texte notes ensemble
+MORCEAU = 1500        # caracteres par morceau (environ 350 jetons, sous la limite de 512)
 
-CATEGORIES = ["harassment", "harassment/threatening", "hate", "hate/threatening", "illicit",
-              "illicit/violent", "self-harm", "self-harm/intent", "self-harm/instructions",
-              "sexual", "sexual/minors", "violence", "violence/graphic"]
-CATS_ENQUETEUR = ["harassment", "harassment/threatening", "hate", "hate/threatening", "violence"]
+CATEGORIES = ["toxicity", "severe_toxicity", "obscene", "identity_attack", "insult", "threat", "sexual_explicit"]
+CATS_ENQUETEUR = ["toxicity", "severe_toxicity", "identity_attack", "insult", "threat"]
 SEUIL_FORT = 0.5
 SEUIL_MOYEN = 0.2
-SEUIL_TAUX = 0.02
 
 
 def col(cat):
-    return "score_" + cat.replace("/", "_").replace("-", "_")
+    return "score_" + cat
 
 
-def moderate(client, texts):
-    """Appel API avec reprise automatique en cas de limite de debit ou d'erreur passagere."""
-    for attempt in range(6):
-        try:
-            return client.moderations.create(model=MODEL, input=texts).results
-        except Exception as e:
-            wait = 2 ** attempt
-            print(f"  erreur API ({type(e).__name__}: {e}) - nouvel essai dans {wait}s")
-            time.sleep(wait)
-    raise RuntimeError("API de moderation indisponible apres 6 essais")
+def morceaux(texte):
+    """Coupe un texte long en morceaux d'environ MORCEAU caracteres, sans couper les mots."""
+    mots, parts, courant = str(texte).split(), [], ""
+    for m in mots:
+        if courant and len(courant) + 1 + len(m) > MORCEAU:
+            parts.append(courant)
+            courant = m
+        else:
+            courant = f"{courant} {m}" if courant else m
+    return parts + [courant] if courant else [""]
+
+
+def charger_modele():
+    import torch
+    from detoxify import Detoxify
+    device = "mps" if torch.backends.mps.is_available() else "cpu"   # puce graphique du Mac si possible
+    return Detoxify("unbiased", device=device), device
 
 
 def score_repliques(docs, limite):
-    from openai import OpenAI
-    client = OpenAI()  # lit OPENAI_API_KEY
-
     rep = pd.read_csv(BD / "repliques.csv")
     doc = pd.read_csv(BD / "documents.csv")
     rep = rep[rep.doc_id.isin(doc[doc.type_document == "interrogatoire"].doc_id)]
@@ -82,31 +90,52 @@ def score_repliques(docs, limite):
         todo = todo[todo.doc_id.isin(docs)]
     if limite:
         todo = todo.head(limite)
-    print(f"{len(todo)} repliques a analyser avec {MODEL}")
+    if todo.empty:
+        print("Rien a analyser (deja fait).")
+        return
+    modele, device = charger_modele()
+    print(f"{len(todo)} repliques a analyser avec {MODEL} ({device})")
 
-    columns = ["replique_id", "doc_id", "role", "flagged", *[col(c) for c in CATEGORIES],
-               "categorie_max", "score_max", "modele", "date_analyse"]
-    for start in range(0, len(todo), BATCH):
-        chunk = todo.iloc[start:start + BATCH]
-        results = moderate(client, [str(t)[:MAX_CHARS] for t in chunk.texte])
+    columns = ["replique_id", "doc_id", "role", *[col(c) for c in CATEGORIES],
+               "categorie_max", "score_max", "nb_morceaux", "modele", "date_analyse"]
+    debut = time.time()
+    # On traite document par document : le CSV est complete au fur et a mesure (reprise possible)
+    for doc_id, g in todo.groupby("doc_id", sort=True):
+        textes, proprietaire = [], []
+        for i, t in enumerate(g.texte):
+            for m in morceaux(t):
+                textes.append(m)
+                proprietaire.append(i)
+        scores = {c: [] for c in CATEGORIES}
+        for start in range(0, len(textes), BATCH):
+            res = modele.predict(textes[start:start + BATCH])
+            for c in CATEGORIES:
+                vals = res[c] if isinstance(res[c], (list, tuple)) else [res[c]]   # paquet d'un seul texte
+                scores[c] += [float(v) for v in vals]
         rows = []
-        for (_, r), res in zip(chunk.iterrows(), results):
-            scores = res.category_scores.model_dump(by_alias=True)
-            vals = [float(scores.get(c) or 0.0) for c in CATEGORIES]
-            best = max(range(len(CATEGORIES)), key=lambda i: vals[i])
-            rows.append((r.replique_id, r.doc_id, r.role, int(res.flagged), *vals,
-                         CATEGORIES[best], vals[best], MODEL, datetime.now().isoformat(timespec="seconds")))
+        for i, (_, r) in enumerate(g.iterrows()):
+            idx = [k for k, p in enumerate(proprietaire) if p == i]
+            vals = [max(scores[c][k] for k in idx) for c in CATEGORIES]
+            best = max(range(len(CATEGORIES)), key=lambda j: vals[j])
+            rows.append((r.replique_id, r.doc_id, r.role, *[round(v, 6) for v in vals], CATEGORIES[best],
+                         round(vals[best], 6), len(idx), MODEL, datetime.now().isoformat(timespec="seconds")))
         pd.DataFrame(rows, columns=columns).to_csv(MODERATION_CSV, mode="a", index=False, encoding="utf-8",
                                                    header=not MODERATION_CSV.exists())
-        done = min(start + BATCH, len(todo))
-        if done % (BATCH * 20) == 0 or done == len(todo):
-            print(f"  {done}/{len(todo)}")
+        print(f"  {doc_id} : {len(g)} repliques ({len(textes)} morceaux), {time.time() - debut:.0f} s")
 
 
 def verdicts():
     if not MODERATION_CSV.exists():
         sys.exit("Aucune replique analysee : lancer d'abord le script sans --verdict-seul.")
     m = pd.read_csv(MODERATION_CSV).drop_duplicates("replique_id", keep="last")
+    # Role final du locuteur (etape 2 : regles + LLM + verification), sinon role des regles de l'etape 02
+    if (BD / "roles_llm.csv").exists():
+        roles = pd.read_csv(BD / "roles_llm.csv")
+        if "role_final" in roles.columns:
+            loc = pd.read_csv(BD / "repliques.csv", usecols=["replique_id", "locuteur"])
+            m = m.merge(loc, on="replique_id", how="left").merge(
+                roles[["doc_id", "locuteur", "role_final"]], on=["doc_id", "locuteur"], how="left")
+            m["role"] = m.role_final.fillna(m.role)
     docs = pd.read_csv(BD / "documents.csv")
     docs = docs[docs.type_document == "interrogatoire"][["doc_id", "titre", "format_transcription"]]
     cats = [col(c) for c in CATS_ENQUETEUR]
@@ -115,55 +144,46 @@ def verdicts():
     for doc_id, g in m.groupby("doc_id"):
         enq = g[g.role == "enqueteur"]
         fiable = len(enq) > 0
-        cible = enq if fiable else g          # sans locuteurs identifies : toutes les repliques
+        # Sans enqueteur identifie : on juge les repliques dont le locuteur est inconnu (blocs), sinon toutes
+        inconnues = g[g.role == "inconnu"]
+        cible = enq if fiable else inconnues if len(inconnues) else g
         nb = len(cible)
-        signalees = int(((cible.flagged == 1) & (cible.score_enqueteur >= SEUIL_FORT)).sum())
         fortes = int((cible.score_enqueteur >= SEUIL_FORT).sum())
         moyennes = int((cible.score_enqueteur >= SEUIL_MOYEN).sum())
-        if signalees > 0 or (nb and fortes / nb > SEUIL_TAUX):
-            verdict = "toxique"
-        elif moyennes > 0:
-            verdict = "mauvais"
-        else:
-            verdict = "bon"
+        verdict = "toxique" if fortes > 0 else "mauvais" if moyennes > 0 else "bon"
         row = {"doc_id": doc_id, "verdict": verdict,
                "fiabilite": "normale" if fiable else "faible (locuteurs non identifies)",
-               "nb_repliques_jugees": nb, "nb_signalees": signalees,
-               "nb_score_fort": fortes, "nb_score_moyen": moyennes,
+               "nb_repliques_jugees": nb, "nb_score_fort": fortes, "nb_score_moyen": moyennes,
                "taux_score_fort": round(fortes / nb, 4) if nb else 0,
                "score_max_enqueteur": round(float(cible.score_enqueteur.max()), 4) if nb else 0}
         for c in CATS_ENQUETEUR:   # profil de l'enqueteur, categorie par categorie
-            row[f"max_{col(c)[6:]}_enqueteur"] = round(float(cible[col(c)].max()), 4) if nb else 0
+            row[f"max_{c}_enqueteur"] = round(float(cible[col(c)].max()), 4) if nb else 0
         interro = g[g.role == "interroge"]
-        row["max_violence_interroge"] = round(float(interro[col("violence")].max()), 4) if len(interro) else None
-        row["nb_signalees_tout_locuteur"] = int(g.flagged.sum())
+        row["max_toxicity_interroge"] = round(float(interro[col("toxicity")].max()), 4) if len(interro) else None
         top = cible.sort_values("score_enqueteur", ascending=False).head(1)
         row["replique_la_plus_toxique"] = top.replique_id.iloc[0] if nb else None
         out.append(row)
     res = docs.merge(pd.DataFrame(out), on="doc_id", how="inner")
     res["modele"] = MODEL
-    res["seuils"] = f"fort={SEUIL_FORT}, moyen={SEUIL_MOYEN}, taux={SEUIL_TAUX}"
+    res["seuils"] = f"fort={SEUIL_FORT}, moyen={SEUIL_MOYEN}"
     res.to_csv(BD / "toxicite_documents.csv", index=False, encoding="utf-8")
     return res
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--docs", help="liste de doc_id separes par des virgules (test)")
-    ap.add_argument("--limite", type=int, help="nombre maximal de repliques a analyser (test)")
-    ap.add_argument("--verdict-seul", action="store_true", help="ne pas appeler l'API, recalculer les verdicts")
+    ap.add_argument("--docs", help="liste de doc_id separes par des virgules (essai)")
+    ap.add_argument("--limite", type=int, help="nombre maximal de repliques a analyser (essai)")
+    ap.add_argument("--verdict-seul", action="store_true", help="ne pas noter les repliques, recalculer les verdicts")
     args = ap.parse_args()
 
     if not args.verdict_seul:
-        import os
-        if not os.environ.get("OPENAI_API_KEY"):
-            sys.exit("OPENAI_API_KEY absente. PowerShell : $env:OPENAI_API_KEY = \"sk-...\"")
         score_repliques(args.docs.split(",") if args.docs else None, args.limite)
     res = verdicts()
 
     print("\nVerdicts :", res.verdict.value_counts().to_dict())
-    print(res[["doc_id", "verdict", "fiabilite", "nb_repliques_jugees", "nb_signalees",
-               "score_max_enqueteur"]].to_string(index=False))
+    print(res[["doc_id", "verdict", "fiabilite", "nb_repliques_jugees", "nb_score_fort", "nb_score_moyen",
+               "score_max_enqueteur", "replique_la_plus_toxique"]].to_string(index=False))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#fff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172b4d}.title{font-size:32px;font-weight:bold}.head{font-size:21px;font-weight:bold}.field{font-size:18px}.small{font-size:17px}.edge{fill:none;stroke:#64748b;stroke-width:2}</style>
+<text x="50" y="48" class="title">ETICS — Schéma entité-relation</text>
+<text x="50" y="79" class="small">11 tables • Clés vérifiées dans oracle/01_schema.sql • Vue synthétique pour la présentation</text>
+<rect x="45" y="95" width="1495" height="395" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="45" y="580" width="1495" height="310" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="65" y="520" class="small">RELATIONS DOCUMENTAIRES : parent → enfants (cardinalités côté enfant)</text>
+<text x="65" y="550" class="small">DOCUMENTS → LOCUTEURS 0..N ; → REPLIQUES 0..N ; → DECISIONS 0..1 ; → PROBLEMES_QUALITE 0..N</text>
+<text x="65" y="574" class="small">RÉSULTATS D’ANALYSE — Les références FK dans chaque table indiquent leurs liens exacts</text>
+<path d="M600 170 H500 V335 H460" class="edge"/>
+<text x="475" y="325" class="small">0..N</text>
+<path d="M765 230 V300" class="edge"/>
+<text x="775" y="270" class="small">0..N</text>
+<path d="M930 160 H1100" class="edge"/>
+<text x="980" y="150" class="small">0..1</text>
+<path d="M930 185 H1040 V350 H1100" class="edge"/>
+<text x="1048" y="340" class="small">0..N</text>
+<path d="M460 395 H600" class="edge"/>
+<text x="500" y="383" class="small">0..N</text>
+<rect x="600" y="110" width="330" height="120" rx="7" fill="white" stroke="#64748b"/>
+<path d="M607 110 H923 Q930 110 930 117 V148 H600 V117 Q600 110 607 110" fill="#e5edf5"/>
+<text x="614" y="137" class="head">DOCUMENTS</text>
+<text x="614" y="172" class="field">PK  doc_id</text>
+<text x="614" y="195" class="field">type_document, titre, source</text>
+<rect x="110" y="300" width="350" height="140" rx="7" fill="white" stroke="#64748b"/>
+<path d="M117 300 H453 Q460 300 460 307 V338 H110 V307 Q110 300 117 300" fill="#e5edf5"/>
+<text x="124" y="327" class="head">LOCUTEURS</text>
+<text x="124" y="362" class="field">PK  (doc_id, locuteur)</text>
+<text x="124" y="385" class="field">FK  doc_id → DOCUMENTS</text>
+<text x="124" y="408" class="field">role, nb_repliques</text>
+<rect x="600" y="300" width="330" height="160" rx="7" fill="white" stroke="#64748b"/>
+<path d="M607 300 H923 Q930 300 930 307 V338 H600 V307 Q600 300 607 300" fill="#e5edf5"/>
+<text x="614" y="327" class="head">REPLIQUES</text>
+<text x="614" y="362" class="field">PK  replique_id</text>
+<text x="614" y="385" class="field">FK  doc_id → DOCUMENTS</text>
+<text x="614" y="408" class="field">FK  (doc_id, locuteur) → LOCUTEURS</text>
+<text x="614" y="431" class="field">rang, role, texte (CLOB)</text>
+<rect x="1100" y="110" width="380" height="115" rx="7" fill="white" stroke="#64748b"/>
+<path d="M1107 110 H1473 Q1480 110 1480 117 V148 H1100 V117 Q1100 110 1107 110" fill="#e5edf5"/>
+<text x="1114" y="137" class="head">DECISIONS</text>
+<text x="1114" y="172" class="field">PK/FK  doc_id → DOCUMENTS</text>
+<text x="1114" y="195" class="field">nature, issue_requete</text>
+<rect x="1100" y="300" width="380" height="130" rx="7" fill="white" stroke="#64748b"/>
+<path d="M1107 300 H1473 Q1480 300 1480 307 V338 H1100 V307 Q1100 300 1107 300" fill="#e5edf5"/>
+<text x="1114" y="327" class="head">PROBLEMES_QUALITE</text>
+<text x="1114" y="362" class="field">PK  probleme_id</text>
+<text x="1114" y="385" class="field">FK  doc_id → DOCUMENTS</text>
+<text x="1114" y="408" class="field">probleme, detail</text>
+<rect x="80" y="610" width="320" height="120" rx="7" fill="white" stroke="#64748b"/>
+<path d="M87 610 H393 Q400 610 400 617 V648 H80 V617 Q80 610 87 610" fill="#e5edf5"/>
+<text x="94" y="637" class="head">ROLES_LLM</text>
+<text x="94" y="672" class="field">PK/FK  (doc_id, locuteur)</text>
+<text x="94" y="695" class="field">→ LOCUTEURS</text>
+<text x="94" y="718" class="field">role_regles, role_llm</text>
+<rect x="80" y="780" width="320" height="105" rx="7" fill="white" stroke="#64748b"/>
+<path d="M87 780 H393 Q400 780 400 787 V818 H80 V787 Q80 780 87 780" fill="#e5edf5"/>
+<text x="94" y="807" class="head">FICHES_LLM</text>
+<text x="94" y="842" class="field">PK/FK  doc_id → DOCUMENTS</text>
+<text x="94" y="865" class="field">personne, agence, droits, résumé</text>
+<rect x="490" y="610" width="390" height="130" rx="7" fill="white" stroke="#64748b"/>
+<path d="M497 610 H873 Q880 610 880 617 V648 H490 V617 Q490 610 497 610" fill="#e5edf5"/>
+<text x="504" y="637" class="head">MODERATION_REPLIQUES</text>
+<text x="504" y="672" class="field">PK/FK  replique_id → REPLIQUES</text>
+<text x="504" y="695" class="field">FK  doc_id → DOCUMENTS (nullable)</text>
+<text x="504" y="718" class="field">scores, flagged, modèle</text>
+<rect x="980" y="610" width="500" height="130" rx="7" fill="white" stroke="#64748b"/>
+<path d="M987 610 H1473 Q1480 610 1480 617 V648 H980 V617 Q980 610 987 610" fill="#e5edf5"/>
+<text x="994" y="637" class="head">TACTIQUES_LLM</text>
+<text x="994" y="672" class="field">PK  tactique_id (IDENTITY)</text>
+<text x="994" y="695" class="field">FK  replique_id → REPLIQUES</text>
+<text x="994" y="718" class="field">FK  doc_id → DOCUMENTS</text>
+<text x="994" y="741" class="field">catégorie, gravité, citation</text>
+<rect x="490" y="780" width="480" height="110" rx="7" fill="white" stroke="#64748b"/>
+<path d="M497 780 H963 Q970 780 970 787 V818 H490 V787 Q490 780 497 780" fill="#e5edf5"/>
+<text x="504" y="807" class="head">TOXICITE_DOCUMENTS</text>
+<text x="504" y="842" class="field">PK/FK  doc_id → DOCUMENTS</text>
+<text x="504" y="865" class="field">FK  replique_la_plus_toxique → REPLIQUES</text>
+<text x="504" y="888" class="field">verdict, fiabilité</text>
+<rect x="1080" y="780" width="400" height="105" rx="7" fill="white" stroke="#64748b"/>
+<path d="M1087 780 H1473 Q1480 780 1480 787 V818 H1080 V787 Q1080 780 1087 780" fill="#e5edf5"/>
+<text x="1094" y="807" class="head">DECISION_FINALE</text>
+<text x="1094" y="842" class="field">PK/FK  doc_id → DOCUMENTS</text>
+<text x="1094" y="865" class="field">verdict_final, nb_tactiques</text>
+<text x="1090" y="466" class="small">PK : clé primaire   FK : clé étrangère</text>
+</svg>

@@ -1,0 +1,307 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{microtype}
+\usepackage{array,tabularx,booktabs}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\definecolor{eticsblue}{HTML}{1E3A5F}
+\hypersetup{colorlinks=true,linkcolor=eticsblue,urlcolor=eticsblue,pdftitle={Projet ETICS},pdfauthor={Groupe de travail}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\setlist{itemsep=3pt,topsep=4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Projet ETICS}
+\fancyhead[R]{\small Master 2 Informatique}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\centering
+\vspace*{2cm}
+{\Huge\bfseries\color{eticsblue} PROJET ETICS\par}
+\vspace{1cm}
+{\Large\bfseries Extraction et détection automatisée de la toxicité éthique dans les interrogatoires policiers\par}
+\vspace{1.5cm}
+{\Large Rapport de projet\par}
+\vspace{2cm}
+Master 2 Informatique\par
+Année universitaire 2026--2027\par
+\vspace{0.7cm}
+Groupe de travail : \rule{7cm}{0.4pt}\par
+\vfill
+\begin{minipage}{0.9\textwidth}
+\centering\small
+État du projet : collecte, extraction et structuration réalisées ; analyse de toxicité en cours.
+\end{minipage}
+\vspace{1cm}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+
+\section*{Résumé}
+\addcontentsline{toc}{section}{Résumé}
+Ce projet étudie la transformation de documents judiciaires non structurés en une base de données exploitable pour analyser la toxicité éthique dans les interrogatoires policiers. Le travail réalisé comprend la collecte de 70 documents, leur lecture par OCR lorsque cela est nécessaire, le nettoyage des textes, l'identification des locuteurs et l'extraction des répliques. Les données obtenues ont ensuite été enregistrées dans des fichiers CSV puis préparées pour leur chargement dans Oracle.
+
+Au total, 69 documents sont exploitables, 123 locuteurs ont été identifiés et 17 549 répliques ont été extraites. Cinquante-cinq problèmes de qualité ont également été enregistrés afin de conserver une trace des limites du corpus. La partie consacrée à la modération automatique existe dans le projet, mais elle doit encore être exécutée et validée. L'utilisation d'un grand modèle de langage pour une analyse contextuelle constitue donc la prochaine étape du travail.
+
+\section*{Organisation du rapport}
+\begin{itemize}
+\item Présentation du sujet et de la problématique ;
+\item Description du corpus et de la collecte ;
+\item Méthode de nettoyage et de structuration ;
+\item Organisation de la base de données ;
+\item Résultats obtenus et problèmes de qualité ;
+\item Analyse de toxicité prévue et apport futur du LLM ;
+\item Limites, travaux restants et conclusion.
+\end{itemize}
+\tableofcontents
+\newpage
+\section{Contexte et problématique}
+Les interrogatoires policiers contiennent de nombreuses informations utiles, mais ils sont généralement disponibles sous la forme de fichiers PDF ou de textes OCR. Ces documents ne sont pas directement adaptés à une analyse automatique : les noms des locuteurs peuvent varier, les dialogues ne sont pas toujours clairement séparés et certains passages sont incomplets ou mal reconnus.
+
+Le projet cherche donc à répondre à la question suivante : comment transformer ces documents en données structurées afin d'identifier et d'étudier des comportements tels que les menaces, le harcèlement, l'intimidation, la pression ou une forme de coercition contraire à l'éthique ?
+
+\subsection{Objectifs}
+\begin{itemize}
+\item Collecter et conserver les documents sources avec leur traçabilité ;
+\item Extraire et nettoyer le texte des PDF ;
+\item Identifier les locuteurs et séparer les prises de parole ;
+\item Stocker les résultats dans une base de données relationnelle ;
+\item Détecter les passages potentiellement toxiques ;
+\item Produire un verdict explicable par document ;
+\item Évaluer les résultats sur un échantillon annoté manuellement.
+\end{itemize}
+\subsection{Périmètre réel du travail}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{YYY}
+\toprule
+\rowcolor{eticsblue!10}
+\textbf{Élément} & \textbf{État} & \textbf{Commentaire} \\
+\midrule
+Collecte des documents & Réalisé & Les PDF, l'OCR et le catalogue sont disponibles. \\
+Nettoyage et extraction & Réalisé & Les textes et les dialogues ont été structurés. \\
+Chargement Oracle & Réalisé & Le schéma et le script de chargement ont été préparés. \\
+Modération automatique & À tester & Le script existe, mais les fichiers de résultats ne sont pas présents. \\
+Analyse par LLM / RAG & À développer & Architecture proposée, sans résultats définitifs à ce stade. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\section{Corpus et collecte}
+Le corpus utilisé provient de DocumentCloud. Il est composé de deux types de documents complémentaires : les interrogatoires, qui contiennent les échanges entre enquêteurs et personnes interrogées, et les décisions ou requêtes, qui apportent le contexte juridique et la traçabilité du dossier.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{YYY}
+\toprule
+\rowcolor{eticsblue!10}
+\textbf{Type de document} & \textbf{Nombre} & \textbf{Utilité} \\
+\midrule
+Interrogatoires & 41 & Analyse des échanges et des techniques utilisées pendant l'audition. \\
+Décisions / requêtes & 29 & Contexte juridique et suivi du dossier. \\
+Total & 70 & Corpus complet collecté. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\subsection{Étapes de la collecte}
+\begin{itemize}
+\item Interrogation de l'API publique de DocumentCloud ;
+\item Téléchargement des fichiers PDF ;
+\item Récupération du texte OCR lorsqu'il est disponible ;
+\item Conservation des métadonnées et de la source de chaque document ;
+\item Enregistrement local pour rendre le traitement reproductible.
+\end{itemize}
+\section{Extraction, nettoyage et structuration}
+\subsection{Nettoyage du texte}
+Les textes récupérés ne peuvent pas être utilisés directement. Le script supprime ou réduit les éléments qui gênent l'analyse : numéros de page, en-têtes répétés, espaces multiples et coupures de lignes inutiles. Le texte nettoyé est conservé afin de garder une version vérifiable du document.
+
+\subsection{Détection des dialogues}
+Le programme repère les formes qui introduisent une prise de parole, par exemple un nom suivi de deux-points ou des mots tels que Question et Réponse. Chaque intervention détectée devient une réplique distincte avec un identifiant, le document d'origine, le locuteur et le texte correspondant.
+
+\subsection{Attribution des rôles}
+Les locuteurs sont classés selon leur rôle : enquêteur, personne interrogée ou rôle inconnu. Cette classification repose principalement sur les indications présentes dans le texte et sur des règles de correspondance. Lorsque le programme ne dispose pas d'assez d'informations, il conserve la valeur \guillemotleft{} inconnu \guillemotright{} au lieu d'inventer un rôle.
+
+\section{Base de données relationnelle}
+Les informations extraites sont réparties dans plusieurs tables afin d'éviter les répétitions et de faciliter les analyses. La table DOCUMENTS constitue le point central. Elle est reliée aux locuteurs, aux répliques, aux décisions et aux problèmes de qualité. Deux tables supplémentaires sont prévues pour recevoir les résultats de la modération.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{YYY}
+\toprule
+\rowcolor{eticsblue!10}
+\textbf{Table} & \textbf{Contenu} & \textbf{État} \\
+\midrule
+DOCUMENTS & Métadonnées et texte des documents & Remplie \\
+LOCUTEURS & Personnes détectées et rôle associé & Remplie \\
+REPLIQUES & Prises de parole extraites & Remplie \\
+DECISIONS & Informations liées aux décisions ou requêtes & Remplie \\
+PROBLEMES\_QUALITE & Anomalies et limites détectées & Remplie \\
+MODERATION\_REPLIQUES & Score ou catégorie par réplique & Vide actuellement \\
+TOXICITE\_DOCUMENTS & Synthèse par document & Vide actuellement \\
+\bottomrule
+\end{tabularx}
+\end{center}
+Les vérifications effectuées sur les fichiers produits montrent que les clés primaires et les liens entre les cinq tables remplies sont cohérents.
+
+\section{Résultats obtenus}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{YYY}
+\toprule
+\rowcolor{eticsblue!10}
+\textbf{Indicateur} & \textbf{Résultat} & \textbf{Interprétation} \\
+\midrule
+Documents exploitables & 69 / 70 & Un document ne contient pas de texte OCR exploitable. \\
+Locuteurs & 123 & Personnes ou rôles distincts identifiés. \\
+Répliques & 17 549 & Prises de parole extraites du corpus. \\
+Problèmes de qualité & 55 & Anomalies conservées pour la traçabilité. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\subsection{Répartition des répliques}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{YYY}
+\toprule
+\rowcolor{eticsblue!10}
+\textbf{Rôle} & \textbf{Nombre de répliques} & \textbf{Part approximative} \\
+\midrule
+Personne interrogée & 8 821 & 50,3 \% \\
+Enquêteur & 7 638 & 43,5 \% \\
+Inconnu & 1 090 & 6,2 \% \\
+Total & 17 549 & 100 \% \\
+\bottomrule
+\end{tabularx}
+\end{center}
+Ces résultats montrent que le corpus a été transformé en données interrogeables. La présence de rôles inconnus rappelle cependant que l'identification automatique des locuteurs doit encore être améliorée ou vérifiée manuellement.
+
+\section{Qualité des données}
+Le projet ne supprime pas silencieusement les documents difficiles. Il enregistre les problèmes rencontrés afin de pouvoir les contrôler plus tard. Cette traçabilité est importante, car une mauvaise transcription peut modifier le sens d'une phrase et fausser l'analyse de toxicité.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{YYY}
+\toprule
+\rowcolor{eticsblue!10}
+\textbf{Type de problème} & \textbf{Nombre} & \textbf{Conséquence possible} \\
+\midrule
+PDF scanné / OCR & 25 & Texte moins fiable ou caractères mal reconnus. \\
+Locuteurs ambigus & 11 & Rôle difficile à attribuer avec certitude. \\
+Locuteurs non identifiés & 10 & Répliques classées dans la catégorie inconnue. \\
+Décision non trouvée & 5 & Contexte juridique incomplet. \\
+Passages caviardés & 3 & Information volontairement masquée. \\
+Texte inexploitable & 1 & Document INT012 sans contenu OCR utilisable. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\section{Analyse de toxicité prévue}
+Le script de modération doit analyser chaque réplique et produire un score ou une catégorie. L'objectif n'est pas seulement de repérer des insultes. Dans un interrogatoire, la toxicité peut aussi prendre la forme d'une menace, d'une pression répétée, d'une humiliation, d'une manipulation ou d'une coercition.
+
+\subsection{Agrégation au niveau du document}
+Après l'analyse des répliques, les scores doivent être regroupés par document. Une décision finale peut prendre en compte le score maximal, la moyenne, le nombre de passages problématiques et la répétition des comportements. Cette étape doit être validée avant de produire un verdict définitif.
+
+\subsection{État actuel}
+À ce stade, les fichiers moderation\_repliques.csv et toxicite\_documents.csv ne sont pas présents. Il ne faut donc pas annoncer de taux de toxicité final. La modération doit encore être exécutée sur un petit échantillon, contrôlée manuellement, puis appliquée au corpus complet.
+
+\section{Apport prévu d'un LLM}
+Un grand modèle de langage peut compléter une méthode de modération classique, car il analyse le contexte de la conversation. Il peut tenir compte de la personne qui parle, de la réponse précédente et de la répétition d'une pression. Il peut également fournir une justification courte du classement proposé.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{YY}
+\toprule
+\rowcolor{eticsblue!10}
+\textbf{Fonction attendue} & \textbf{Exemple d'utilisation} \\
+\midrule
+Compréhension du contexte & Étudier plusieurs répliques successives au lieu d'une phrase isolée. \\
+Détection de tactiques & Repérer pression psychologique, intimidation, menace ou manipulation. \\
+Classification & Attribuer une catégorie et un niveau de gravité. \\
+Explication & Fournir une justification brève avec le passage concerné. \\
+Sortie structurée & Retourner un JSON contrôlé pour l'enregistrement dans Oracle. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+Le LLM ne doit pas remplacer la validation humaine. Ses résultats doivent être comparés à une annotation manuelle et, si possible, à une méthode de référence comme un classifieur de toxicité.
+
+\section{Méthode de validation}
+\begin{itemize}
+\item Sélectionner un échantillon équilibré de répliques ;
+\item Définir clairement les catégories de toxicité et leur gravité ;
+\item Faire annoter les répliques par une ou plusieurs personnes ;
+\item Exécuter la modération automatique et le LLM sur le même échantillon ;
+\item Comparer les résultats avec les annotations humaines ;
+\item Mesurer les faux positifs, les faux négatifs, la précision et le rappel ;
+\item Ajuster les règles, les seuils et le prompt avant le traitement complet.
+\end{itemize}
+\section{Limites}
+\begin{itemize}
+\item La qualité de l'analyse dépend directement de la qualité de l'OCR ;
+\item Certains locuteurs restent difficiles à identifier automatiquement ;
+\item Les termes toxiques peuvent changer de sens selon le contexte ;
+\item Une transcription écrite ne restitue pas toujours le ton ou l'intonation ;
+\item Le verdict d'un modèle ne constitue pas une décision juridique ;
+\item Les données judiciaires demandent des précautions de confidentialité et de traçabilité.
+\end{itemize}
+\section{Travail restant}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{YYY}
+\toprule
+\rowcolor{eticsblue!10}
+\textbf{Priorité} & \textbf{Action} & \textbf{Résultat attendu} \\
+\midrule
+1 & Corriger ou documenter les données problématiques & Corpus mieux maîtrisé. \\
+2 & Exécuter la modération sur un petit échantillon & Premiers scores contrôlables. \\
+3 & Définir et tester le prompt LLM & Analyse contextuelle au format JSON. \\
+4 & Créer un jeu de validation humaine & Référence pour l'évaluation. \\
+5 & Comparer, ajuster puis traiter tout le corpus & Résultats finaux fiables. \\
+6 & Produire les graphiques et finaliser la démonstration & Présentation claire du projet. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\section*{Conclusion}
+\addcontentsline{toc}{section}{Conclusion}
+Le projet a permis de construire une base solide à partir de documents initialement non structurés. La collecte, le nettoyage, l'identification des locuteurs, l'extraction des répliques et la préparation de la base Oracle sont réalisés. Les résultats obtenus --- 69 documents exploitables, 123 locuteurs et 17 549 répliques --- montrent que la chaîne de structuration fonctionne.
+
+La prochaine étape consiste à produire et valider l'analyse de toxicité. Le LLM pourra ensuite être ajouté pour mieux comprendre le contexte des échanges et expliquer les passages signalés. Les résultats devront rester interprétables, traçables et contrôlés par une validation humaine.
+
+\section*{Annexe --- Principaux fichiers du projet}
+\addcontentsline{toc}{section}{Annexe --- Principaux fichiers du projet}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{YY}
+\toprule
+\rowcolor{eticsblue!10}
+\textbf{Fichier} & \textbf{Rôle} \\
+\midrule
+01\_collecte\_documents.py & Collecte les PDF, les textes OCR et les métadonnées. \\
+02\_extraction\_bd.py & Nettoie les textes et construit les fichiers structurés. \\
+03\_moderation\_toxicite.py & Prévoit l'analyse automatique des répliques. \\
+04\_chargement\_oracle.py & Prépare le chargement des données dans Oracle. \\
+documents.csv & Informations générales sur les 70 documents. \\
+locuteurs.csv & Liste des locuteurs détectés. \\
+repliques.csv & Ensemble des prises de parole extraites. \\
+decisions.csv & Informations sur les décisions et requêtes. \\
+problemes\_qualite.csv & Liste des problèmes rencontrés pendant le traitement. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\end{document}

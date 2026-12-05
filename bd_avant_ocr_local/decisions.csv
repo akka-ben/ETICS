@@ -1,0 +1,29 @@
+doc_id,nature,issue_requete,phrase_conclusion,mentionne_miranda,mentionne_involontaire,mentionne_menaces,mentionne_promesses,mentionne_tromperie
+DEC001,decision du juge,rejetee,en-tete : ORDER DENYING MOTION TO SUPPRESS STATEMENTS AND GRANTING MOTION IN LIMINE AS TO PRE-MIRANDA STATEMENTS.,True,True,True,True,True
+DEC002,decision du juge,rejetee,texte : motion to suppress statements (ECF No 42) is denied,True,True,True,True,False
+DEC003,decision du juge,rejetee,en-tete : ORDER: (1) DENYING FIRST MOTION TO DISMISS [ECF NO. 20]; (2) DENYING MOTION TO PRESERVE EVIDENCE AND COMPEL DISCOVERY [ECF NO. 20]; (3) DENYING MOTION TO SUPPRESS STATEMENTS [ECF NO. 20]; (4) DENYING MOTION FOR LEAVE TO FILE FURTHER MOTIONS [ECF NO. 20]; (5) DENYING MOTION TO PREVENT ,False,True,False,False,False
+DEC004,decision du juge,reportee,en-tete : ORDER: (1) DENYING MOTION TO DISMISS; (2) DENYING MOTION TO PRESERVE EVIDENCE; (3) GRANTING MOTION TO COMPEL DISCOVERY; (4) DEFERRING MOTION TO SUPPRESS STATEMENTS; and (5) GRANTING MOTION FOR LEAVE TO FILE FURTHER MOTIONS [ECF NO. 20],False,False,False,False,False
+DEC005,decision du juge,partielle,en-tete : ORDER GRANTING IN PART AND DENYING IN PART DEFENDANT’S MOTION TO SUPPRESS STATEMENTS [ECF No. 27.],True,True,False,True,True
+DEC006,decision du juge,rejetee,texte : motion to suppress his pre- and post- Miranda statements is DENIED,True,True,True,True,False
+DEC007,decision du juge,partielle,"correction manuelle : requete principale rejetee, mais la requete complementaire ecarte les declarations faites en cellule",True,True,True,False,False
+DEC008,decision du juge,rejetee,texte : Motion to exclude his statements as involuntary or inadmissible are DENIED,True,True,False,False,False
+DEC009,decision du juge,rejetee,texte : motion for suppression of statements filed by Defendant Raquel Reid (ECF No 31-3) is denied,True,True,True,True,True
+DEC010,decision du juge,rejetee,en-tete : ORDER DENYING DEFENDANT’S MOTION TO SUPPRESS EVIDENCE,True,False,False,False,False
+DEC011,decision du juge,reportee,en-tete : ORDER: (1) DENYING MOTION TO DISMISS THE COMPLAINT; (2) DEFERRING RULING ON MOTION TO SUPPRESS STATEMENTS UNTIL TRIAL; (3) DENYING MOTION TO COMPEL DISCOVERY; and (4) GRANTING MOTION FOR LEAVE TO FILE FURTHER MOTIONS [ECF No. 26],True,False,False,False,False
+DEC012,decision du juge,rejetee,texte : Motion to Suppress (DI 77) is DENIED,False,True,False,False,True
+DEC013,decision du juge,partielle,en-tete : ORDER GRANTING IN PART AND DENYING IN PART DEFENDANT’S MOTION TO SUPPRESS STATEMENTS [ECF NO. 288],True,True,True,True,False
+DEC014,decision du juge,accordee,texte : motion suppress statements (ECF No 20) is granted,True,True,False,False,False
+DEC015,decision du juge,reportee,en-tete : ORDER: (1) DENYING MOTION TO DISMISS THE COMPLAINT; (2) DENYING MOTION TO COMPEL DISCOVERY; (3) DEFERRING RULING ON MOTION TO SUPPRESS STATEMENTS UNTIL TRIAL; and (4) GRANTING MOTION FOR LEAVE TO FILE FURTHER MOTIONS [ECF No. 23],False,False,False,False,False
+DEC017,decision du juge,partielle,en-tete : ORDER GRANTING IN PART AND DENYING IN PART DEFENDANT’S MOTION TO SUPPRESS STATEMENTS [ECF NO. 284],True,True,True,False,False
+DEC018,decision du juge,rejetee,en-tete : ORDER DENYING MOTION TO SUPPRESS STATEMENTS.,True,True,True,True,True
+DEC019,decision du juge,rejetee,texte : motion to suppress statements filed by Defendant (ECF No 21-2) is denied,True,True,True,True,True
+DEC020,decision du juge,rejetee,en-tete : ORDER: (1) DENYING MOTION TO SUPPRESS (ECF No. 14); and (2) FINDING DEFENDANT NOT GUILTY OF COUNTS ONE THROUGH EIGHT OF THE INDICTMENT (ECF No. 1),False,False,False,False,False
+DEC021,decision du juge,rejetee,texte : motion was denied,True,True,True,True,True
+DEC022,decision du juge,rejetee,en-tete : ORDER DENYING DEFENDANT'S MOTION TO EXCLUDE AND SUPPRESS EVIDENCE AND STATEMENTS,True,False,False,False,False
+DEC023,decision du juge,partielle,"correction manuelle : declaration au detective Solomon exclue, declarations aux autres detectives conservees",True,False,False,False,False
+DEC024,decision du juge,rejetee,texte : Motion to Suppress the autopsy report and its accompanying documents is DENIED,True,True,True,False,False
+DEC025,requete d'une partie,sans objet (requete),,True,True,True,False,True
+DEC026,requete d'une partie,sans objet (requete),,True,True,False,False,True
+DEC027,requete d'une partie,sans objet (requete),,True,True,True,True,True
+DEC028,requete d'une partie,sans objet (requete),,True,True,True,False,False
+DEC029,requete d'une partie,sans objet (requete),,True,True,True,True,True

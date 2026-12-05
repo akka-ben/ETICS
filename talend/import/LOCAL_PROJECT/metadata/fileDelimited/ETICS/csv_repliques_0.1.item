@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_TfHqJcxSysiA0IiBdYLC" name="csv_repliques" dataPackage="_A0eotm3Nx6V4p8PYQoTe" Server="Localhost 127.0.0.1" FilePath="/Users/mohammedbenakkaouayad/Downloads/EI2D/DBA/ETICS V2/Projet_Etics_BD/Projet_Etics_BD/bd/repliques.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_A0eotm3Nx6V4p8PYQoTe" name="default" dataManager="_TfHqJcxSysiA0IiBdYLC">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_iUAQ0UKIfPJISMXtLOlH" id="_O9Jw8rt81djNGVfEHi5B" label="csv_repliques">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_BhMLOWcG93T7wSmHcj9z" label="replique_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ctfR4rLSYJC4Y4DdQnPz" label="doc_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_sPx4XW084J2eDI9glcfQ" label="rang" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_cnGsrgycf7zCJvPEKkX4" label="locuteur" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_FMb8Nu9Df98XWukcweOR" label="role" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_N4UbYGVK8eBwTysEGlcx" label="texte" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_sv68O1xsEx3QHkSr0Jj0" label="nb_mots" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_8pDL9EBboGOXfdiEhQ6E" label="est_question" length="100000" talendType="id_String"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

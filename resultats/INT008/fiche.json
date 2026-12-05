@@ -1,0 +1,23 @@
+{
+  "personne_interrogee": "Kouri Richins",
+  "statut_personne": "suspect",
+  "agence": null,
+  "date_interrogatoire": "2022-04-13",
+  "infraction": "surdose de fentanyl",
+  "droits_miranda_lus": "inconnu",
+  "avocat_demande": "non",
+  "avocat_present": "non",
+  "resume": "Le détective Woody interroge Kouri Richins concernant le décès suspect de son mari, Eric, potentiellement causé par une surdose de fentanyl. La police cherche à obtenir des informations sur la présence de drogues au domicile et sur les appareils électroniques du défunt.",
+  "roles": {
+    "DETECTIVE WOODY": {
+      "regles": "enqueteur",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    },
+    "KOURI RICHINS": {
+      "regles": "interroge",
+      "llm": "interroge",
+      "retenu": "interroge"
+    }
+  }
+}

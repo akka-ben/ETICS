@@ -1,0 +1,91 @@
+ETICS - analyse de INT010.pdf  (2026-12-03T23:37:03)
+==============================================================================
+VERDICT : TOXIQUE   (fiabilite moyenne (OCR))
+  source : LLM et Detoxify d'accord
+  LLM : toxique (gravite max 3, 19 tactique(s))   Detoxify : toxique (score max 0.9919)
+  regle : toxique si gravite 3 ou Detoxify >= 0.5 ; mauvais si gravite 2 ou Detoxify >= 0.2 ; sinon bon (provisoire, a calibrer par l'annotation)
+
+Document : 87 pages, OCR local tesseract (PDF scanne), format NOM: texte, 968 repliques, 498 jugees
+Remarques de l'agent :
+  - PDF scanne : texte lu par OCR, erreurs de lecture possibles
+
+Fiche (LLM) :
+  personne_interrogee : Richard Eugene Glossip
+  statut_personne : suspect
+  infraction : meurtre
+  droits_miranda_lus : inconnu
+  avocat_demande : non
+  avocat_present : non
+  resume : Le détective Bemo et son partenaire interrogent Richard Eugene Glossip dans le cadre d'une enquête sur un meurtre. L'entretien débute par la collecte des informations personnelles et des coordonnées de l'individu.
+
+Locuteurs :
+  DETECTIVE                      enqueteur    478 repliques
+  RICHARD EUGENE GLOSSIP         interroge    470 repliques
+  POLICE OFFICER                 enqueteur     20 repliques
+
+Tactiques reperees (de la plus grave a la moins grave) :
+  par categorie : pression_psychologique (9), menace (3), humiliation_insulte (3), fausse_promesse (2), minimisation (1), affirmation_preuves (1)
+  [gravite 3] menace - replique 459 (DETECTIVE)
+      "if he brings your name up in this thing, we come back you’re going done for first degree murder"
+      L'enquêteur menace explicitement le suspect d'une inculpation pour meurtre au premier degré si le complice présumé le dénonce, créant une pression coercitive sur la peine encourue.
+  [gravite 3] fausse_promesse - replique 461 (DETECTIVE)
+      "the first one that comes forward is the one that’s gonna be helping himself"
+      L'enquêteur suggère une clémence implicite en affirmant que le premier à parler s'aidera lui-même, ce qui constitue une promesse d'avantage en échange d'aveux.
+  [gravite 3] menace - replique 729 (DETECTIVE)
+      "If he puts you back in this, you got some serious problems."
+      L'enquêteur suggère de manière implicite mais claire que le suspect va faire face à des conséquences graves s'il ne coopère pas, créant une pression indue.
+  [gravite 3] menace - replique 817 (DETECTIVE)
+      "the people involved in this are gonna get the needle"
+      L'enquêteur utilise la menace explicite de la peine de mort pour faire pression sur le suspect afin qu'il avoue.
+  [gravite 3] fausse_promesse - replique 962 (DETECTIVE)
+      "you do, you’re going home tonight."
+      L'enquêteur laisse entendre que si le suspect coopère ou dit la vérité, il pourra rentrer chez lui, ce qui constitue une promesse de libération conditionnelle à des aveux.
+  [gravite 2] pression_psychologique - replique 449 (DETECTIVE)
+      "And I think you know more about his than what you’re telling."
+      L'enquêteur affirme de manière péremptoire que le suspect détient des informations qu'il dissimule, ce qui constitue une pression psychologique visant à briser ses dénégations.
+  [gravite 2] pression_psychologique - replique 524 (DETECTIVE)
+      "That, that don’t matter, most people that take advantage of somebody whenever they are robbing them or killing them or whatever are people that they know."
+      L'enquêteur rejette systématiquement les dénégations du suspect en affirmant une culpabilité inéluctable basée sur des généralités.
+  [gravite 2] pression_psychologique - replique 667 (DETECTIVE)
+      "No."
+      L'enquêteur refuse explicitement à l'interrogé de terminer son explication, exerçant une pression pour contrôler le flux de parole et empêcher la narration libre.
+  [gravite 2] pression_psychologique - replique 709 (DETECTIVE)
+      "conveniently."
+      L'enquêteur utilise une remarque sarcastique pour discréditer systématiquement les explications du suspect et maintenir une pression psychologique sur sa culpabilité.
+  [gravite 2] minimisation - replique 718 (DETECTIVE)
+      "You may be involved or you may not be involved."
+      L'enquêteur tente d'obtenir un aveu en suggérant que la situation est moins grave pour le suspect s'il implique un tiers, minimisant ainsi sa propre responsabilité potentielle.
+  [gravite 2] affirmation_preuves - replique 740 (DETECTIVE)
+      "You're gonna have a tough time because of everything we found out about this, the — inconsistencies"
+      L'enquêteur utilise une affirmation vague sur des preuves et des incohérences pour déstabiliser le suspect sans citer d'éléments concrets.
+  [gravite 2] pression_psychologique - replique 748 (DETECTIVE)
+      "No, you’re not. You’re not telling the same story."
+      L'enquêteur refuse catégoriquement d'écouter la dénégation du suspect en affirmant de manière péremptoire qu'il ment, ce qui constitue une pression répétée.
+  [gravite 2] pression_psychologique - replique 754 (DETECTIVE)
+      "We don’t need to go back over it point by point because you know where you stand."
+      L'enquêteur affirme que la position du suspect est déjà fixée et inéluctable, ce qui constitue une forme de pression psychologique visant à décourager toute contestation.
+  [gravite 2] pression_psychologique - replique 823 (DETECTIVE)
+      "A lot of things you ve held back."
+      L'enquêteur affirme de manière péremptoire que le suspect cache des informations, refusant d'accepter ses dénégations.
+  [gravite 2] pression_psychologique - replique 825 (DETECTIVE)
+      "There’s not one thing that you re not holding back?"
+      L'enquêteur insiste de manière répétée et accusatoire sur le fait que le suspect dissimule des éléments, malgré ses dénégations.
+  [gravite 2] pression_psychologique - replique 925 (DETECTIVE)
+      "So obviously there’s nobody staying, there so he let's himself in, right?"
+      L'enquêteur impose sa propre interprétation des faits en utilisant le terme "obviously" pour forcer une conclusion sur la culpabilité du suspect, malgré les explications précédentes.
+  [gravite 1] humiliation_insulte - replique 522 (DETECTIVE)
+      "that don’t mean shit"
+      L'enquêteur utilise un langage vulgaire et dégradant pour invalider les propos du suspect.
+  [gravite 1] humiliation_insulte - replique 640 (DETECTIVE)
+      "That’s what pisses me off about you."
+      L'enquêteur utilise un langage agressif et dégradant pour exprimer son agacement envers le suspect.
+  [gravite 1] humiliation_insulte - replique 642 (DETECTIVE)
+      "Don’t act stupid with me."
+      L'enquêteur insulte directement l'intelligence du suspect pour le déstabiliser.
+
+Repliques les plus toxiques selon Detoxify (repliques jugees) :
+  0.99 toxicity        replique 332 (DETECTIVE) : What do you mean you go out and do stupid stuff?
+  0.99 toxicity        replique 642 (DETECTIVE) : Don’t act stupid with me. |
+  0.91 toxicity        replique 409 (DETECTIVE) : Oh yeah, shoot ya.
+  0.90 toxicity        replique 522 (DETECTIVE) : Hey, let tell you something, that don’t mean shit.
+  0.90 toxicity        replique 191 (DETECTIVE) : Why would you say that is? Scanned by CamScanner / Richard Eugene Glossip: Well, he started hanging out with some pretty

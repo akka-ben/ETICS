@@ -95,7 +95,14 @@ def get_json(url):
 
 def download(url, dest):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180) as r:
-        dest.write_bytes(r.read())
+        data = r.read()
+    if not data.strip():
+        raise ValueError("document vide")
+    if dest.suffix.lower() == ".pdf" and not data.startswith(b"%PDF-"):
+        raise ValueError("la reponse recue n'est pas un PDF")
+    temporary = dest.with_suffix(dest.suffix + ".part")
+    temporary.write_bytes(data)
+    temporary.replace(dest)
 
 
 def main():
@@ -106,27 +113,29 @@ def main():
         folder.mkdir(parents=True, exist_ok=True)
         for n, dc_id in enumerate(ids, 1):
             doc_id = f"{prefix}{n:03d}"
+            meta, pdf_url = {}, ""
+            dest = folder / f"{doc_id}.pdf"
             try:
                 meta = get_json(API.format(dc_id))
                 pdf_url = f"https://s3.documentcloud.org/documents/{dc_id}/{meta['slug']}.pdf"
                 dest = folder / f"{doc_id}.pdf"
-                if not dest.exists():
+                if not dest.exists() or dest.stat().st_size == 0:
                     download(pdf_url, dest)
                 # Texte OCR produit par DocumentCloud : indispensable pour les PDF scannes sans couche texte
                 ocr = OUT / "ocr_documentcloud" / f"{doc_id}.txt"
                 ocr.parent.mkdir(exist_ok=True)
-                if not ocr.exists():
+                if not ocr.exists() or not ocr.read_text(encoding="utf-8", errors="replace").strip():
                     download(pdf_url[:-4] + ".txt", ocr)
                 status = "ok"
             except Exception as e:  # document retire, acces refuse...
-                meta, pdf_url, dest, status = {}, "", None, f"echec: {e}"
+                status = f"echec: {e}"
             rows.append({
                 "doc_id": doc_id, "type_document": doc_type, "documentcloud_id": dc_id,
                 "titre": meta.get("title", ""), "nb_pages": meta.get("page_count", ""),
                 "source_declaree": meta.get("source") or "", "langue": meta.get("language", ""),
                 "date_publication": (meta.get("created_at") or "")[:10],
                 "url_page": meta.get("canonical_url", ""), "url_pdf": pdf_url,
-                "fichier_local": str(dest.relative_to(ROOT)) if dest else "",
+                "fichier_local": dest.relative_to(ROOT).as_posix() if dest else "",
                 "taille_ko": round(dest.stat().st_size / 1024) if dest and dest.exists() else 0,
                 "date_collecte": date.today().isoformat(), "statut": status,
             })

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_l20oBlOq7J7Xn0Kweosd" name="csv_roles_llm" dataPackage="_ND8qdadTrKGT49F5I3pl" Server="Localhost 127.0.0.1" FilePath="/Users/mohammedbenakkaouayad/Downloads/EI2D/DBA/ETICS V2/Projet_Etics_BD/Projet_Etics_BD/bd/roles_llm.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_ND8qdadTrKGT49F5I3pl" name="default" dataManager="_l20oBlOq7J7Xn0Kweosd">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_iVYwl0TCn51ZxbFrWCRS" id="_j5qmHjhD1ljaamZsFHiP" label="csv_roles_llm">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_V3Ffr6nZeAe9QliFu42v" label="doc_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dO9uAl60y096Qw3rEkOy" label="locuteur" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_e15kg5R86gi12QDaBMi6" label="role_regles" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_QsPeHgIG9aCtXJWLXSVI" label="role_llm" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_F3cokJRAIvl7pMlNxBlt" label="role_final" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_xjfy5Dlb4FV9PxCmJ8Pw" label="source_role_final" length="100000" talendType="id_String"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

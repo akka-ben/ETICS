@@ -3,7 +3,8 @@
 
 BEGIN
     FOR t IN (SELECT table_name FROM all_tables WHERE owner = 'ETICS' AND table_name IN
-              ('DECISION_FINALE', 'TACTIQUES_LLM', 'ROLES_LLM', 'FICHES_LLM',
+              ('REJETS_CHARGEMENT', 'METADONNEES',
+               'DECISION_FINALE', 'TACTIQUES_LLM', 'ROLES_LLM', 'FICHES_LLM',
                'TOXICITE_DOCUMENTS', 'MODERATION_REPLIQUES', 'PROBLEMES_QUALITE', 'DECISIONS',
                'REPLIQUES', 'LOCUTEURS', 'DOCUMENTS')) LOOP
         EXECUTE IMMEDIATE 'DROP TABLE etics.' || t.table_name || ' CASCADE CONSTRAINTS PURGE';
@@ -78,56 +79,49 @@ CREATE TABLE etics.problemes_qualite (
     detail       VARCHAR2(400)
 );
 
--- Scores omni-moderation-latest d'une replique (rempli par 03_moderation_toxicite.py)
+-- Scores Detoxify "unbiased" d'une replique, entre 0 et 1 (rempli par 03_moderation_toxicite.py)
+-- (avant le 2 dec. 2026 : 13 scores omni-moderation d'OpenAI ; remplace pour rester gratuit)
 CREATE TABLE etics.moderation_repliques (
-    replique_id                   VARCHAR2(20) CONSTRAINT pk_moderation PRIMARY KEY
-                                               CONSTRAINT fk_mod_rep REFERENCES etics.repliques (replique_id),
-    doc_id                        VARCHAR2(10) CONSTRAINT fk_mod_doc REFERENCES etics.documents (doc_id),
-    role                          VARCHAR2(20),
-    flagged                       NUMBER(1),
-    score_harassment              NUMBER,
-    score_harassment_threatening  NUMBER,
-    score_hate                    NUMBER,
-    score_hate_threatening        NUMBER,
-    score_illicit                 NUMBER,
-    score_illicit_violent         NUMBER,
-    score_self_harm               NUMBER,
-    score_self_harm_intent        NUMBER,
-    score_self_harm_instructions  NUMBER,
-    score_sexual                  NUMBER,
-    score_sexual_minors           NUMBER,
-    score_violence                NUMBER,
-    score_violence_graphic        NUMBER,
-    categorie_max                 VARCHAR2(40),
-    score_max                     NUMBER,
-    modele                        VARCHAR2(40),
-    date_analyse                  VARCHAR2(20)
+    replique_id            VARCHAR2(20) CONSTRAINT pk_moderation PRIMARY KEY
+                                        CONSTRAINT fk_mod_rep REFERENCES etics.repliques (replique_id),
+    doc_id                 VARCHAR2(10) CONSTRAINT fk_mod_doc REFERENCES etics.documents (doc_id),
+    role                   VARCHAR2(20),
+    score_toxicity         NUMBER CONSTRAINT ck_mod_tox CHECK (score_toxicity BETWEEN 0 AND 1),
+    score_severe_toxicity  NUMBER CONSTRAINT ck_mod_sev CHECK (score_severe_toxicity BETWEEN 0 AND 1),
+    score_obscene          NUMBER CONSTRAINT ck_mod_obs CHECK (score_obscene BETWEEN 0 AND 1),
+    score_identity_attack  NUMBER CONSTRAINT ck_mod_ida CHECK (score_identity_attack BETWEEN 0 AND 1),
+    score_insult           NUMBER CONSTRAINT ck_mod_ins CHECK (score_insult BETWEEN 0 AND 1),
+    score_threat           NUMBER CONSTRAINT ck_mod_thr CHECK (score_threat BETWEEN 0 AND 1),
+    score_sexual_explicit  NUMBER CONSTRAINT ck_mod_sex CHECK (score_sexual_explicit BETWEEN 0 AND 1),
+    categorie_max          VARCHAR2(40),
+    score_max              NUMBER,
+    nb_morceaux            NUMBER(5),
+    modele                 VARCHAR2(40),
+    date_analyse           VARCHAR2(20)
 );
 
--- Verdict par interrogatoire : bon / mauvais / toxique
+-- Verdict de toxicite verbale par interrogatoire : bon / mauvais / toxique
 CREATE TABLE etics.toxicite_documents (
-    doc_id                             VARCHAR2(10) CONSTRAINT pk_toxicite PRIMARY KEY
-                                                    CONSTRAINT fk_tox_doc REFERENCES etics.documents (doc_id),
-    titre                              VARCHAR2(300),
-    format_transcription               VARCHAR2(60),
-    verdict                            VARCHAR2(10) CONSTRAINT ck_tox_verdict CHECK (verdict IN ('bon', 'mauvais', 'toxique')),
-    fiabilite                          VARCHAR2(60),
-    nb_repliques_jugees                NUMBER(7),
-    nb_signalees                       NUMBER(7),
-    nb_score_fort                      NUMBER(7),
-    nb_score_moyen                     NUMBER(7),
-    taux_score_fort                    NUMBER,
-    score_max_enqueteur                NUMBER,
-    max_harassment_enqueteur           NUMBER,
-    max_harassment_threatening_enqueteur NUMBER,
-    max_hate_enqueteur                 NUMBER,
-    max_hate_threatening_enqueteur     NUMBER,
-    max_violence_enqueteur             NUMBER,
-    max_violence_interroge             NUMBER,
-    nb_signalees_tout_locuteur         NUMBER(7),
-    replique_la_plus_toxique           VARCHAR2(20) CONSTRAINT fk_tox_rep REFERENCES etics.repliques (replique_id),
-    modele                             VARCHAR2(40),
-    seuils                             VARCHAR2(100)
+    doc_id                          VARCHAR2(10) CONSTRAINT pk_toxicite PRIMARY KEY
+                                                 CONSTRAINT fk_tox_doc REFERENCES etics.documents (doc_id),
+    titre                           VARCHAR2(300),
+    format_transcription            VARCHAR2(60),
+    verdict                         VARCHAR2(10) CONSTRAINT ck_tox_verdict CHECK (verdict IN ('bon', 'mauvais', 'toxique')),
+    fiabilite                       VARCHAR2(60),
+    nb_repliques_jugees             NUMBER(7),
+    nb_score_fort                   NUMBER(7),
+    nb_score_moyen                  NUMBER(7),
+    taux_score_fort                 NUMBER,
+    score_max_enqueteur             NUMBER,
+    max_toxicity_enqueteur          NUMBER,
+    max_severe_toxicity_enqueteur   NUMBER,
+    max_identity_attack_enqueteur   NUMBER,
+    max_insult_enqueteur            NUMBER,
+    max_threat_enqueteur            NUMBER,
+    max_toxicity_interroge          NUMBER,
+    replique_la_plus_toxique        VARCHAR2(20) CONSTRAINT fk_tox_rep REFERENCES etics.repliques (replique_id),
+    modele                          VARCHAR2(40),
+    seuils                          VARCHAR2(100)
 );
 
 -- Fiche remplie par le LLM pour chaque interrogatoire (05_llm_fiches.py)
@@ -153,6 +147,11 @@ CREATE TABLE etics.roles_llm (
     role_regles  VARCHAR2(20),
     role_llm     VARCHAR2(20)  CONSTRAINT ck_role_llm CHECK (role_llm IN ('enqueteur', 'interroge', 'avocat', 'autre')),
     CONSTRAINT pk_roles_llm PRIMARY KEY (doc_id, locuteur),
+    -- role retenu apres comparaison regles / LLM et verification manuelle des desaccords (05b_role_final.py)
+    role_final         VARCHAR2(20) CONSTRAINT ck_role_final
+                       CHECK (role_final IN ('enqueteur', 'interroge', 'avocat', 'autre', 'inconnu')),
+    source_role_final  VARCHAR2(20) CONSTRAINT ck_source_role_final
+                       CHECK (source_role_final IN ('accord', 'verification')),
     CONSTRAINT fk_roles_loc FOREIGN KEY (doc_id, locuteur) REFERENCES etics.locuteurs (doc_id, locuteur)
 );
 
@@ -162,12 +161,12 @@ CREATE TABLE etics.tactiques_llm (
     replique_id    VARCHAR2(20)  NOT NULL CONSTRAINT fk_tac_rep REFERENCES etics.repliques (replique_id),
     doc_id         VARCHAR2(10)  NOT NULL CONSTRAINT fk_tac_doc REFERENCES etics.documents (doc_id),
     categorie      VARCHAR2(30)  CONSTRAINT ck_tac_cat CHECK (categorie IN ('menace', 'fausse_promesse',
-                   'mensonge_preuves', 'minimisation', 'pression_psychologique', 'humiliation_insulte',
+                   'affirmation_preuves', 'minimisation', 'pression_psychologique', 'humiliation_insulte',
                    'non_respect_droits', 'discrimination')),
     gravite        NUMBER(1)     CONSTRAINT ck_tac_grav CHECK (gravite BETWEEN 1 AND 3),
     justification  VARCHAR2(1000),
     citation       VARCHAR2(1000),
-    modele         VARCHAR2(40)
+    modele         VARCHAR2(60)
 );
 
 -- Decision finale par interrogatoire : moderation (etape 03) + tactiques LLM (etape 06)
@@ -180,5 +179,31 @@ CREATE TABLE etics.decision_finale (
     gravite_max          NUMBER(1),
     nb_tactiques_graves  NUMBER(6),
     tactiques_reperees   VARCHAR2(1000),
-    modele_llm           VARCHAR2(40)
+    modele_llm           VARCHAR2(300)
 );
+
+-- Informations du catalogue absentes de DOCUMENTS (chargees par Talend, etape 1.5)
+CREATE TABLE etics.metadonnees (
+    doc_id            VARCHAR2(10)  CONSTRAINT pk_metadonnees PRIMARY KEY
+                                    CONSTRAINT fk_meta_doc REFERENCES etics.documents (doc_id),
+    langue            VARCHAR2(10),
+    date_publication  DATE,
+    taille_ko         NUMBER(9)     CONSTRAINT ck_meta_taille CHECK (taille_ko >= 0),
+    statut_collecte   VARCHAR2(200) NOT NULL,
+    source_fichier    VARCHAR2(100) DEFAULT 'catalogue_documents.csv' NOT NULL,
+    date_chargement   DATE          DEFAULT SYSDATE NOT NULL
+);
+
+-- Lignes refusees par les controles Talend (sans cle etrangere : le doc_id peut etre faux)
+CREATE TABLE etics.rejets_chargement (
+    rejet_id        NUMBER GENERATED ALWAYS AS IDENTITY CONSTRAINT pk_rejets PRIMARY KEY,
+    doc_id          VARCHAR2(50),
+    table_cible     VARCHAR2(30)   NOT NULL CONSTRAINT ck_rej_table CHECK (table_cible IN (
+                        'DOCUMENTS', 'LOCUTEURS', 'REPLIQUES', 'DECISIONS', 'PROBLEMES_QUALITE',
+                        'METADONNEES', 'MODERATION_REPLIQUES', 'TOXICITE_DOCUMENTS', 'FICHES_LLM',
+                        'ROLES_LLM', 'TACTIQUES_LLM', 'DECISION_FINALE')),
+    regle           VARCHAR2(60)   NOT NULL,
+    valeur_rejetee  VARCHAR2(1000),
+    date_rejet      DATE           DEFAULT SYSDATE NOT NULL
+);
+CREATE INDEX etics.ix_rej_doc ON etics.rejets_chargement (doc_id);

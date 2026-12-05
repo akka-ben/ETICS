@@ -19,7 +19,7 @@ import json
 
 import pandas as pd
 
-from llm_commun import BD, MODEL, append_csv, ask_json, client, done_ids
+from llm_commun import BD, MODEL, append_csv, ask_json, client, done_ids, modele_courant
 
 FICHES = BD / "fiches_llm.csv"
 ROLES = BD / "roles_llm.csv"
@@ -43,7 +43,12 @@ etiquettes de locuteurs trouvees dans le texte. Reponds uniquement en JSON avec 
   "roles": {"ETIQUETTE": "enqueteur | interroge | avocat | autre"}
 }
 N'invente rien : si l'information n'est pas dans le texte, mets null ou "inconnu".
-Donne un role a chaque etiquette de la liste."""
+Donne un role a chaque etiquette de la liste.
+Langue : ecris en francais correct, avec les accents, tous les champs de texte libre ("infraction", "resume").
+Traduis les termes juridiques anglais (ex. "aggravated assault" -> "voies de fait graves").
+Garde tels quels les noms propres (personnes, villes, services de police : ex. "Calgary Police Service").
+Date : uniquement au format AAAA-MM-JJ, et seulement si le jour, le mois et l'annee sont dans le texte ;
+sinon null."""
 
 
 def build_prompt(doc, locs, reps):
@@ -74,7 +79,7 @@ def main():
         reps = repliques[repliques.doc_id == doc.doc_id].sort_values("rang")
         out = ask_json(cli, SYSTEM, build_prompt(doc, locs, reps))
         fiche = {c: out.get(c) for c in FICHE_COLUMNS}
-        fiche.update(doc_id=doc.doc_id, modele=MODEL)
+        fiche.update(doc_id=doc.doc_id, modele=modele_courant())
         roles = out.get("roles") or {}
         role_rows = [{"doc_id": doc.doc_id, "locuteur": l, "role_regles": r,
                       "role_llm": roles.get(l) if roles.get(l) in ROLES_LLM else "autre"}

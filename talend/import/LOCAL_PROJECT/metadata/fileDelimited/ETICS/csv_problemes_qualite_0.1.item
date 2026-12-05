@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_Nin6Ft8kEinaDwCvclT2" name="csv_problemes_qualite" dataPackage="_oTl0hncc2vHqIeK32OoU" Server="Localhost 127.0.0.1" FilePath="/Users/mohammedbenakkaouayad/Downloads/EI2D/DBA/ETICS V2/Projet_Etics_BD/Projet_Etics_BD/bd/problemes_qualite.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_oTl0hncc2vHqIeK32OoU" name="default" dataManager="_Nin6Ft8kEinaDwCvclT2">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_MI8vTGDqBmgCtKWRdIZd" id="_Pqr2PAwFEjUVHwvDgqoM" label="csv_problemes_qualite">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_DzlvF14QmlqsS8BqGeaq" label="probleme_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_mmFyfaiwNbyJTtg4E9vE" label="doc_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zabmh3mTve2unLZtm4Uu" label="probleme" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tGhB4ptA0poV94F8CQad" label="detail" length="100000" talendType="id_String"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

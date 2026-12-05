@@ -1,0 +1,4 @@
+doc_id,verdict_final,verdict_moderation,nb_tactiques,gravite_max,nb_tactiques_graves,tactiques_reperees,modele_llm
+INT008,bon,bon,0,0,0,,gemini-3.5-flash-lite
+INT010,toxique,toxique,1,3,1,fausse_promesse (1),gemini-3.5-flash-lite
+INT017,toxique,toxique,55,3,1,"affirmation_preuves (20), pression_psychologique (15), minimisation (14), non_respect_droits (3), fausse_promesse (2), humiliation_insulte (1)",gemini-3.5-flash-lite

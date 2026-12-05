@@ -1,0 +1,28 @@
+{
+  "personne_interrogee": "Richard Eugene Glossip",
+  "statut_personne": "suspect",
+  "agence": null,
+  "date_interrogatoire": null,
+  "infraction": "meurtre",
+  "droits_miranda_lus": "inconnu",
+  "avocat_demande": "non",
+  "avocat_present": "non",
+  "resume": "Le détective Bemo et son partenaire interrogent Richard Eugene Glossip dans le cadre d'une enquête sur un meurtre. L'entretien débute par la collecte des informations personnelles et des coordonnées de l'individu.",
+  "roles": {
+    "DETECTIVE": {
+      "regles": "enqueteur",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    },
+    "RICHARD EUGENE GLOSSIP": {
+      "regles": "interroge",
+      "llm": "interroge",
+      "retenu": "interroge"
+    },
+    "POLICE OFFICER": {
+      "regles": "enqueteur",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    }
+  }
+}

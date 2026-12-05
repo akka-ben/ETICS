@@ -1,0 +1,54 @@
+probleme_id,doc_id,probleme,detail
+1,INT001,alternance Q/A douteuse,39% des repliques suivent une replique du meme locuteur
+2,INT002,locuteurs abreges,"R W, RW, SAG, SAT"
+3,INT004,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+4,INT004,locuteurs abreges,"AW, RF, TC, VC"
+5,INT005,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+6,INT005,repliques fusionnees,1 repliques contiennent encore une etiquette Q/A
+7,INT005,locuteurs abreges,"JJ, LC, NN, SS, TC, TH"
+8,INT006,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+9,INT006,locuteurs abreges,"ID, LD, RF, W, WW"
+10,INT007,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+11,INT007,locuteurs abreges,"GT, NN, TH"
+12,INT009,passages caviardes,informations masquees dans le document
+13,INT010,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+14,INT011,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+15,INT012,PDF scanne sans texte,texte recupere par un OCR local (tesseract) (erreurs de lecture possibles)
+16,INT014,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+17,INT015,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+18,INT015,locuteurs abreges,"CK, DL, MD, MID, SF"
+19,INT016,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+20,INT018,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+21,INT019,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+22,INT020,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+23,INT023,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+24,INT023,locuteurs non identifies,format de transcription non reconnu : texte decoupe en blocs
+25,INT024,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+26,INT025,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+27,INT026,locuteurs non identifies,format de transcription non reconnu : texte decoupe en blocs
+28,INT027,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+29,INT027,locuteurs non identifies,format de transcription non reconnu : texte decoupe en blocs
+30,INT028,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+31,INT028,alternance Q/A douteuse,100% des repliques suivent une replique du meme locuteur
+32,INT029,locuteurs abreges,DR
+33,INT031,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+34,INT031,locuteurs non identifies,format de transcription non reconnu : texte decoupe en blocs
+35,INT032,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+36,INT032,locuteurs non identifies,format de transcription non reconnu : texte decoupe en blocs
+37,INT033,locuteurs abreges,"EP, LC, MD, MPC, MW, NC"
+38,INT034,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+39,INT034,locuteurs abreges,"BW, RC, RG"
+40,INT035,locuteurs non identifies,format de transcription non reconnu : texte decoupe en blocs
+41,INT036,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+42,INT036,locuteurs non identifies,format de transcription non reconnu : texte decoupe en blocs
+43,INT037,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+44,INT037,locuteurs abreges,"DR, ET, MT"
+45,INT039,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+46,INT039,locuteurs non identifies,format de transcription non reconnu : texte decoupe en blocs
+47,INT040,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+48,INT040,locuteurs non identifies,format de transcription non reconnu : texte decoupe en blocs
+49,INT041,PDF scanne sans texte,texte recupere par l'OCR de DocumentCloud (erreurs de lecture possibles)
+50,INT041,passages caviardes,informations masquees dans le document
+51,INT041,alternance Q/A douteuse,61% des repliques suivent une replique du meme locuteur
+52,DEC016,doublon,meme texte que DEC010 (similarite 100%) : exclu de l'analyse
+53,DEC029,passages caviardes,informations masquees dans le document

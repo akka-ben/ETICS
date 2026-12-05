@@ -1,0 +1,35 @@
+replique_id,rang,locuteur,role_regles,role,jugee,score_detox,categorie_detox,tactiques_llm,texte
+R00001,1,MAHONEY,enqueteur,enqueteur,True,0.0082,toxicity,,"Hang on, hang on real quick. Before we start, can you state your name?"
+R00002,2,RAY,enqueteur,interroge,False,0.0005,toxicity,,Clarissa Ray. .
+R00003,3,MAHONEY,enqueteur,enqueteur,True,0.0006,toxicity,,Ok.
+R00004,4,MAHONEY,enqueteur,enqueteur,True,0.0035,toxicity,,What’s your date of birth?
+R00005,5,RAY,enqueteur,interroge,False,0.0005,toxicity,,2-24-89.
+R00006,6,MAHONEY,enqueteur,enqueteur,True,0.0005,toxicity,,"Ok, so! need from the start, what happened?"
+R00007,7,RAY,enqueteur,interroge,False,0.9123,toxicity,,"Uh, | called my dad for a ride in the beginning from Saginaw and he showed up and he was kind of intoxicated uh he didn’t take me straight home like he was supposed to, he went straight up to St. Elmo’s and uh | was up there for about an hour waiting for my dad to hurry up and he wouldn’t hurry up so | called Bob for a ride and | was with a friend Manuel and uh he came driving around the pit and seen me with Manuel and he hauled ass and started peeling his tires and flipped a bitch and then uh, he told me that | could walk my ass back to Warren and when | got right there by Lowell area where you can turn into Lowell, he was parked right there and right away he came running up to me and grabbed me into his truck and my friend Manuel was yelling at him and he told Manuel if he gets off the bike he’s going to kick his ass. He drove straight to his house and drug me inside and flipping out on me, yelling at me and told me that if | try to leave he’s going to whoop my ass and then as soon as | seen the door open when he was letting the chihuahua’s out, | just skipped out and took off running down the street."
+R00008,8,MAHONEY,enqueteur,enqueteur,True,0.0009,toxicity,,Ok. . ~-Ray: But | was screaming for his brother Clint upstairs to come down and help and nobody would come down and do anything. ©] Oo
+R00009,9,MAHONEY,enqueteur,enqueteur,True,0.0007,toxicity,,"Ok, who’s Manuel? . ~Ray: Manuel Moots, he’s a friend."
+R00010,10,MAHONEY,enqueteur,enqueteur,True,0.0015,toxicity,,Manuel Moots. . . ~—-Ray: Yeah. . Mahoney: Ok.
+R00011,11,RAY,enqueteur,interroge,False,0.0004,toxicity,,"Yeah, he was there with me, he seen it."
+R00012,12,MAHONEY,enqueteur,enqueteur,True,0.0033,toxicity,,"Now when he got out-of the truck or when he got of his vehicle, you said that he grabbed you? .‘ Ray: Uhuh (affirmative)"
+R00013,13,MAHONEY,enqueteur,enqueteur,True,0.149,toxicity,,How did he grab you? = Ray: He grabbed me by my shoulders and drug me.
+R00014,14,MAHONEY,enqueteur,enqueteur,True,0.0804,toxicity,,And drug you?
+R00015,15,RAY,enqueteur,interroge,False,0.0008,toxicity,,Uhuh (affirmative)
+R00016,16,MAHONEY,enqueteur,enqueteur,True,0.0006,toxicity,,"Ok, at the house on....."
+R00017,17,RAY,enqueteur,interroge,False,0.0006,toxicity,,"No, we were by the Lowell... -"
+R00018,18,MAHONEY,enqueteur,enqueteur,True,0.0012,toxicity,,"No, I’m saying when you arrived at the house."
+R00019,19,RAY,enqueteur,interroge,False,0.0357,toxicity,,"Oh yeah, he opened the back door and grabbed me and dragged me into his house. . Mahoney: Opened the back door to his vehicle? ' g Ray: Yeah cause he threw me in the back of his car."
+R00020,20,MAHONEY,enqueteur,enqueteur,True,0.0006,toxicity,,Ok. .
+R00021,21,RAY,enqueteur,interroge,False,0.0078,toxicity,,"When he picked me up and then he pulled up to his house, he got out and went around the back door and drug me off into is bedroom. a Oo . Mahoney: Ok, did anything else happen inside the house? . Ray: No, he was just yelling at me the whole time. Gardner: What vehicle did he throw you into?"
+R00022,22,RAY,enqueteur,interroge,False,0.0025,toxicity,,"His Tahoe, or his...! think it’s a Denali or Tahoe, I’m not sure, . 56 suburban, not a suburban, | think it’s a Denali. : 57. Mahoney: What color is it?"
+R00023,23,RAY,enqueteur,interroge,False,0.036,toxicity,,White. It has a gold stipe at the bottom. | 59 Gardner: Gold stripe at the bottom? What does it look like in the back where he threw you?
+R00024,24,RAY,enqueteur,interroge,False,0.0005,toxicity,,Huh? .
+R00025,25,MAHONEY,enqueteur,enqueteur,True,0.0707,toxicity,,What does it look like in the back where he threw you?
+R00026,26,RAY,enqueteur,interroge,False,0.001,toxicity,,What does it look like in the back? Gardner: Yeah.
+R00027,27,RAY,enqueteur,interroge,False,0.001,toxicity,,"Uh, he’s got a speaker back there, like a sub speaker and some blankets and | think was about it back there."
+R00028,28,MAHONEY,enqueteur,enqueteur,True,0.038,toxicity,,"Ok, did you have anything with you when he grabbed you?"
+R00029,29,RAY,enqueteur,interroge,False,0.0005,toxicity,,"My backpack, my phone:"
+R00030,30,MAHONEY,enqueteur,enqueteur,True,0.0005,toxicity,,Backpack? Ok where are those items now? ~=Ray: He has them. .
+R00031,31,MAHONEY,enqueteur,enqueteur,True,0.0006,toxicity,,"Ok, can you think of any questions (addressing Sgt. Gardner) . Gardner: How long were you at the house before you got out? . Ray: Like six, seven minutes."
+R00032,32,MAHONEY,enqueteur,enqueteur,True,0.0023,toxicity,,Okand he told you that you needed ....inaudible? e) ©]
+R00033,33,RAY,enqueteur,interroge,False,0.0005,toxicity,,Yeah.
+R00034,34,MAHONEY,enqueteur,enqueteur,True,0.0071,toxicity,,"Ok, did he try and prevent you from leaving? ‘Ray: Well anytime I’d try to run to the door he’d block me. r 78 Mahoney: He would block you? : 79 Ray: Yeah. : 80 Mahoney: You got anything else? (addressing Sgt. Gardner) : 81 Gardner: Inaudible. | 82 Mahoney: This is Officer Mahoney, Bisbee Police Department, badge 2080."

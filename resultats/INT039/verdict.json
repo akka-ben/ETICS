@@ -1,0 +1,26 @@
+{
+  "document": "INT039.pdf",
+  "verdict": "bon",
+  "fiabilite": "moyenne (OCR)",
+  "verdict_llm": "bon",
+  "gravite_max": 0,
+  "verdict_detoxify": "bon",
+  "score_detox_max": 0.149,
+  "source_du_verdict": "LLM et Detoxify d'accord",
+  "nb_tactiques": 0,
+  "nb_tactiques_graves": 0,
+  "categories": {},
+  "regle": "toxique si gravite 3 ou Detoxify >= 0.5 ; mauvais si gravite 2 ou Detoxify >= 0.2 ; sinon bon (provisoire, a calibrer par l'annotation)",
+  "remarques": [
+    "PDF scanne : texte lu par OCR, erreurs de lecture possibles"
+  ],
+  "pages": 5,
+  "methode_extraction": "OCR local tesseract (PDF scanne)",
+  "format_transcription": "NOM: texte",
+  "nb_repliques": 34,
+  "nb_repliques_jugees": 19,
+  "modele_llm": "gemini-3.1-flash-lite",
+  "modele_toxicite": "detoxify-unbiased (mps)",
+  "duree_s": 14,
+  "date_analyse": "2026-12-03T23:21:53"
+}

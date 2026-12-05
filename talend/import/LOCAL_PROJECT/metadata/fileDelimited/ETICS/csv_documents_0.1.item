@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_tvA9BBUQKUp9Q39rbhwI" name="csv_documents" dataPackage="_k7j2ljhGJcUKNfuzRL3q" Server="Localhost 127.0.0.1" FilePath="/Users/mohammedbenakkaouayad/Downloads/EI2D/DBA/ETICS V2/Projet_Etics_BD/Projet_Etics_BD/bd/documents.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_k7j2ljhGJcUKNfuzRL3q" name="default" dataManager="_tvA9BBUQKUp9Q39rbhwI">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_hmaUwL2EqCc3UH09ywtr" id="_MFDJrwXARTtTqEYXMFdA" label="csv_documents">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_nU7SfYRDhf35DZPR1Wc9" label="doc_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_oUrAu9w2DTRKOFSDiHdE" label="type_document" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_rXmE9QXknnfHIN7ItYWX" label="documentcloud_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_iXBNFcoahMmWmsfGp0Hf" label="titre" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ht7dyWGk29oKInHbXacG" label="nb_pages" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_HURMAaivCx0EsPSmcZVm" label="source_declaree" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tJaPLTGGTz4wXbL9FHHi" label="url_page" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_fbAaLepHBvALBLT976fE" label="url_pdf" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_3npIcTufx1FeyEfAlMVw" label="fichier_local" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EZwZGhot4RZEmbownCnM" label="date_collecte" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_bJbXG71l0dnigVFFNO16" label="methode_extraction" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_SAo9EcyOGoF6jBhQnnqX" label="nb_mots" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9ooJ4aUpuza5mbAFF3HR" label="format_transcription" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YB60u3iaKQLcYAo4QLRy" label="nb_locuteurs" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_xqoSHgZeTlLWiTtjCcJN" label="nb_repliques" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_MJBAI8YaLIoATM1APtkF" label="exploitable" length="100000" talendType="id_String"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

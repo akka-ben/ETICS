@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_YgpcEaDOP6zCf3A70P3e" name="csv_fiches_llm" dataPackage="_pAKiGhuJljt0tHVzUQKe" Server="Localhost 127.0.0.1" FilePath="/Users/mohammedbenakkaouayad/Downloads/EI2D/DBA/ETICS V2/Projet_Etics_BD/Projet_Etics_BD/bd/fiches_llm.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_pAKiGhuJljt0tHVzUQKe" name="default" dataManager="_YgpcEaDOP6zCf3A70P3e">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_xpNlBCSIVoa2UyvV7Eiv" id="_mtfvOtI9TdsOAJZYhlXn" label="csv_fiches_llm">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_3ZRWBE8KZqM9xATAVS8E" label="doc_id" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_m7dmj0Ne0QfaSc6cGiBS" label="personne_interrogee" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Lloo0VIfRl1UWaC2yry8" label="statut_personne" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_XEKNgCmwBZ9Zn8533WMo" label="agence" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yrX1StJ35pmzWbxQRcLk" label="date_interrogatoire" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dy5lycxgt2TndOLTp0cM" label="infraction" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_w7uHLS88CIFcomTuTktB" label="droits_miranda_lus" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CARvVXWGVgLVp8DKMWYc" label="avocat_demande" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Oeb0Sxu3ubDQT4xuJ530" label="avocat_present" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_6wRV2kMSKfxszGSX8ynG" label="resume" length="100000" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zEaLxivhjUBa9N5wz0EM" label="modele" length="100000" talendType="id_String"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
