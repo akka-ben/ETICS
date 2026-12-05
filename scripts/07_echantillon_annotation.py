@@ -23,7 +23,7 @@ Projet ETICS (P02, Sujet 3) - Etape 3 : echantillon d'annotation humaine, puis e
 
 Usage :
   ~/venvs/etics/bin/python scripts/07_echantillon_annotation.py             # tirage
-  ~/venvs/etics/bin/python scripts/07_echantillon_annotation.py --evaluer   # apres annotation
+  ~/venvs/etics/bin/python scripts/07_echantillon_annotation.py --fusion A1.csv A2.csv --evaluer   # apres annotation
 """
 import argparse
 import sys
@@ -36,6 +36,7 @@ BD = ROOT / "bd"
 OUT = ROOT / "annotation"
 ECHANTILLON = OUT / "echantillon_annotation.csv"
 CLE = OUT / "cle_echantillon.csv"
+REMPLI = OUT / "echantillon_annotation_rempli.csv"   # a1 + a2 reunis (--fusion)
 GRAINE = 2026
 PAR_GROUPE = 50
 MAX_PAR_DOC = 4
@@ -133,41 +134,107 @@ def prec_rappel(pred, ref):
     return f"precision {p:.2f}  rappel {r:.2f}  F1 {f:.2f}  (VP {vp}, FP {fp}, FN {fn})"
 
 
+def fusionner(f1, f2):
+    """Reunit les colonnes a1_* du fichier de l'annotateur 1 et a2_* du fichier de l'annotateur 2."""
+    lire = lambda f: pd.read_csv(f, sep=";", encoding="utf-8-sig", dtype=str, keep_default_na=False)
+    a, b = lire(f1), lire(f2)
+    if a.replique_id.tolist() != b.replique_id.tolist():
+        sys.exit("Les deux fichiers n'ont pas les memes repliques dans le meme ordre.")
+    for c in ["a2_tactique", "a2_categorie", "a2_gravite"]:
+        a[c] = b[c]
+    a["commentaire"] = (a.commentaire.str.strip() + " " + b.commentaire.str.strip()).str.strip()
+    a.to_csv(REMPLI, sep=";", index=False, encoding="utf-8-sig")
+    print(f"Fichier fusionne : {REMPLI}")
+
+
+def strates():
+    """Taille de chaque groupe de tirage dans le corpus (pour estimer precision et rappel sur tout le corpus)."""
+    reps = charger()
+    faites = set(pd.read_csv(BD / "fenetres_llm.csv").fenetre_id)
+    tac = pd.read_csv(BD / "tactiques_llm.csv")
+    mod = pd.read_csv(BD / "moderation_repliques.csv").drop_duplicates("replique_id", keep="last")
+    mod["score_detox"] = mod[["score_" + c for c in CATS_DETOX]].max(axis=1)
+    enq = reps[(reps.role == "enqueteur") & reps.fenetre_id.isin(faites) & (reps.nb_mots >= MIN_MOTS)]
+    enq = enq.merge(mod[["replique_id", "score_detox"]], on="replique_id", how="left")
+    llm = enq.replique_id.isin(tac.replique_id)
+    det = enq.score_detox.fillna(0) >= SEUIL_DETOX
+    return {"llm": int(llm.sum()), "detoxify": int((det & ~llm).sum()), "aucun": int((~det & ~llm).sum()),
+            "llm_et_detox": int((llm & det).sum())}
+
+
 def evaluer():
-    if not ECHANTILLON.exists() or not CLE.exists():
+    source = REMPLI if REMPLI.exists() else ECHANTILLON
+    if not source.exists() or not CLE.exists():
         sys.exit("Faire d'abord le tirage.")
-    a = pd.read_csv(ECHANTILLON, sep=";", encoding="utf-8-sig", dtype=str).fillna("")
+    a = pd.read_csv(source, sep=";", encoding="utf-8-sig", dtype=str).fillna("")
     a = a[(a.a1_tactique != "") & (a.a2_tactique != "")]
     if a.empty:
         sys.exit("Aucune ligne annotee par les deux annotateurs.")
     d = a.merge(pd.read_csv(CLE, dtype={"num": str}), on=["num", "replique_id"])
     o1, o2 = oui(d.a1_tactique), oui(d.a2_tactique)
-    print(f"{len(d)} repliques annotees par les deux annotateurs")
-    print(f"Accord oui/non : {(o1 == o2).mean():.2%}   kappa de Cohen : {kappa(o1, o2):.2f}")
+    L = [f"Evaluation ETICS - {len(d)} repliques annotees par les deux annotateurs ({source.name})", ""]
+    L.append(f"Accord entre annotateurs : oui/non {(o1 == o2).mean():.1%}, kappa de Cohen {kappa(o1, o2):.2f}")
     deux = d[o1 & o2]
     if len(deux):
-        print(f"Kappa sur la categorie (quand les deux disent oui, {len(deux)} cas) : "
-              f"{kappa(deux.a1_categorie.str.strip(), deux.a2_categorie.str.strip()):.2f}")
+        L.append(f"  categorie (quand les deux disent oui, {len(deux)} cas) : meme categorie "
+                 f"{(deux.a1_categorie == deux.a2_categorie).mean():.0%}, kappa "
+                 f"{kappa(deux.a1_categorie.str.strip(), deux.a2_categorie.str.strip()):.2f} ; meme gravite "
+                 f"{(deux.a1_gravite == deux.a2_gravite).mean():.0%}")
     desacc = d[o1 != o2]
     if len(desacc):
-        print(f"\n{len(desacc)} desaccords a trancher ensemble (num) :", ", ".join(desacc.num))
+        L.append(f"  {len(desacc)} desaccords oui/non (num) : " + ", ".join(desacc.num))
 
     ref = (o1 & o2).values                         # reference : tactique si les deux disent oui
     llm = d.llm.astype(str).eq("True").values
     detox = d.detox.astype(str).eq("True").values
-    print("\nPar rapport a la reference humaine (sur l'echantillon) :")
-    print("  LLM        :", prec_rappel(llm, ref))
-    print("  Detoxify   :", prec_rappel(detox, ref))
-    print("  LLM ou Det.:", prec_rappel(llm | detox, ref))
-    print("\nAttention : l'echantillon surrepresente les repliques signalees (50/50/50) ;"
-          " le rappel est a ponderer par la taille de chaque groupe dans le corpus.")
+    L += ["", "Sur l'echantillon (reference = les deux annotateurs disent oui) :",
+          "  LLM         : " + prec_rappel(llm, ref),
+          "  Detoxify    : " + prec_rappel(detox, ref),
+          "  LLM ou Det. : " + prec_rappel(llm | detox, ref),
+          "  (reference = au moins un oui) LLM : " + prec_rappel(llm, (o1 | o2).values)
+          + " ; Detoxify : " + prec_rappel(detox, (o1 | o2).values)]
+    g = pd.to_numeric(d.llm_gravite, errors="coerce")
+    L.append("  Precision du LLM selon sa gravite : " + " ; ".join(
+        f"gravite {k} {ref[(llm & (g == k)).values].mean():.2f} ({int((llm & (g == k)).sum())} cas)"
+        for k in (1, 2, 3) if (llm & (g == k)).sum()))
+    vp = d[llm & ref]
+    if len(vp):
+        L.append(f"  Categorie du LLM = categorie humaine : annotateur 1 {(vp.llm_categorie == vp.a1_categorie).mean():.0%}, "
+                 f"annotateur 2 {(vp.llm_categorie == vp.a2_categorie).mean():.0%}")
+    L.append("  Taux de tactiques (reference) par groupe de tirage : " + ", ".join(
+        f"{k} {ref[(d.groupe == k).values].mean():.0%}" for k in ("llm", "detoxify", "aucun")))
+
+    # Estimation sur tout le corpus : chaque groupe pese selon sa taille reelle
+    N = strates()
+    taux = {k: ref[(d.groupe == k).values].mean() for k in ("llm", "detoxify", "aucun")}
+    vrais = {k: taux[k] * N[k] for k in taux}
+    total = sum(vrais.values())
+    L += ["", f"Estimation sur les repliques d'enqueteurs du corpus (groupes : {N}) :",
+          f"  tactiques estimees : {total:.0f} ; dont dans les repliques signalees par le LLM {vrais['llm']:.0f}",
+          f"  LLM : precision {taux['llm']:.2f}, rappel estime {vrais['llm'] / total:.2f}",
+          f"  Les repliques non signalees sont tres nombreuses ({N['aucun']}) : avec {int(ref[(d.groupe == 'aucun').values].sum())}"
+          f" tactique(s) sur {int((d.groupe == 'aucun').sum())} tirees, le rappel du corpus est tres incertain.",
+          "", "Decision retenue (5 dec. 2026) : verdict = LLM seul (gravite 3 -> toxique, 2 -> mauvais, sinon bon) ;",
+          "Detoxify garde comme alerte (precision trop faible pour decider)."]
+    texte = "\n".join(L)
+    print(texte)
+    (OUT / "resultats_evaluation.txt").write_text(texte + "\n", encoding="utf-8")
+    desacc[["num", "replique_id", "replique_a_juger", "a1_tactique", "a1_categorie", "a2_tactique",
+            "a2_categorie"]].to_csv(OUT / "desaccords.csv", sep=";", index=False, encoding="utf-8-sig")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--evaluer", action="store_true", help="calculer kappa, precision et rappel apres annotation")
+    ap.add_argument("--fusion", nargs=2, metavar=("FICHIER_A1", "FICHIER_A2"),
+                    help="reunir les fichiers des deux annotateurs avant --evaluer")
     args = ap.parse_args()
-    evaluer() if args.evaluer else tirage()
+    if args.fusion:
+        fusionner(*args.fusion)
+    if args.evaluer:
+        evaluer()
+    elif not args.fusion:
+        tirage()
 
 
 if __name__ == "__main__":

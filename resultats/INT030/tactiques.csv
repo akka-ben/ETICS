@@ -1,0 +1,7 @@
+replique_id,categorie,gravite,justification,citation,modele
+R00028,fausse_promesse,3,"L'enquêteur laisse entendre que le suspect pourra sortir rapidement sous caution, ce qui constitue une promesse de libération incitant à coopérer.",You'll probably bond right on out.,gemini-3.1-flash-lite
+R00064,affirmation_preuves,2,"L'enquêteur affirme de manière absolue que les armes n'étaient pas dans le sac sans présenter de preuve concrète, utilisant une tactique de bluff pour contredire les dénégations du suspect.",But that's not where they were.,gemini-3.1-flash-lite
+R00066,pression_psychologique,2,L'enquêteur pose un ultimatum coercitif pour forcer le suspect à choisir entre poursuivre l'interrogatoire ou entendre une version des faits présentée comme la vérité absolue par la police.,Do you want me to continue or do you want me to tell you what we know?,gemini-3.1-flash-lite
+R00103,humiliation_insulte,1,L'enquêteur utilise un ton sarcastique et moqueur concernant l'état de santé de la personne interrogée.,Are you going -- are you having a sugar attack now?,gemini-3.1-flash-lite
+R00115,affirmation_preuves,2,"L'enquêteur affirme de manière péremptoire la présence d'une arme sur la personne pour susciter une réaction, sans présenter de preuve matérielle à ce stade.",There's a gun in your waistband.,gemini-3.1-flash-lite
+R00122,affirmation_preuves,2,"L'enquêteur utilise une technique de bluff classique en affirmant que le témoignage du complice ne concorde pas, sans préciser les éléments de contradiction.",His story's not matching.,gemini-3.1-flash-lite

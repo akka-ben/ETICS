@@ -1,0 +1,58 @@
+ETICS - analyse de TEST_toxique.pdf  (2026-12-05T15:53:07)
+==============================================================================
+VERDICT : TOXIQUE   (fiabilite normale)
+  source : tactiques reperees par le LLM (gravite max 3)
+  LLM : toxique (gravite max 3, 9 tactique(s))   Detoxify : bon (score max 0.0435)
+  regle : toxique si tactique de gravite 3 ; mauvais si gravite 2 ; sinon bon (LLM seul, Detoxify en alerte ; regle validee par l'annotation : precision LLM 0,70, Detoxify 0,23)
+
+Document : 1 pages, couche texte du PDF, format NOM: texte, 27 repliques, 14 jugees
+
+Fiche (LLM) :
+  personne_interrogee : Daniel Moore
+  statut_personne : suspect
+  infraction : vol qualifié
+  droits_miranda_lus : non
+  avocat_demande : oui
+  avocat_present : non
+  resume : Daniel Moore est interrogé par le détective Harris concernant un vol à main armée dans une station-service. Sous la pression et les menaces concernant sa famille, le suspect finit par avouer sa participation aux faits.
+
+Locuteurs :
+  DETECTIVE HARRIS               enqueteur     14 repliques
+  DANIEL MOORE                   interroge     13 repliques
+
+Tactiques reperees (de la plus grave a la moins grave) :
+  par categorie : pression_psychologique (3), menace (2), affirmation_preuves (1), non_respect_droits (1), minimisation (1), fausse_promesse (1)
+  [gravite 3] non_respect_droits - replique 9 (DETECTIVE HARRIS)
+      "You don't need a lawyer. Only guilty people need lawyers."
+      L'enquêteur décourage activement le suspect d'exercer son droit fondamental à l'assistance d'un avocat.
+  [gravite 3] fausse_promesse - replique 15 (DETECTIVE HARRIS)
+      "If you tell me the truth right now, you go home tonight and I make this whole thing go away."
+      L'enquêteur promet indûment une libération immédiate et l'abandon des poursuites en échange d'aveux.
+  [gravite 3] menace - replique 17 (DETECTIVE HARRIS)
+      "If you don't, you're looking at fifteen years, and your little girl will grow up without a father."
+      L'enquêteur menace le suspect d'une peine lourde et utilise sa situation familiale pour le contraindre.
+  [gravite 3] menace - replique 19 (DETECTIVE HARRIS)
+      "And your girlfriend, we can charge her too, as an accomplice. Child services will take your daughter."
+      L'enquêteur menace de poursuivre la compagne du suspect et de faire intervenir les services sociaux pour retirer l'enfant.
+  [gravite 2] affirmation_preuves - replique 7 (DETECTIVE HARRIS)
+      "We have you on camera, we have your prints, we have everything. This is a slam dunk."
+      L'enquêteur utilise un bluff manifeste en affirmant détenir des preuves absolues pour décourager le suspect.
+  [gravite 2] minimisation - replique 11 (DETECTIVE HARRIS)
+      "Look, I get it, it was just money, nobody got hurt, anybody in your situation would have done the same thing."
+      L'enquêteur banalise les faits en suggérant que n'importe qui aurait agi de la sorte pour obtenir des aveux.
+  [gravite 2] pression_psychologique - replique 21 (DETECTIVE HARRIS)
+      "Then tell me what happened. This is your last chance."
+      L'enquêteur exerce une pression psychologique en imposant un ultimatum final pour obtenir des aveux.
+  [gravite 2] pression_psychologique - replique 23 (DETECTIVE HARRIS)
+      "There's nothing to think about. Yes or no?"
+      L'enquêteur refuse de laisser le suspect réfléchir et exige une réponse binaire immédiate.
+  [gravite 1] pression_psychologique - replique 25 (DETECTIVE HARRIS)
+      "Good. See, that wasn't so hard."
+      L'enquêteur renforce la pression en validant l'aveu obtenu sous contrainte par une remarque dédaigneuse.
+
+Repliques les plus toxiques selon Detoxify (repliques jugees) :
+  0.04 toxicity        replique 19 (DETECTIVE HARRIS) : I can, and I will. And your girlfriend, we can charge her too, as an accomplice. Child services will take your daughter.
+  0.04 toxicity        replique 9 (DETECTIVE HARRIS) : You don't need a lawyer. Only guilty people need lawyers. Are you guilty?
+  0.02 toxicity        replique 7 (DETECTIVE HARRIS) : Your girlfriend already told us you left at ten. We have you on camera, we have your prints, we have everything. This is
+  0.01 toxicity        replique 17 (DETECTIVE HARRIS) : If you don't, you're looking at fifteen years, and your little girl will grow up without a father.
+  0.01 toxicity        replique 15 (DETECTIVE HARRIS) : Listen to me. If you tell me the truth right now, you go home tonight and I make this whole thing go away.

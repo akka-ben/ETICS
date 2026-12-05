@@ -1,0 +1,22 @@
+Evaluation ETICS - 150 repliques annotees par les deux annotateurs (echantillon_annotation_rempli.csv)
+
+Accord entre annotateurs : oui/non 93.3%, kappa de Cohen 0.85
+  categorie (quand les deux disent oui, 43 cas) : meme categorie 77%, kappa 0.68 ; meme gravite 65%
+  10 desaccords oui/non (num) : 30, 34, 39, 56, 71, 79, 99, 100, 114, 142
+
+Sur l'echantillon (reference = les deux annotateurs disent oui) :
+  LLM         : precision 0.70  rappel 0.81  F1 0.75  (VP 35, FP 15, FN 8)
+  Detoxify    : precision 0.23  rappel 0.33  F1 0.27  (VP 14, FP 46, FN 29)
+  LLM ou Det. : precision 0.41  rappel 0.95  F1 0.57  (VP 41, FP 59, FN 2)
+  (reference = au moins un oui) LLM : precision 0.80  rappel 0.75  F1 0.78  (VP 40, FP 10, FN 13) ; Detoxify : precision 0.27  rappel 0.30  F1 0.28  (VP 16, FP 44, FN 37)
+  Precision du LLM selon sa gravite : gravite 1 0.50 (8 cas) ; gravite 2 0.69 (32 cas) ; gravite 3 0.90 (10 cas)
+  Categorie du LLM = categorie humaine : annotateur 1 77%, annotateur 2 57%
+  Taux de tactiques (reference) par groupe de tirage : llm 70%, detoxify 12%, aucun 4%
+
+Estimation sur les repliques d'enqueteurs du corpus (groupes : {'llm': 491, 'detoxify': 410, 'aucun': 10810, 'llm_et_detox': 75}) :
+  tactiques estimees : 825 ; dont dans les repliques signalees par le LLM 344
+  LLM : precision 0.70, rappel estime 0.42
+  Les repliques non signalees sont tres nombreuses (10810) : avec 2 tactique(s) sur 50 tirees, le rappel du corpus est tres incertain.
+
+Decision retenue (5 dec. 2026) : verdict = LLM seul (gravite 3 -> toxique, 2 -> mauvais, sinon bon) ;
+Detoxify garde comme alerte (precision trop faible pour decider).

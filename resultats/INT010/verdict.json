@@ -6,7 +6,7 @@
   "gravite_max": 3,
   "verdict_detoxify": "toxique",
   "score_detox_max": 0.9919,
-  "source_du_verdict": "LLM et Detoxify d'accord",
+  "source_du_verdict": "tactiques reperees par le LLM (gravite max 3)",
   "nb_tactiques": 19,
   "nb_tactiques_graves": 5,
   "categories": {
@@ -17,7 +17,7 @@
     "minimisation": 1,
     "affirmation_preuves": 1
   },
-  "regle": "toxique si gravite 3 ou Detoxify >= 0.5 ; mauvais si gravite 2 ou Detoxify >= 0.2 ; sinon bon (provisoire, a calibrer par l'annotation)",
+  "regle": "toxique si tactique de gravite 3 ; mauvais si gravite 2 ; sinon bon (LLM seul, Detoxify en alerte ; regle validee par l'annotation : precision LLM 0,70, Detoxify 0,23)",
   "remarques": [
     "PDF scanne : texte lu par OCR, erreurs de lecture possibles"
   ],
@@ -28,6 +28,6 @@
   "nb_repliques_jugees": 498,
   "modele_llm": "gemini-3.1-flash-lite",
   "modele_toxicite": "detoxify-unbiased (mps)",
-  "duree_s": 23,
-  "date_analyse": "2026-12-03T23:37:03"
+  "duree_s": 48,
+  "date_analyse": "2026-12-05T14:34:46"
 }

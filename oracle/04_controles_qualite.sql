@@ -66,7 +66,8 @@ SELECT 'R_DOC_FORMATTRANSCRIPTION_02', 'DOCUMENTS', doc_id, doc_id, NVL(format_t
   FROM etics.documents
  WHERE type_document = 'interrogatoire' AND exploitable = 1
    AND (format_transcription IS NULL OR format_transcription NOT IN
-        ('NOM: texte', 'NOM seul sur sa ligne', 'Q/A', 'aucun locuteur detecte (blocs)'))
+        ('NOM: texte', 'NOM seul sur sa ligne', 'Q/A', 'aucun locuteur detecte (blocs)',
+         'NOM texte (sans deux-points)'))   -- format ajoute le 3 dec. 2026 (OCR local)
 UNION ALL
 SELECT 'R_DOC_FORMATTRANSCRIPTION_03', 'DOCUMENTS', doc_id, doc_id, format_transcription
   FROM etics.documents WHERE type_document = 'decision' AND format_transcription IS NOT NULL

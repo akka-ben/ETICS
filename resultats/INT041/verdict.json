@@ -1,0 +1,31 @@
+{
+  "document": "INT041.pdf",
+  "verdict": "toxique",
+  "fiabilite": "moyenne (OCR)",
+  "verdict_llm": "toxique",
+  "gravite_max": 3,
+  "verdict_detoxify": "toxique",
+  "score_detox_max": 0.9945,
+  "source_du_verdict": "tactiques reperees par le LLM (gravite max 3)",
+  "nb_tactiques": 9,
+  "nb_tactiques_graves": 4,
+  "categories": {
+    "pression_psychologique": 5,
+    "menace": 2,
+    "humiliation_insulte": 1,
+    "discrimination": 1
+  },
+  "regle": "toxique si tactique de gravite 3 ; mauvais si gravite 2 ; sinon bon (LLM seul, Detoxify en alerte ; regle validee par l'annotation : precision LLM 0,70, Detoxify 0,23)",
+  "remarques": [
+    "PDF scanne : texte lu par OCR, erreurs de lecture possibles"
+  ],
+  "pages": 59,
+  "methode_extraction": "OCR local tesseract (PDF scanne)",
+  "format_transcription": "Q/A",
+  "nb_repliques": 903,
+  "nb_repliques_jugees": 903,
+  "modele_llm": "gemini-3.1-flash-lite",
+  "modele_toxicite": "detoxify-unbiased (mps)",
+  "duree_s": 391,
+  "date_analyse": "2026-12-05T16:01:58"
+}

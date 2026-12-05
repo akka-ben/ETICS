@@ -1,0 +1,28 @@
+{
+  "personne_interrogee": "Torrence Hatch",
+  "statut_personne": "suspect",
+  "agence": null,
+  "date_interrogatoire": null,
+  "infraction": "possession d'arme à feu",
+  "droits_miranda_lus": "non",
+  "avocat_demande": "non",
+  "avocat_present": "non",
+  "resume": "Torrence Hatch est interrogé par des détectives concernant une affaire de possession d'armes à feu découverte lors d'un contrôle routier. Le suspect conteste les accusations en affirmant que les armes appartenaient au conducteur du véhicule.",
+  "roles": {
+    "MR. HATCH": {
+      "regles": "enqueteur",
+      "llm": "interroge",
+      "retenu": "interroge"
+    },
+    "DET. SHARRIEFF": {
+      "regles": "enqueteur",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    },
+    "DET. WILLIAMS": {
+      "regles": "enqueteur",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    }
+  }
+}

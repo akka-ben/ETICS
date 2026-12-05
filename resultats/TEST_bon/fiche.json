@@ -1,0 +1,23 @@
+{
+  "personne_interrogee": "Sarah Collins",
+  "statut_personne": "temoin",
+  "agence": null,
+  "date_interrogatoire": null,
+  "infraction": "inconnu",
+  "droits_miranda_lus": "oui",
+  "avocat_demande": "non",
+  "avocat_present": "non",
+  "resume": "Sarah Collins est interrogée par le détective Ruiz concernant des événements survenus dans une station-service. Elle fournit une description d'un individu suspect aperçu sur les lieux avant de quitter les lieux.",
+  "roles": {
+    "DETECTIVE RUIZ": {
+      "regles": "enqueteur",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    },
+    "SARAH COLLINS": {
+      "regles": "interroge",
+      "llm": "interroge",
+      "retenu": "interroge"
+    }
+  }
+}

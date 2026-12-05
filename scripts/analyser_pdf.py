@@ -15,12 +15,10 @@ C'est le systeme final du projet : il enchaine, pour UN document, toutes les bri
      baisse la fiabilite.
   4. Toxicite verbale de chaque replique avec Detoxify (fonctions du script 03).
   5. Tactiques non ethiques des enqueteurs par le LLM (prompt et grille du script 06), fenetres de 25 repliques.
-  6. Verdict, meme regle que la decision finale du corpus (script 06) :
-       toxique : une tactique de gravite 3, ou une replique d'enqueteur Detoxify >= 0,5
-       mauvais : une tactique de gravite 2, ou une replique d'enqueteur Detoxify >= 0,2
-       bon     : sinon
-     Regle provisoire : seuils a ajuster apres l'annotation humaine (etape 3, script 07).
-     Le rapport dit quel signal a donne le verdict (un verdict du a Detoxify seul est a verifier : faux positifs).
+  6. Verdict, meme regle que la decision finale du corpus (script 06), fixee apres l'annotation humaine
+     (150 repliques, 2 annotateurs, kappa 0,85 ; precision LLM 0,70, Detoxify 0,23) :
+       toxique : une tactique de gravite 3 ; mauvais : une tactique de gravite 2 ; bon : sinon.
+     Detoxify n'est plus qu'une alerte (repliques >= 0,5 a relire). Avec --sans-llm, verdict Detoxify seul.
 
 Sorties dans resultats/<nom du pdf>/ : rapport.txt (lisible), verdict.json, fiche.json, repliques.csv, tactiques.csv
 Reprise : les fenetres deja analysees par le LLM sont gardees (fenetres.jsonl) ; relancer reprend la ou ca s'arrete.
@@ -179,16 +177,16 @@ def verdict(tac, cible, m03, avec_llm):
     d_max = float(cible.score_detox.max()) if len(cible) else 0.0
     detox = "toxique" if d_max >= m03.SEUIL_FORT else "mauvais" if d_max >= m03.SEUIL_MOYEN else "bon"
     llm = "toxique" if g_max >= 3 else "mauvais" if g_max == 2 else "bon"
-    ordre = {"bon": 0, "mauvais": 1, "toxique": 2}
-    final = max(detox, llm, key=ordre.get)
     if not avec_llm:
-        source = "Detoxify seul (option --sans-llm : tactiques polies non recherchees)"
-    elif ordre[llm] == ordre[final] and ordre[detox] == ordre[final]:
-        source = "LLM et Detoxify d'accord"
-    elif ordre[llm] == ordre[final]:
-        source = "tactiques reperees par le LLM"
+        final = detox
+        source = "Detoxify seul (option --sans-llm : tactiques polies non recherchees, faux positifs frequents)"
     else:
-        source = "Detoxify seul (a verifier : faux positifs frequents, ex. juron repris du suspect)"
+        final = llm
+        source = (f"tactiques reperees par le LLM (gravite max {g_max})" if g_max >= 2
+                  else "aucune tactique de gravite 2 ou 3 reperee par le LLM")
+        if detox == "toxique" and llm != "toxique":
+            source += " ; alerte Detoxify (score >= 0,5) : repliques a relire, souvent un juron"
+
     return final, {"verdict_llm": llm if avec_llm else None, "gravite_max": g_max,
                    "verdict_detoxify": detox, "score_detox_max": round(d_max, 4), "source_du_verdict": source}
 
@@ -334,8 +332,9 @@ def analyser(pdf, titre=None, sans_llm=False, modele=None, sortie=None, log=prin
     info = {"document": pdf.name, "verdict": final, "fiabilite": fiabilite, **detail,
             "nb_tactiques": len(tac), "nb_tactiques_graves": int((tac.gravite >= 3).sum()) if len(tac) else 0,
             "categories": tac.categorie.value_counts().to_dict() if len(tac) else {},
-            "regle": f"toxique si gravite 3 ou Detoxify >= {m03.SEUIL_FORT} ; mauvais si gravite 2 ou "
-                     f"Detoxify >= {m03.SEUIL_MOYEN} ; sinon bon (provisoire, a calibrer par l'annotation)",
+            "regle": ("toxique si tactique de gravite 3 ; mauvais si gravite 2 ; sinon bon (LLM seul, Detoxify "
+                      "en alerte ; regle validee par l'annotation : precision LLM 0,70, Detoxify 0,23)")
+                     if avec_llm else f"Detoxify seul : toxique >= {m03.SEUIL_FORT}, mauvais >= {m03.SEUIL_MOYEN}",
             "remarques": remarques, "pages": n_pages, "methode_extraction": methode,
             "format_transcription": fmt, "nb_repliques": len(reps), "nb_repliques_jugees": len(cible),
             "modele_llm": (", ".join(modeles) or llm_commun.modele_courant()) if avec_llm else None,

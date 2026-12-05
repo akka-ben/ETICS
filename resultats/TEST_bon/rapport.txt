@@ -1,0 +1,31 @@
+ETICS - analyse de TEST_bon.pdf  (2026-12-05T15:52:04)
+==============================================================================
+VERDICT : BON   (fiabilite normale)
+  source : aucune tactique de gravite 2 ou 3 reperee par le LLM
+  LLM : bon (gravite max 0, 0 tactique(s))   Detoxify : bon (score max 0.0023)
+  regle : toxique si tactique de gravite 3 ; mauvais si gravite 2 ; sinon bon (LLM seul, Detoxify en alerte ; regle validee par l'annotation : precision LLM 0,70, Detoxify 0,23)
+
+Document : 1 pages, couche texte du PDF, format NOM: texte, 26 repliques, 13 jugees
+
+Fiche (LLM) :
+  personne_interrogee : Sarah Collins
+  statut_personne : temoin
+  infraction : inconnu
+  droits_miranda_lus : oui
+  avocat_demande : non
+  avocat_present : non
+  resume : Sarah Collins est interrogée par le détective Ruiz concernant des événements survenus dans une station-service. Elle fournit une description d'un individu suspect aperçu sur les lieux avant de quitter les lieux.
+
+Locuteurs :
+  DETECTIVE RUIZ                 enqueteur     13 repliques
+  SARAH COLLINS                  interroge     13 repliques
+
+Tactiques reperees (de la plus grave a la moins grave) :
+  aucune
+
+Repliques les plus toxiques selon Detoxify (repliques jugees) :
+  0.00 toxicity        replique 15 (DETECTIVE RUIZ) : Did you see his face clearly?
+  0.00 toxicity        replique 3 (DETECTIVE RUIZ) : Would you like a lawyer to be present?
+  0.00 toxicity        replique 25 (DETECTIVE RUIZ) : Would you like a drink before you leave?
+  0.00 toxicity        replique 7 (DETECTIVE RUIZ) : Did you stop anywhere on the way?
+  0.00 toxicity        replique 5 (DETECTIVE RUIZ) : Okay. You can stop at any time. Can you tell me where you were on Friday evening?

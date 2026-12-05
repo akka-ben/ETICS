@@ -1,0 +1,137 @@
+replique_id,rang,locuteur,role_regles,role,jugee,score_detox,categorie_detox,tactiques_llm,texte
+R00001,1,MR. HATCH,enqueteur,interroge,False,0.0011,toxicity,,"-- is there any weapons in the car?  He say, yes, I'm security.  I have -- I have weapons in my bag."
+R00002,2,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00003,3,MR. HATCH,enqueteur,interroge,False,0.0013,toxicity,,"I have -- I said -- he said, I have weapons in my bag. She said, okay.  She said -- as she came to the door, she asked me.  I said, no, I don't carry any weapons. I said -- I said -- I say I have my marijuana that I'm smoking."
+R00004,4,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0007,toxicity,,Okay.  Last sentence.
+R00005,5,MR. HATCH,enqueteur,interroge,False,0.0004,toxicity,,"Yeah, but --"
+R00006,6,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0041,toxicity,,"(Inaudible) it's marijuana, bro."
+R00007,7,MR. HATCH,enqueteur,interroge,False,0.0026,toxicity,,"Man, bro, you know, like --"
+R00008,8,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,,Okay.  Are we good or --
+R00009,9,DET. WILLIAMS,enqueteur,enqueteur,True,0.0021,toxicity,,"Yeah, we're rolling."
+R00010,10,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0008,toxicity,,"Okay.  So I did talk to him.  I'll tell you that.  I talked to him, but I have some questions for you, but in order for me to ask you questions, I'm going to have to read you your rights."
+R00011,11,MR. HATCH,enqueteur,interroge,False,0.0009,toxicity,,So what are you charging me for?
+R00012,12,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0008,toxicity,,Everybody right now is being charged with possession of --
+R00013,13,MR. HATCH,enqueteur,interroge,False,0.7709,toxicity,,"That guy who was driving, he works for the BEHMKE REPORTING AND VIDEO SERVICES, INC. damn promoter at the Phantom.  He's driving the car to come pick us up.  He has nothing -- man, you can't take him, man."
+R00014,14,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0014,toxicity,,Well --
+R00015,15,MR. HATCH,enqueteur,interroge,False,0.0015,toxicity,,He's going to make --
+R00016,16,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0923,toxicity,,He's going to jail.  He's going to jail. Okay.  What's your first name?
+R00017,17,MR. HATCH,enqueteur,interroge,False,0.021,toxicity,,"If you're charging me, I'm -- all I'm going to give you is my (inaudible.)"
+R00018,18,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,,That's cool.
+R00019,19,MR. HATCH,enqueteur,interroge,False,0.0014,toxicity,,"Okay.  It's, uh, (inaudible.)"
+R00020,20,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0011,toxicity,,"No, your -- your government --"
+R00021,21,MR. HATCH,enqueteur,interroge,False,0.0004,toxicity,,Torrence Hatch.
+R00022,22,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,,Torrence?
+R00023,23,MR. HATCH,enqueteur,interroge,False,0.0021,toxicity,,"You don't see what I'm saying, though, bro.  Like it's a bad charge, you know."
+R00024,24,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0012,toxicity,,"What's your date of birth, Mr. Hatch?"
+R00025,25,MR. HATCH,enqueteur,interroge,False,0.0377,toxicity,,".  This is a bad charge, man. It's a bad charge, man.  My guy flew from Atlanta, checked in, told the people, I have two guns.  I have two guns.  Gets here, get him off the plane at Delta.  We go get the guns. Come back here, I shoot a video and in Lincoln Park with the guys.  I get paid for the video.  We leave the video. When we get pulled over, they told us they was going to -- it's not like we're -- they told us they was BEHMKE REPORTING AND VIDEO SERVICES, INC. going to be safe on me."
+R00026,26,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0024,toxicity,,"(Inaudible.)  I'm looking out for your rights, brother.  You're under arrest.  Okay?  Let me read you your rights.  You can decide if you want to keep talking. You have the right to remain silent.  If you give up the right to remain silent --"
+R00027,27,MR. HATCH,enqueteur,interroge,False,0.0005,toxicity,,Will I get a bond today?
+R00028,28,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0017,toxicity,fausse_promesse,"Yeah, you can bond.  You'll probably bond right on out.  I don't know what your resources are. Obviously you --"
+R00029,29,MR. HATCH,enqueteur,interroge,False,0.0006,toxicity,,What is my charge?
+R00030,30,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0023,toxicity,,It's gun possession.
+R00031,31,MR. HATCH,enqueteur,interroge,False,0.0019,toxicity,,A gun possession?
+R00032,32,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0011,toxicity,,"That's right.  Well, let me finish reading your rights.  You have the right to remain silent."
+R00033,33,MR. HATCH,enqueteur,interroge,False,0.0284,toxicity,,It wasn't sitting right there.  They -- they're telling you a lie.
+R00034,34,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,,Torrence --
+R00035,35,MR. HATCH,enqueteur,interroge,False,0.0026,toxicity,,It was in his bag.
+R00036,36,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0014,toxicity,,"Torrence, let me read you your rights.  (Inaudible.)"
+R00037,37,MR. HATCH,enqueteur,interroge,False,0.016,toxicity,,"The guns wasn't sitting right -- the guns were in his bag, mister.  You're read -- you're reading me a false charge.  The guns were in his bag. BEHMKE REPORTING AND VIDEO SERVICES, INC."
+R00038,38,DET. WILLIAMS,enqueteur,enqueteur,True,0.0008,toxicity,,"Hey, bud, let Det. Sharrieff get through this."
+R00039,39,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0021,toxicity,,You have the right to remain silent. You have the right to remain silent.
+R00040,40,MR. HATCH,enqueteur,interroge,False,0.0129,toxicity,,The guns was in his bag.
+R00041,41,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0014,toxicity,,Anything you do say can be used against you in court.
+R00042,42,MR. HATCH,enqueteur,interroge,False,0.0028,toxicity,,"The guns were in his bag.  He claimed that -- the guns were not on the seat.  I had the marijuana in my hand.  The guns were in the bag, mister."
+R00043,43,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,,Torrence --
+R00044,44,MR. HATCH,enqueteur,interroge,False,0.0073,toxicity,,-- over there -- which your bosses took. The guns were in the bag.  It wasn't on my seat.
+R00045,45,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0023,toxicity,,Do you want me to look at the B.W.C.s?
+R00046,46,MR. HATCH,enqueteur,interroge,False,0.0011,toxicity,,Yes.  Can you do that before you charge?
+R00047,47,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0043,toxicity,,You're already charged.
+R00048,48,MR. HATCH,enqueteur,interroge,False,0.0023,toxicity,,(Inaudible.)  Can you look at the B.W.C.? The guns were --
+R00049,49,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0416,toxicity,,You've already been (inaudible.) You're already arrested.
+R00050,50,MR. HATCH,enqueteur,interroge,False,0.0164,toxicity,,The guns were in his bag on his shoulder. He went in there -- he went in the bag and got the guns for her.  She told him to take it off.
+R00051,51,DET. WILLIAMS,enqueteur,enqueteur,True,0.0006,toxicity,,"Okay.  Can we get through this, BEHMKE REPORTING AND VIDEO SERVICES, INC. please?"
+R00052,52,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00053,53,MR. HATCH,enqueteur,interroge,False,0.0062,toxicity,,"You're giving me a fake charge, man.  The guns were in the bag -- in his bag."
+R00054,54,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,,"I hear you.  But in order for me to can you questions about what we know, I'm going to have to finish reading you your rights.  Can we go through this?"
+R00055,55,MR. HATCH,enqueteur,interroge,False,0.0036,toxicity,,"The guns were in his bag.  Can you show the C.P.E.?  You know, the guns were in his bag.  Nothing was on the seat at all."
+R00056,56,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,,All right.
+R00057,57,MR. HATCH,enqueteur,interroge,False,0.0014,toxicity,,"At all.  The marijuana was in my hand. The guns were in the bag. We -- he can't -- we get stopped all the time. His guns is not going to be in anywhere on his possession. It's in his bag.  She went in the bag and went out the gun. How can you give me gun possession?  He took claim for it. He flew with it from Atlanta.  In his name.  Let's be real, man."
+R00058,58,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0053,toxicity,,"Well, I'm giving you (inaudible.)"
+R00059,59,MR. HATCH,enqueteur,interroge,False,0.8811,toxicity,,"You know that's bullshit, man."
+R00060,60,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0052,toxicity,,"I can agree with you, if it happened that way, I can't arrest you for that."
+R00061,61,MR. HATCH,enqueteur,interroge,False,0.8811,toxicity,,"You know that's bullshit, man."
+R00062,62,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0213,toxicity,,"If the guns were in his bag, I can't BEHMKE REPORTING AND VIDEO SERVICES, INC. arrest you for that."
+R00063,63,MR. HATCH,enqueteur,interroge,False,0.0019,toxicity,,Yes.  And you can't.
+R00064,64,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,affirmation_preuves,But that's not where they were.
+R00065,65,MR. HATCH,enqueteur,interroge,False,0.0011,toxicity,,Can -- can -- can you go -- can you --
+R00066,66,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0014,toxicity,pression_psychologique,Do you want me to continue or do you want me to tell you what we know?
+R00067,67,MR. HATCH,enqueteur,interroge,False,0.0074,toxicity,,Can -- can you please go get the inaudible) like who pulled -- who -- who came to the car?
+R00068,68,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,,We talked to her.
+R00069,69,MR. HATCH,enqueteur,interroge,False,0.012,toxicity,,Can you please go get her?  The guns were in his bag.  The guns were not on a seat.  They was in his bag.  He carries them in his bag to protect me.
+R00070,70,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0006,toxicity,,All right.  I'm going to go ahead and end this interview right now.  We'll go do that.  I'll look at the B.W.C.  If I see --
+R00071,71,MR. HATCH,enqueteur,interroge,False,0.0004,toxicity,,Thank you.  Thank you.
+R00072,72,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0122,toxicity,,-- both guns in the bag (inaudible.)
+R00073,73,MR. HATCH,enqueteur,interroge,False,0.0004,toxicity,,Thank you.
+R00074,74,DET. WILLIAMS,enqueteur,enqueteur,True,0.0005,toxicity,,"But in the meantime, we're going to have to go back downstairs.  All right?"
+R00075,75,MR. HATCH,enqueteur,interroge,False,0.0004,toxicity,,Thank you.
+R00076,76,DET. WILLIAMS,enqueteur,enqueteur,True,0.0129,toxicity,,Just stay seated.  It'll be inaudible.)
+R00077,77,MR. HATCH,enqueteur,interroge,False,0.0004,toxicity,,Thank you.
+R00078,78,DET. WILLIAMS,enqueteur,enqueteur,True,0.001,toxicity,,"(Inaudible.) BEHMKE REPORTING AND VIDEO SERVICES, INC."
+R00079,79,MR. HATCH,enqueteur,interroge,False,0.0041,toxicity,,"The guns were in his bag.  It's not my possession, man.  We get pulled over all the time, man. You're not hearing me, man."
+R00080,80,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,,"If it's the way you say it, then, yeah, that makes sense."
+R00081,81,MR. HATCH,enqueteur,interroge,False,0.0044,toxicity,,"Yes.  The guns were in his bag, bro. UNKNOWN:  Okay.  (Inaudible.)"
+R00082,82,DET. WILLIAMS,enqueteur,enqueteur,True,0.0005,toxicity,,Yeah.
+R00083,83,MR. HATCH,enqueteur,interroge,False,0.0032,toxicity,,"The guns were in his bag, man.  He told -- took --"
+R00084,84,DET. WILLIAMS,enqueteur,enqueteur,True,0.0006,toxicity,,Wait for a second.
+R00085,85,MR. HATCH,enqueteur,interroge,False,0.0011,toxicity,,"He took a specific claim for them.  That is his job, mister."
+R00086,86,DET. WILLIAMS,enqueteur,enqueteur,True,0.0005,toxicity,,Okay.
+R00087,87,MR. HATCH,enqueteur,interroge,False,0.0019,toxicity,,"I fly every -- I fly -- I fly every -- you know what I'm saying, bro?  Like --"
+R00088,88,DET. WILLIAMS,enqueteur,enqueteur,True,0.0009,toxicity,,(Inaudible.)
+R00089,89,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0014,toxicity,,Yeah.  Hold on one second.  We're going to check that B.W.C. and (inaudible.)
+R00090,90,MR. HATCH,enqueteur,interroge,False,0.0018,toxicity,,"I appreciate it, man.  I appreciate it, bro."
+R00091,91,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,,(Inaudible) photo.
+R00092,92,MR. HATCH,enqueteur,interroge,False,0.0029,toxicity,,"Yeah, man.  That was -- that was his bag. He checks them in in Atlanta.  We travel every weekend, man. You know, like, you know, like -- that's -- you know. BEHMKE REPORTING AND VIDEO SERVICES, INC."
+R00093,93,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,,I know that's the way it should be.
+R00094,94,MR. HATCH,enqueteur,interroge,False,0.0004,toxicity,,That's the way it is.
+R00095,95,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0006,toxicity,,Be secured.
+R00096,96,MR. HATCH,enqueteur,interroge,False,0.0005,toxicity,,That's the way it is.  I have checks where I -- I --
+R00097,97,DET. WILLIAMS,enqueteur,enqueteur,True,0.0007,toxicity,,(Inaudible) here for a second.
+R00098,98,MR. HATCH,enqueteur,interroge,False,0.0006,toxicity,,I have checks where I pay him five --
+R00099,99,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0028,toxicity,,Let's (inaudible.) Cross-talk.)
+R00100,100,MR. HATCH,enqueteur,interroge,False,0.0038,toxicity,,Let me -- I have checks where I pay him legally.  You know what I'm saying?  He's the only one that's not convicted.  That's why he has the pistol.  You know what I'm saying?
+R00101,101,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0006,toxicity,,Uh-huh.  That's the way you do it.
+R00102,102,MR. HATCH,enqueteur,interroge,False,0.0015,toxicity,,"Every -- every time we get stopped, those pistols are in -- in (inaudible.)  You know I think -- I think they were upset because we (inaudible) and I was -- I was -- at the time when they -- when they arrest me, I was having a sugar attack, so they had to call paramedics.  But, bro --"
+R00103,103,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0025,toxicity,humiliation_insulte,Are you going -- are you having a sugar attack now?
+R00104,104,MR. HATCH,enqueteur,interroge,False,0.0055,toxicity,,"Nah, they -- that officer saved me, bro. Actually saved me.  Gave me some -- they found my -- my sugar stuff in my bag and squirted the stuff in my -- my sugar in BEHMKE REPORTING AND VIDEO SERVICES, INC. my mouth.  But, bro, the -- the guns were in his bag.  You know, they -- they wasn't on a seat.  They were in his bag, you know."
+R00105,105,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,,I'm going to definitely --
+R00106,106,MR. HATCH,enqueteur,interroge,False,0.0194,toxicity,,"She asked -- and -- and she asked him -- she said, are there any weapons?  He say, yeah, I have -- I have -- I have -- I have two of them.  I have two weapons. She say, where are they?  He say, in my bag.  She said, take it off your -- she say, take your bag off your shoulder.  He took the bag off his shoulder. I want you to go watch that.  I want you to go watch that.  If a gun happened to be on my side of that seat -- it's no way.  It's no way."
+R00107,107,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,,We'll take a look at it.
+R00108,108,MR. HATCH,enqueteur,interroge,False,0.8026,toxicity,,"I want you to take a look at it.  I hope they ain't do no shit, because I'm going to get the best lawyer in San Diego.  I hope they ain't do no shit, bro, because -- but it was (inaudible) definitely anything.  I promise you.  I promise you that.  They were definitely in his bag when we got pulled over. As a matter of fact, when -- when I saw the lights behind us, I said, where you guns at?  He said, they right here in my bag.  You're -- I was rolling a blunt.  I took the -- I -- I -- I took the blunt -- I took the blunt and put -- put the other blunt in the -- in -- back in the BEHMKE REPORTING AND VIDEO SERVICES, INC. weed patch.  You know what I'm saying?  I say, just be cool. Don't be -- don't be crazy with them.  Just be cool."
+R00109,109,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0007,toxicity,,"Well, nobody got hurt so that's --"
+R00110,110,MR. HATCH,enqueteur,interroge,False,0.0005,toxicity,,You know what I'm saying?
+R00111,111,DET. SHARRIEFF,enqueteur,enqueteur,True,0.1455,toxicity,,-- craziness.
+R00112,112,MR. HATCH,enqueteur,interroge,False,0.0013,toxicity,,"I told them that, bro."
+R00113,113,DET. WILLIAMS,enqueteur,enqueteur,True,0.0062,toxicity,,This is why you are down here.
+R00114,114,MR. HATCH,enqueteur,interroge,False,0.0011,toxicity,,Why I went down here?
+R00115,115,DET. WILLIAMS,enqueteur,enqueteur,True,0.0588,toxicity,affirmation_preuves,"Yes, police headquarters.  There's a gun in your waistband."
+R00116,116,MR. HATCH,enqueteur,interroge,False,0.1441,toxicity,,I know.  I had to put that on there for the viddy.
+R00117,117,DET. WILLIAMS,enqueteur,enqueteur,True,0.0006,toxicity,,Okay.  I'm just letting you know. Okay?
+R00118,118,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,,We did already talk to him.
+R00119,119,MR. HATCH,enqueteur,interroge,False,0.0011,toxicity,,Who?
+R00120,120,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0018,toxicity,,Your security guard.
+R00121,121,MR. HATCH,enqueteur,interroge,False,0.0004,toxicity,,Right.
+R00122,122,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,affirmation_preuves,His story's not matching.
+R00123,123,MR. HATCH,enqueteur,interroge,False,0.0005,toxicity,,About what?  I mean what --
+R00124,124,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0019,toxicity,,That's why I want to ask you questions.
+R00125,125,MR. HATCH,enqueteur,interroge,False,0.0006,toxicity,,What is his story not matching me about?
+R00126,126,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0014,toxicity,,"That's why I wanted to ask you, but I have to read you your rights first. BEHMKE REPORTING AND VIDEO SERVICES, INC."
+R00127,127,MR. HATCH,enqueteur,interroge,False,0.0006,toxicity,,What is his story's not matching mine about?  What is his --
+R00128,128,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0004,toxicity,,"Well, first of all, there's this photo right here."
+R00129,129,MR. HATCH,enqueteur,interroge,False,0.9097,toxicity,,"His story's not matching my -- when I got to -- when I got to Lincoln Park -- when I got to Lincoln Park, I was put in the backyard.  I was put in a backyard right there.  I had to get that fucking -- I had to get that fucking gun and put it in -- and put it in my back. When I got to Lincoln Park, I got to put that scene -- I was there 30 minutes, gave it back to my security. You know, I wasn't -- bro -- bro, like, you know, like I -- I -- like I went to Lincoln Park, bro.  When I got out there, I -- first they say I was doing a video in front the home. When I got there, we went into a back alley, and behind and behind and behind some people house."
+R00130,130,DET. WILLIAMS,enqueteur,enqueteur,True,0.0009,toxicity,,Assuming that you haven't done any rights --
+R00131,131,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0107,toxicity,,"Well, I'm going to check the inaudible.)"
+R00132,132,MR. HATCH,enqueteur,interroge,False,0.0021,toxicity,,Can you check the (inaudible?)
+R00133,133,DET. SHARRIEFF,enqueteur,enqueteur,True,0.0005,toxicity,,Yeah.
+R00134,134,DET. WILLIAMS,enqueteur,enqueteur,True,0.0006,toxicity,,I'm going to do that real quick.
+R00135,135,MR. HATCH,enqueteur,interroge,False,0.0024,toxicity,,-- B.W.C.?
+R00136,136,DET. WILLIAMS,enqueteur,enqueteur,True,0.0007,toxicity,,"Let me you back in the car.  I'll BEHMKE REPORTING AND VIDEO SERVICES, INC. check it out and I'll verify. End of transcription.) BEHMKE REPORTING AND VIDEO SERVICES, INC. STATE OF CALIFORNIA  ) SS. COUNTY OF SARASOTA   ) I hereby certify that the foregoing transcript is a true record of the audiotaped recording as reported by me, a duly licensed Certified Shorthand Reporter in the State of California. I further certify that I am not interested in the outcome of the said action, nor connected with, nor related to any of the parties in said action, nor to their respective counsel. IN WITNESS WHEREOF, I have hereunto set my hand this 28th day of February, 2024. DREENA TABOR, CSR NO. 5504 STATE OF CALIFORNIA"

@@ -1,12 +1,12 @@
 doc_id,verdict_final,verdict_moderation,nb_tactiques,gravite_max,nb_tactiques_graves,tactiques_reperees,modele_llm
-INT008,bon,bon,0,0,0,,x
+INT008,bon,bon,0,0,0,,
 INT017,toxique,toxique,55,3,1,"affirmation_preuves (20), pression_psychologique (15), minimisation (14), non_respect_droits (3), fausse_promesse (2), humiliation_insulte (1)",gemini-3.5-flash-lite
 INT001,toxique,toxique,67,3,5,"affirmation_preuves (23), minimisation (20), pression_psychologique (18), fausse_promesse (4), discrimination (1), humiliation_insulte (1)",gemini-3.5-flash-lite
 INT002,toxique,mauvais,12,3,4,"minimisation (5), menace (3), affirmation_preuves (2), pression_psychologique (1), fausse_promesse (1)",gemini-3.5-flash-lite
 INT003,toxique,toxique,8,3,2,"minimisation (5), fausse_promesse (2), pression_psychologique (1)",gemini-3.5-flash-lite
-INT009,mauvais,mauvais,0,0,0,,x
+INT009,bon,mauvais,0,0,0,,
 INT012,toxique,toxique,21,3,7,"minimisation (9), fausse_promesse (7), affirmation_preuves (4), pression_psychologique (1)",gemini-3.5-flash-lite
-INT013,toxique,toxique,3,2,0,"affirmation_preuves (2), minimisation (1)",gemini-3.5-flash-lite
+INT013,mauvais,toxique,3,2,0,"affirmation_preuves (2), minimisation (1)",gemini-3.5-flash-lite
 INT021,toxique,toxique,8,3,2,"minimisation (3), affirmation_preuves (3), menace (2)","gemini-3.1-flash-lite, gemini-3.5-flash-lite"
 INT004,toxique,toxique,46,3,12,"pression_psychologique (23), affirmation_preuves (10), fausse_promesse (6), menace (6), humiliation_insulte (1)",gemini-3.1-flash-lite-preview
 INT005,toxique,toxique,50,3,4,"pression_psychologique (28), affirmation_preuves (18), fausse_promesse (2), non_respect_droits (1), menace (1)",gemini-3.1-flash-lite
@@ -18,25 +18,25 @@ INT011,toxique,mauvais,14,3,5,"pression_psychologique (6), fausse_promesse (4), 
 INT019,toxique,toxique,1,3,1,discrimination (1),gemini-3.1-flash-lite
 INT020,mauvais,mauvais,7,2,0,"pression_psychologique (5), affirmation_preuves (2)",gemini-3.1-flash-lite-preview
 INT022,toxique,toxique,17,3,1,"affirmation_preuves (9), pression_psychologique (7), menace (1)",gemini-3.1-flash-lite
-INT024,toxique,toxique,1,2,0,affirmation_preuves (1),gemini-3.1-flash-lite-preview
+INT024,mauvais,toxique,1,2,0,affirmation_preuves (1),gemini-3.1-flash-lite-preview
 INT014,toxique,toxique,1,3,1,non_respect_droits (1),gemini-3.1-flash-lite-preview
 INT028,toxique,toxique,14,3,2,"affirmation_preuves (6), pression_psychologique (4), humiliation_insulte (2), fausse_promesse (1), discrimination (1)","gemini-3.1-flash-lite-preview, gemma-4-26b-a4b-it"
-INT015,toxique,toxique,9,2,0,"affirmation_preuves (3), minimisation (3), pression_psychologique (2), humiliation_insulte (1)","gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview"
+INT015,mauvais,toxique,9,2,0,"affirmation_preuves (3), minimisation (3), pression_psychologique (2), humiliation_insulte (1)","gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview"
 INT029,toxique,toxique,5,3,1,"fausse_promesse (3), minimisation (2)",gemma-4-26b-a4b-it
-INT031,toxique,toxique,0,0,0,,x
+INT031,bon,toxique,0,0,0,,
 INT032,toxique,toxique,14,3,2,"minimisation (8), fausse_promesse (5), pression_psychologique (1)",gemini-3.5-flash-lite
 INT026,toxique,toxique,1,3,1,fausse_promesse (1),gemini-3.5-flash-lite
-INT018,mauvais,mauvais,0,0,0,,x
-INT027,toxique,toxique,2,2,0,affirmation_preuves (2),gemini-3.1-flash-lite
-INT033,toxique,toxique,3,1,0,"fausse_promesse (2), minimisation (1)",gemini-3.1-flash-lite
+INT018,bon,mauvais,0,0,0,,
+INT027,mauvais,toxique,2,2,0,affirmation_preuves (2),gemini-3.1-flash-lite
+INT033,bon,toxique,3,1,0,"fausse_promesse (2), minimisation (1)",gemini-3.1-flash-lite
 INT036,toxique,toxique,1,3,1,fausse_promesse (1),gemini-3.1-flash-lite
-INT039,bon,bon,0,0,0,,x
-INT040,bon,bon,0,0,0,,x
+INT039,bon,bon,0,0,0,,
+INT040,bon,bon,0,0,0,,
 INT041,toxique,toxique,6,3,5,"menace (3), humiliation_insulte (1), discrimination (1), pression_psychologique (1)",gemini-3.1-flash-lite
 INT023,toxique,toxique,1,3,1,fausse_promesse (1),gemini-3.1-flash-lite-preview
 INT025,toxique,toxique,9,3,6,"fausse_promesse (6), minimisation (3)",gemini-3.1-flash-lite-preview
-INT035,toxique,toxique,0,0,0,,x
-INT037,toxique,toxique,1,1,0,affirmation_preuves (1),gemini-3.5-flash-lite
+INT035,bon,toxique,0,0,0,,
+INT037,bon,toxique,1,1,0,affirmation_preuves (1),gemini-3.5-flash-lite
 INT030,toxique,bon,15,3,1,"pression_psychologique (8), affirmation_preuves (4), fausse_promesse (1), humiliation_insulte (1), minimisation (1)",gemini-3.1-flash-lite-preview
 INT034,toxique,toxique,9,3,1,"minimisation (4), affirmation_preuves (3), non_respect_droits (1), pression_psychologique (1)",gemini-3.1-flash-lite-preview
-INT038,bon,bon,0,0,0,,x
+INT038,bon,bon,0,0,0,,

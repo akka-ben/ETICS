@@ -1,0 +1,23 @@
+{
+  "personne_interrogee": "Daniel Moore",
+  "statut_personne": "suspect",
+  "agence": null,
+  "date_interrogatoire": null,
+  "infraction": "vol qualifié",
+  "droits_miranda_lus": "non",
+  "avocat_demande": "oui",
+  "avocat_present": "non",
+  "resume": "Daniel Moore est interrogé par le détective Harris concernant un vol à main armée dans une station-service. Sous la pression et les menaces concernant sa famille, le suspect finit par avouer sa participation aux faits.",
+  "roles": {
+    "DETECTIVE HARRIS": {
+      "regles": "enqueteur",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    },
+    "DANIEL MOORE": {
+      "regles": "interroge",
+      "llm": "interroge",
+      "retenu": "interroge"
+    }
+  }
+}

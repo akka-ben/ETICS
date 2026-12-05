@@ -153,12 +153,10 @@ def decision():
         if mod is not None and doc_id in set(mod.doc_id):
             verdict_mod = mod.loc[mod.doc_id == doc_id, "verdict"].iloc[0]
         g_max = int(t.gravite.max()) if len(t) else 0
-        if g_max >= 3 or verdict_mod == "toxique":
-            verdict = "toxique"
-        elif g_max == 2 or verdict_mod == "mauvais":
-            verdict = "mauvais"
-        else:
-            verdict = "bon"
+        # Regle finale (5 dec. 2026, apres annotation de 150 repliques par 2 personnes, kappa 0,85) :
+        # le verdict vient du LLM seul (precision 0,70 ; 0,90 en gravite 3) ; Detoxify (precision 0,23) n'est plus
+        # qu'une alerte, gardee dans verdict_moderation. Ancienne regle (LLM ou Detoxify) : annotation/decision_finale_regle_v1.csv
+        verdict = "toxique" if g_max >= 3 else "mauvais" if g_max == 2 else "bon"
         raisons = [f"{c} ({n})" for c, n in t.categorie.value_counts().items()]
         rows.append({"doc_id": doc_id, "verdict_final": verdict, "verdict_moderation": verdict_mod,
                      "nb_tactiques": len(t), "gravite_max": g_max,

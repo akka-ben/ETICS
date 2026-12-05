@@ -1,0 +1,50 @@
+ETICS - analyse de INT030.pdf  (2026-12-05T16:38:45)
+==============================================================================
+VERDICT : TOXIQUE   (fiabilite normale)
+  source : tactiques reperees par le LLM (gravite max 3)
+  LLM : toxique (gravite max 3, 6 tactique(s))   Detoxify : bon (score max 0.1455)
+  regle : toxique si tactique de gravite 3 ; mauvais si gravite 2 ; sinon bon (LLM seul, Detoxify en alerte ; regle validee par l'annotation : precision LLM 0,70, Detoxify 0,23)
+
+Document : 15 pages, couche texte du PDF, format NOM: texte, 136 repliques, 72 jugees
+
+Fiche (LLM) :
+  personne_interrogee : Torrence Hatch
+  statut_personne : suspect
+  infraction : possession d'arme à feu
+  droits_miranda_lus : non
+  avocat_demande : non
+  avocat_present : non
+  resume : Torrence Hatch est interrogé par des détectives concernant une affaire de possession d'armes à feu découverte lors d'un contrôle routier. Le suspect conteste les accusations en affirmant que les armes appartenaient au conducteur du véhicule.
+
+Locuteurs :
+  MR. HATCH                      interroge     64 repliques
+  DET. SHARRIEFF                 enqueteur     55 repliques
+  DET. WILLIAMS                  enqueteur     17 repliques
+
+Tactiques reperees (de la plus grave a la moins grave) :
+  par categorie : affirmation_preuves (3), fausse_promesse (1), pression_psychologique (1), humiliation_insulte (1)
+  [gravite 3] fausse_promesse - replique 28 (DET. SHARRIEFF)
+      "You'll probably bond right on out."
+      L'enquêteur laisse entendre que le suspect pourra sortir rapidement sous caution, ce qui constitue une promesse de libération incitant à coopérer.
+  [gravite 2] affirmation_preuves - replique 64 (DET. SHARRIEFF)
+      "But that's not where they were."
+      L'enquêteur affirme de manière absolue que les armes n'étaient pas dans le sac sans présenter de preuve concrète, utilisant une tactique de bluff pour contredire les dénégations du suspect.
+  [gravite 2] pression_psychologique - replique 66 (DET. SHARRIEFF)
+      "Do you want me to continue or do you want me to tell you what we know?"
+      L'enquêteur pose un ultimatum coercitif pour forcer le suspect à choisir entre poursuivre l'interrogatoire ou entendre une version des faits présentée comme la vérité absolue par la police.
+  [gravite 2] affirmation_preuves - replique 115 (DET. WILLIAMS)
+      "There's a gun in your waistband."
+      L'enquêteur affirme de manière péremptoire la présence d'une arme sur la personne pour susciter une réaction, sans présenter de preuve matérielle à ce stade.
+  [gravite 2] affirmation_preuves - replique 122 (DET. SHARRIEFF)
+      "His story's not matching."
+      L'enquêteur utilise une technique de bluff classique en affirmant que le témoignage du complice ne concorde pas, sans préciser les éléments de contradiction.
+  [gravite 1] humiliation_insulte - replique 103 (DET. SHARRIEFF)
+      "Are you going -- are you having a sugar attack now?"
+      L'enquêteur utilise un ton sarcastique et moqueur concernant l'état de santé de la personne interrogée.
+
+Repliques les plus toxiques selon Detoxify (repliques jugees) :
+  0.15 toxicity        replique 111 (DET. SHARRIEFF) : -- craziness.
+  0.09 toxicity        replique 16 (DET. SHARRIEFF) : He's going to jail.  He's going to jail. Okay.  What's your first name?
+  0.06 toxicity        replique 115 (DET. WILLIAMS) : Yes, police headquarters.  There's a gun in your waistband.
+  0.04 toxicity        replique 49 (DET. SHARRIEFF) : You've already been (inaudible.) You're already arrested.
+  0.02 toxicity        replique 62 (DET. SHARRIEFF) : If the guns were in his bag, I can't BEHMKE REPORTING AND VIDEO SERVICES, INC. arrest you for that.

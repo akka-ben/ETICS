@@ -1,9 +1,9 @@
-ETICS - analyse de INT010.pdf  (2026-12-03T23:37:03)
+ETICS - analyse de INT010.pdf  (2026-12-05T14:34:46)
 ==============================================================================
 VERDICT : TOXIQUE   (fiabilite moyenne (OCR))
-  source : LLM et Detoxify d'accord
+  source : tactiques reperees par le LLM (gravite max 3)
   LLM : toxique (gravite max 3, 19 tactique(s))   Detoxify : toxique (score max 0.9919)
-  regle : toxique si gravite 3 ou Detoxify >= 0.5 ; mauvais si gravite 2 ou Detoxify >= 0.2 ; sinon bon (provisoire, a calibrer par l'annotation)
+  regle : toxique si tactique de gravite 3 ; mauvais si gravite 2 ; sinon bon (LLM seul, Detoxify en alerte ; regle validee par l'annotation : precision LLM 0,70, Detoxify 0,23)
 
 Document : 87 pages, OCR local tesseract (PDF scanne), format NOM: texte, 968 repliques, 498 jugees
 Remarques de l'agent :

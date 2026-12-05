@@ -846,9 +846,10 @@ JOBS = [
         "controles": [
             ("R_DFI_VERDICT_01", f"!{dans('verdict_final', VERDICTS)}", "verdict_final"),
             ("R_DFI_GRAVITE_01", f'!{s("gravite_max")}.matches("[0-3]")', "gravite_max"),
-            # meme regle que 06 : gravite 3 -> toxique, gravite 2 -> au moins mauvais
+            # meme regle que 06 (fixee apres l'annotation) : gravite 3 -> toxique, 2 -> mauvais, 0 ou 1 -> bon
             ("R_DFI_VERDICT_02", f'({s("gravite_max")}.equals("3") && !{s("verdict_final")}.equals("toxique")) || '
-                                 f'({s("gravite_max")}.equals("2") && {s("verdict_final")}.equals("bon"))',
+                                 f'({s("gravite_max")}.equals("2") && !{s("verdict_final")}.equals("mauvais")) || '
+                                 f'({s("gravite_max")}.matches("[01]") && !{s("verdict_final")}.equals("bon"))',
              "verdict_final"),
             ("R_DFI_NB_01", f"!{entier('nb_tactiques')} || !{entier('nb_tactiques_graves')}", "nb_tactiques"),
         ],

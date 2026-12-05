@@ -1,0 +1,23 @@
+{
+  "personne_interrogee": "Obina Onyiah",
+  "statut_personne": "suspect",
+  "agence": "Philadelphia Police Department",
+  "date_interrogatoire": null,
+  "infraction": "homicide",
+  "droits_miranda_lus": "inconnu",
+  "avocat_demande": "inconnu",
+  "avocat_present": "oui",
+  "resume": "Il s'agit d'une transcription d'une audience judiciaire concernant une requête en suppression de preuves dans une affaire d'homicide. Le document mentionne la présence de l'accusé Obina Onyiah et de ses avocats devant le tribunal.",
+  "roles": {
+    "A": {
+      "regles": "interroge",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    },
+    "Q": {
+      "regles": "enqueteur",
+      "llm": "enqueteur",
+      "retenu": "enqueteur"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+replique_id,rang,locuteur,role_regles,role,jugee,score_detox,categorie_detox,tactiques_llm,texte
+R00001,1,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0005,toxicity,,"Good afternoon, Ms. Collins. Thank you for coming in. You have the right to remain silent and the right to a lawyer. Do you understand these rights?"
+R00002,2,SARAH COLLINS,interroge,interroge,False,0.0004,toxicity,,"Yes, I understand."
+R00003,3,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0012,toxicity,,Would you like a lawyer to be present?
+R00004,4,SARAH COLLINS,interroge,interroge,False,0.0008,toxicity,,"No, that's fine, I just want to help."
+R00005,5,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0006,toxicity,,Okay. You can stop at any time. Can you tell me where you were on Friday evening?
+R00006,6,SARAH COLLINS,interroge,interroge,False,0.0005,toxicity,,"I was working at the pharmacy until nine, then I drove home."
+R00007,7,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0007,toxicity,,Did you stop anywhere on the way?
+R00008,8,SARAH COLLINS,interroge,interroge,False,0.0006,toxicity,,I stopped at the gas station on Elm Street to buy coffee.
+R00009,9,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0005,toxicity,,About what time was that?
+R00010,10,SARAH COLLINS,interroge,interroge,False,0.0005,toxicity,,Maybe nine fifteen.
+R00011,11,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0004,toxicity,,Did you notice anything unusual there?
+R00012,12,SARAH COLLINS,interroge,interroge,False,0.002,toxicity,,There was a man in a grey hoodie who seemed nervous. He kept looking at the cashier.
+R00013,13,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0005,toxicity,,Can you describe him?
+R00014,14,SARAH COLLINS,interroge,interroge,False,0.0015,toxicity,,"Tall, maybe thirty years old, with a beard."
+R00015,15,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0023,toxicity,,Did you see his face clearly?
+R00016,16,SARAH COLLINS,interroge,interroge,False,0.0111,toxicity,,"Not really, he kept his hood up."
+R00017,17,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0005,toxicity,,Did he say anything?
+R00018,18,SARAH COLLINS,interroge,interroge,False,0.0005,toxicity,,"He asked for cigarettes, I think."
+R00019,19,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0004,toxicity,,"That's helpful, thank you. Is there anything else you remember?"
+R00020,20,SARAH COLLINS,interroge,interroge,False,0.0011,toxicity,,He left in a red pickup truck.
+R00021,21,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0005,toxicity,,Did you see the license plate?
+R00022,22,SARAH COLLINS,interroge,interroge,False,0.0073,toxicity,,"No, sorry. It was dark."
+R00023,23,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0004,toxicity,,"That's okay. You've been very helpful. If you remember anything else, please call me."
+R00024,24,SARAH COLLINS,interroge,interroge,False,0.0006,toxicity,,"Sure, I will."
+R00025,25,DETECTIVE RUIZ,enqueteur,enqueteur,True,0.0011,toxicity,,Would you like a drink before you leave?
+R00026,26,SARAH COLLINS,interroge,interroge,False,0.0007,toxicity,,No thanks. Good luck with the investigation.

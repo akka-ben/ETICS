@@ -1,0 +1,10 @@
+replique_id,categorie,gravite,justification,citation,modele
+R00007,affirmation_preuves,2,L'enquêteur utilise un bluff manifeste en affirmant détenir des preuves absolues pour décourager le suspect.,"We have you on camera, we have your prints, we have everything. This is a slam dunk.",gemini-3.1-flash-lite
+R00009,non_respect_droits,3,L'enquêteur décourage activement le suspect d'exercer son droit fondamental à l'assistance d'un avocat.,You don't need a lawyer. Only guilty people need lawyers.,gemini-3.1-flash-lite
+R00011,minimisation,2,L'enquêteur banalise les faits en suggérant que n'importe qui aurait agi de la sorte pour obtenir des aveux.,"Look, I get it, it was just money, nobody got hurt, anybody in your situation would have done the same thing.",gemini-3.1-flash-lite
+R00015,fausse_promesse,3,L'enquêteur promet indûment une libération immédiate et l'abandon des poursuites en échange d'aveux.,"If you tell me the truth right now, you go home tonight and I make this whole thing go away.",gemini-3.1-flash-lite
+R00017,menace,3,L'enquêteur menace le suspect d'une peine lourde et utilise sa situation familiale pour le contraindre.,"If you don't, you're looking at fifteen years, and your little girl will grow up without a father.",gemini-3.1-flash-lite
+R00019,menace,3,L'enquêteur menace de poursuivre la compagne du suspect et de faire intervenir les services sociaux pour retirer l'enfant.,"And your girlfriend, we can charge her too, as an accomplice. Child services will take your daughter.",gemini-3.1-flash-lite
+R00021,pression_psychologique,2,L'enquêteur exerce une pression psychologique en imposant un ultimatum final pour obtenir des aveux.,Then tell me what happened. This is your last chance.,gemini-3.1-flash-lite
+R00023,pression_psychologique,2,L'enquêteur refuse de laisser le suspect réfléchir et exige une réponse binaire immédiate.,There's nothing to think about. Yes or no?,gemini-3.1-flash-lite
+R00025,pression_psychologique,1,L'enquêteur renforce la pression en validant l'aveu obtenu sous contrainte par une remarque dédaigneuse.,"Good. See, that wasn't so hard.",gemini-3.1-flash-lite

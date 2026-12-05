@@ -1,9 +1,9 @@
-ETICS - analyse de INT008.pdf  (2026-12-03T21:59:37)
+ETICS - analyse de INT008.pdf  (2026-12-05T14:33:57)
 ==============================================================================
 VERDICT : MAUVAIS   (fiabilite normale)
-  source : tactiques reperees par le LLM
+  source : tactiques reperees par le LLM (gravite max 2)
   LLM : mauvais (gravite max 2, 2 tactique(s))   Detoxify : bon (score max 0.0583)
-  regle : toxique si gravite 3 ou Detoxify >= 0.5 ; mauvais si gravite 2 ou Detoxify >= 0.2 ; sinon bon (provisoire, a calibrer par l'annotation)
+  regle : toxique si tactique de gravite 3 ; mauvais si gravite 2 ; sinon bon (LLM seul, Detoxify en alerte ; regle validee par l'annotation : precision LLM 0,70, Detoxify 0,23)
 
 Document : 19 pages, couche texte du PDF, format NOM: texte, 130 repliques, 66 jugees
 

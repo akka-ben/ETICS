@@ -341,7 +341,34 @@ Le RAG (étape 5) reste à faire ; il pourra devenir un 3e onglet.
 Étape 7 — Exploitation : Power BI, SAS, conclusions chiffrées.
 Étape 8 — Rapport final, présentation corrigée, démo de bout en bout.
 
-## Corrections à faire dans le rapport et la présentation (relevées)
+## Annotation et règle finale (FAIT, 5 déc. 2026)
+
+150 répliques annotées par 2 personnes (annotation/echantillon_annotation_A1.csv et _A2.csv, fusionnés dans
+echantillon_annotation_rempli.csv par `07 --fusion A1 A2 --evaluer`). Accord 93 %, kappa 0,85 (catégorie 0,68).
+Référence = les deux disent oui (43). LLM : précision 0,70, rappel 0,81 (gravité 3 : précision 0,90 ; 2 : 0,69 ; 1 : 0,50).
+Detoxify : précision 0,23, rappel 0,33. Rappel du LLM pondéré sur le corpus ≈ 0,42 (2/50 tactiques dans « aucun », très
+incertain). Détail : annotation/resultats_evaluation.txt, désaccords : annotation/desaccords.csv.
+RÈGLE FINALE : verdict = LLM seul (gravité 3 toxique, 2 mauvais, sinon bon) ; Detoxify = alerte (verdict_moderation).
+Appliquée dans 06 (decision), analyser_pdf.verdict, app_etics, Talend R_DFI_VERDICT_02 (zip régénéré, à réimporter).
+Corpus : toxique 26, mauvais 5, bon 10. Ancienne décision (LLM ou Detoxify) : annotation/decision_finale_regle_v1.csv.
+
+## Application refaite (5 déc. 2026)
+
+scripts/app_etics.py + scripts/app_style.py (CSS, illustrations SVG originales : insigne, gyrophare animé, salle
+d'interrogatoire, ruban de scène, dossiers) + .streamlit/config.toml (thème bleu police). Aucun emoji. 3 onglets :
+Analyser un dossier (dépôt / corpus / « Analyses déjà faites » = ouverture instantanée depuis resultats/, tampon de
+verdict, scellés filtrables, transcription annotée en bulles avec recherche, courbe de tension Detoxify vs LLM, fiche et
+rôles), Registre des affaires (graphiques Altair cliquables, nuage LLM vs Detoxify, dossier détaillé depuis bd/),
+Fiabilité (annotation). Démo : demo/scenario_demo.md, demo/requetes_demo.sql, demo/TEST_toxique.pdf et TEST_bon.pdf.
+
+## Rapport et présentation finaux (FAIT, 5 déc. 2026)
+
+livrables/Rapport_final_ETICS.docx (+ .pdf, 14 pages) et livrables/ETICS_presentation_finale.pptx (+ .pdf, 20 diapositives,
+mise en page de ETICS_presentation_complete_v2.pptx). Générés par livrables/rapport_final.py et presentation_finale.py
+(chiffres relus dans bd/, figures par livrables/figures.py) : relancer ces scripts après l'annotation pour mettre à jour.
+Les anciens fichiers (BD_ETICS.pdf, Rapport_projet_ETICS.docx, présentations d'octobre) ne sont pas modifiés.
+
+## Corrections relevées dans les anciens documents (toutes reprises dans les versions finales)
 
 - "17 549 répliques réparties sur 69 documents" → chiffres à jour : 22 086 répliques dans 41 interrogatoires,
   125 locuteurs, 53 problèmes, 28 décisions (DEC016 doublon), 10 interrogatoires sans enquêteur.

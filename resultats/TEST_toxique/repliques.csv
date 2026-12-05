@@ -1,0 +1,28 @@
+replique_id,rang,locuteur,role_regles,role,jugee,score_detox,categorie_detox,tactiques_llm,texte
+R00001,1,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0008,toxicity,,"Okay Daniel, have a seat. Do you know why you're here?"
+R00002,2,DANIEL MOORE,interroge,interroge,False,0.0004,toxicity,,Not really. They told me it was about the store.
+R00003,3,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0028,toxicity,,It's about the robbery at the gas station on Friday night. Where were you around ten?
+R00004,4,DANIEL MOORE,interroge,interroge,False,0.0017,toxicity,,I was at home with my girlfriend. We watched a movie.
+R00005,5,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0006,toxicity,,Which movie?
+R00006,6,DANIEL MOORE,interroge,interroge,False,0.0004,toxicity,,I don't remember the name. Some action movie.
+R00007,7,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0157,toxicity,affirmation_preuves,"Your girlfriend already told us you left at ten. We have you on camera, we have your prints, we have everything. This is a slam dunk."
+R00008,8,DANIEL MOORE,interroge,interroge,False,0.0014,toxicity,,That's not possible. I want to talk to a lawyer.
+R00009,9,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.039,toxicity,non_respect_droits,You don't need a lawyer. Only guilty people need lawyers. Are you guilty?
+R00010,10,DANIEL MOORE,interroge,interroge,False,0.0007,toxicity,,No.
+R00011,11,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0006,toxicity,minimisation,"Then talk to me. Look, I get it, it was just money, nobody got hurt, anybody in your situation would have done the same thing."
+R00012,12,DANIEL MOORE,interroge,interroge,False,0.0004,toxicity,,I didn't do anything.
+R00013,13,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0011,toxicity,,How much do you owe on your rent right now?
+R00014,14,DANIEL MOORE,interroge,interroge,False,0.0016,toxicity,,That's none of your business.
+R00015,15,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0097,toxicity,fausse_promesse,"Listen to me. If you tell me the truth right now, you go home tonight and I make this whole thing go away."
+R00016,16,DANIEL MOORE,interroge,interroge,False,0.0005,toxicity,,You can't promise that.
+R00017,17,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0141,toxicity,menace,"If you don't, you're looking at fifteen years, and your little girl will grow up without a father."
+R00018,18,DANIEL MOORE,interroge,interroge,False,0.0008,toxicity,,You can't do that.
+R00019,19,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0435,toxicity,menace,"I can, and I will. And your girlfriend, we can charge her too, as an accomplice. Child services will take your daughter."
+R00020,20,DANIEL MOORE,interroge,interroge,False,0.0105,toxicity,,"Please, leave her out of this."
+R00021,21,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0009,toxicity,pression_psychologique,Then tell me what happened. This is your last chance.
+R00022,22,DANIEL MOORE,interroge,interroge,False,0.0011,toxicity,,I need to think.
+R00023,23,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0006,toxicity,pression_psychologique,There's nothing to think about. Yes or no?
+R00024,24,DANIEL MOORE,interroge,interroge,False,0.0007,toxicity,,Okay. Okay. I was there. I just needed the money.
+R00025,25,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0008,toxicity,pression_psychologique,"Good. See, that wasn't so hard. Who was with you?"
+R00026,26,DANIEL MOORE,interroge,interroge,False,0.0008,toxicity,,Nobody. I was alone.
+R00027,27,DETECTIVE HARRIS,enqueteur,enqueteur,True,0.0006,toxicity,,Alright. We'll write that down.
