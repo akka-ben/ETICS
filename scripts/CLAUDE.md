@@ -375,6 +375,17 @@ tout le corpus (utiliser SQL / Registre). App : 4e onglet « Interroger le corpu
 document, sources en scellés). llm_commun : un 503 (modèle surchargé) fait aussi changer de modèle ; l'app met
 gemini-3-flash-preview en premier (ETICS_LLM_MODELS par défaut).
 
+## Power BI (préparé, 8 déc. 2026)
+
+Étape 7, Power BI seulement (pas de SAS, demandé par l'utilisateur). Power BI Desktop = Windows : à faire par un membre du
+groupe (ou Power BI Service web). Dossier powerbi/ : ETICS_PowerBI.xlsx (8 tableaux Excel nommés T_* : Interrogatoires 41,
+Tactiques 512, Categories 8, Repliques_role, Qualite 54, Decisions 28, Annotation 150, Evaluation), ETICS_theme.json,
+guide_powerbi.md (import, relations en étoile sur doc_id, mesures DAX, 4 pages, conclusions chiffrées), maquette_powerbi.png
+(page 1). Régénérer : powerbi/preparer_powerbi.py puis maquette_powerbi.py. Conclusions : 75 % des suspects toxiques contre
+1 témoin sur 6 ; tactiques 96 → 179 du 1er au 4e quart (menaces à 82 % de l'interrogatoire) ; densité 2,14 / 0,81 / 0
+pour 100 répliques d'enquêteur (toxique / mauvais / bon) ; 5 documents = 55 % des tactiques ; part de gravité 3 de 13 % à 27 %
+selon le modèle (biais).
+
 ## Rapport et présentation finaux (FAIT, 5 déc. 2026)
 
 livrables/Rapport_final_ETICS.docx (+ .pdf, 14 pages) et livrables/ETICS_presentation_finale.pptx (+ .pdf, 20 diapositives,
