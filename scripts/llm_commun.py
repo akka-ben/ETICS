@@ -82,13 +82,15 @@ def ask_json(cli, system, user):
             return lire_json(resp.choices[0].message.content)
         except Exception as e:
             quota = "429" in str(e) or "RESOURCE_EXHAUSTED" in str(e) or "rate" in str(e).lower()
-            quota_suite = quota_suite + 1 if quota else 0
+            # 503 = modele surcharge cote Google (frequent pour flash-lite) : on change aussi de modele
+            surcharge = "503" in str(e) or "UNAVAILABLE" in str(e) or "overloaded" in str(e).lower()
+            quota_suite = quota_suite + 1 if (quota or surcharge) else 0
             if quota_suite >= 2 and _courant + 1 < len(MODELES):
                 _courant += 1
-                print(f"  quota atteint : passage au modele {modele_courant()}")
+                print(f"  {'quota atteint' if quota else 'modele surcharge'} : passage au modele {modele_courant()}")
                 quota_suite = 0
                 continue
-            wait = (30 if quota else 2) * 2 ** attempt
+            wait = 30 * 2 ** attempt if quota else (3 if surcharge else 2 * 2 ** attempt)
             print(f"  erreur LLM ({type(e).__name__}: {str(e)[:200]}) - nouvel essai dans {wait}s")
             time.sleep(wait)
     raise RuntimeError("LLM indisponible apres 8 essais (quota du jour atteint ?) : relancer plus tard, "

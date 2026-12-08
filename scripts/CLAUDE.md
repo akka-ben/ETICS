@@ -138,6 +138,7 @@ de l'intimidation ou une pression contraire à l'éthique ? On juge l'enquêteur
 | ocr_local.py | OCR tesseract des PDF scannés → documents/ocr_local/ |
 | analyser_pdf.py | LE SYSTÈME : 1 PDF → verdict bon / mauvais / toxique (étape 4) |
 | reprise_llm.sh | relance 05 → 05c → 05b → 03 verdicts → 06 |
+| 08_rag_index.py / rag.py | RAG : index local des passages, questions en français avec sources |
 | app_etics.py | application web Streamlit (démo) |
 
 ## Données
@@ -360,6 +361,19 @@ Analyser un dossier (dépôt / corpus / « Analyses déjà faites » = ouverture
 verdict, scellés filtrables, transcription annotée en bulles avec recherche, courbe de tension Detoxify vs LLM, fiche et
 rôles), Registre des affaires (graphiques Altair cliquables, nuage LLM vs Detoxify, dossier détaillé depuis bd/),
 Fiabilité (annotation). Démo : demo/scenario_demo.md, demo/requetes_demo.sql, demo/TEST_toxique.pdf et TEST_bon.pdf.
+
+## RAG et chatbot (FAIT, 8 déc. 2026)
+
+Étapes 5 et 6. Embeddings EN LOCAL : modèle intfloat/multilingual-e5-small (sentence-transformers, ~470 Mo dans
+~/.cache/huggingface, téléchargé le 8 déc. avec accord ; lancer avec HF_HUB_OFFLINE=1). Gemini embeddings écartés :
+quota gratuit 100/min et ~1 000/jour. scripts/08_rag_index.py -> rag/passages.csv + rag/embeddings.npy (float16) :
+10 853 passages = 10 272 extraits (6 répliques, pas de 3, avec titre du document), 512 tactiques, 41 fiches, 28 décisions
+(~3 min). scripts/rag.py : recherche cosinus (2 passages max par document ; si la question nomme une personne interrogée,
+recherche limitée à ses documents) puis réponse du LLM en JSON, en français, citant [P1].. ; --test = 10 questions ->
+rag/test_10_questions.md (passage attendu retrouvé 10/10). Limite : 8 passages, donc pas fait pour compter ou lister
+tout le corpus (utiliser SQL / Registre). App : 4e onglet « Interroger le corpus » (chat, questions de démo, filtre par
+document, sources en scellés). llm_commun : un 503 (modèle surchargé) fait aussi changer de modèle ; l'app met
+gemini-3-flash-preview en premier (ETICS_LLM_MODELS par défaut).
 
 ## Rapport et présentation finaux (FAIT, 5 déc. 2026)
 

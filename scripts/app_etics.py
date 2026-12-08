@@ -5,7 +5,8 @@ Onglet 1 « Analyser un dossier » : deposer un PDF, en choisir un du corpus, ou
                                    -> analyser_pdf.analyser() -> verdict (tampon), scelles (tactiques), transcription annotee,
                                    courbe de tension, roles, fiche.
 Onglet 2 « Registre des affaires » : les 41 interrogatoires du corpus (bd/), graphiques interactifs, dossier detaille.
-Onglet 3 « Fiabilite » : resultats de l'annotation humaine (kappa, precision, rappel) et regle de decision.
+Onglet 3 « Interroger le corpus » : RAG (scripts/rag.py), questions en francais, reponses sourcees.
+Onglet 4 « Fiabilite » : resultats de l'annotation humaine (kappa, precision, rappel) et regle de decision.
 
 Lancement (depuis Projet_Etics_BD/Projet_Etics_BD) :
   source ~/.zshrc; ~/venvs/etics/bin/streamlit run scripts/app_etics.py   puis http://localhost:8501
@@ -25,6 +26,10 @@ SCRIPTS = Path(__file__).resolve().parent
 ROOT = SCRIPTS.parent
 BD, RESULTATS, ANNOT = ROOT / "bd", ROOT / "resultats", ROOT / "annotation"
 sys.path.insert(0, str(SCRIPTS))
+import os  # noqa: E402
+# Ordre des modeles gratuits : le plus fiable d'abord ; bascule automatique si quota ou surcharge (llm_commun)
+os.environ.setdefault("ETICS_LLM_MODELS", "gemini-3-flash-preview,gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview,"
+                                          "gemma-4-26b-a4b-it")
 import analyser_pdf  # noqa: E402
 import app_style as S  # noqa: E402
 
@@ -473,6 +478,92 @@ aux jurons et non aux méthodes. Il reste une alerte qui signale des répliques 
                     unsafe_allow_html=True)
 
 
+# ======================================================================= onglet 4 : RAG
+QUESTIONS_DEMO = [
+    "Dans quel interrogatoire l'enquêteur dit-il que les coupables n'ont pas besoin d'avocat ?",
+    "Où l'enquêteur promet-il au suspect qu'il va rentrer chez lui ?",
+    "Un enquêteur menace-t-il le suspect de la peine de mort ?",
+    "Y a-t-il des propos discriminatoires de la part des enquêteurs ?",
+    "Comment l'enquêteur exagère-t-il les preuves face à Dustin Paxton ?",
+    "Dans quelle décision le juge a-t-il accordé la requête de suppression des aveux ?",
+]
+TYPE_LIBELLE = {"extrait": "Extrait de transcription", "tactique": "Tactique repérée", "fiche": "Fiche d'interrogatoire",
+                "decision": "Décision de justice"}
+
+
+@st.cache_resource(show_spinner="Chargement du moteur de recherche (une seule fois)…")
+def moteur_rag():
+    import rag
+    rag.charger()
+    return rag
+
+
+def afficher_sources(passages, sources):
+    for r in passages.itertuples():
+        cite = r.ref in sources
+        c = S.RED if cite else "#94A3B8"
+        rangs = f" · répliques {int(r.rang_debut)}-{int(r.rang_fin)}" if r.rang_debut else ""
+        st.markdown(f"""<div class="scelle" style="opacity:{1 if cite else .7}"><div class="bande" style="background:{c}"></div>
+<div class="tete"><span class="pastille" style="background:{c}">{r.ref}</span><b>{esc(TYPE_LIBELLE.get(r.type, r.type))}</b>
+ · {esc(r.doc_id)}{rangs} · proximité {r.score:.2f}<span class="num">{'CITÉ' if cite else ''}</span></div>
+<div class="just" style="white-space:pre-wrap;margin-top:6px">{esc(r.texte[:900])}</div></div>""", unsafe_allow_html=True)
+
+
+def bulle_reponse(texte):
+    t = esc(texte)
+    t = re.sub(r"\[(P\d+)\]", rf"<span class='pastille' style='background:{S.BLUE};font-size:.7rem'>\1</span>", t)
+    return f"<div style='font-size:1rem;line-height:1.55'>{t}</div>"
+
+
+def onglet_rag():
+    g, d = st.columns([3, 1], gap="large")
+    with d:
+        st.markdown("<div class='carte'><h4>Comment ça marche</h4><div style='font-size:.88rem;color:#334155'>"
+                    "1. Votre question est transformée en vecteur par un modèle local multilingue.<br>"
+                    "2. Le moteur cherche, parmi 10 853 passages (extraits, tactiques, fiches, décisions), les 8 plus "
+                    "proches par le sens.<br>3. Le LLM répond en français à partir de ces passages seulement et les cite."
+                    "<br><br><i>Pour compter ou lister tout le corpus, utilisez plutôt le Registre des affaires.</i>"
+                    "</div></div>", unsafe_allow_html=True)
+        dec, _, _ = corpus()
+        filtre = st.selectbox("Limiter à un document", ["Tout le corpus"] + sorted(dec.doc_id.tolist()) +
+                              [f"DEC{i:03d}" for i in range(1, 30)])
+        if st.button("Effacer la conversation", width="stretch"):
+            st.session_state["rag_histo"] = []
+    with g:
+        st.markdown("### Interroger le corpus")
+        st.caption("Posez une question en français ; les réponses citent les passages des interrogatoires.")
+        choix = st.pills("Questions de démonstration", QUESTIONS_DEMO, selection_mode="single", key="rag_pills",
+                         label_visibility="collapsed")
+        histo = st.session_state.setdefault("rag_histo", [])
+        question = st.chat_input("Ex. : où l'enquêteur refuse-t-il un avocat ?")
+        if choix and st.session_state.get("rag_dernier_pill") != choix:
+            st.session_state["rag_dernier_pill"] = choix
+            question = choix
+        for h in histo:
+            with st.chat_message("user", avatar=":material/person:"):
+                st.markdown(esc(h["q"]))
+            with st.chat_message("assistant", avatar=":material/local_police:"):
+                st.markdown(bulle_reponse(h["r"]), unsafe_allow_html=True)
+                with st.expander(f"Sources ({len(h['p'])} passages, {len(h['s'])} cités)"):
+                    afficher_sources(h["p"], h["s"])
+        if question:
+            with st.chat_message("user", avatar=":material/person:"):
+                st.markdown(esc(question))
+            with st.chat_message("assistant", avatar=":material/local_police:"):
+                with st.spinner("Recherche dans le corpus puis rédaction de la réponse…"):
+                    try:
+                        rag = moteur_rag()
+                        rep, passages, sources = rag.repondre(
+                            question, doc_id=None if filtre == "Tout le corpus" else filtre)
+                    except Exception as e:  # quota ou surcharge du LLM
+                        st.error(f"La réponse n'a pas pu être rédigée : {e}")
+                        return
+                st.markdown(bulle_reponse(rep), unsafe_allow_html=True)
+                with st.expander(f"Sources ({len(passages)} passages, {len(sources)} cités)", expanded=True):
+                    afficher_sources(passages, sources)
+            histo.append({"q": question, "r": rep, "p": passages, "s": sources})
+
+
 # ======================================================================= page
 dec_, _, _ = corpus()
 st.markdown(S.hero("Des transcriptions brutes au verdict expliqué : le système repère, dans les paroles des enquêteurs, "
@@ -491,11 +582,13 @@ with st.sidebar:
     st.markdown("\n".join(f"- {v}" for v in CATEGORIES.values()))
     st.caption("Un verdict « toxique » est un signal éthique, pas une décision juridique.")
 
-t1, t2, t3 = st.tabs(["Analyser un dossier", "Registre des affaires", "Fiabilité"])
+t1, t2, t4, t3 = st.tabs(["Analyser un dossier", "Registre des affaires", "Interroger le corpus", "Fiabilité"])
 with t1:
     onglet_analyse()
 with t2:
     onglet_corpus()
+with t4:
+    onglet_rag()
 with t3:
     onglet_fiabilite()
 st.markdown("<div class='pied'>PROJET ETICS · GROUPE P02 · M2 EID2 · DES DONNÉES NON STRUCTURÉES VERS LES DONNÉES "
