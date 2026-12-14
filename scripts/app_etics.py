@@ -35,6 +35,8 @@ try:
 except Exception:  # pas de fichier de secrets en local : la cle vient de ~/.zshrc
     pass
 # Ordre des modeles gratuits : le plus fiable d'abord ; bascule automatique si quota ou surcharge (llm_commun)
+os.environ.setdefault("ETICS_LLM_ESSAIS", "5")         # dans l'app : abandonner vite plutot que bloquer
+os.environ.setdefault("ETICS_LLM_ATTENTE_MAX", "8")
 os.environ.setdefault("ETICS_LLM_MODELS", "gemini-3-flash-preview,gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview,"
                                           "gemma-4-26b-a4b-it")
 import analyser_pdf  # noqa: E402

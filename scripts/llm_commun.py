@@ -35,7 +35,7 @@ _dernier_appel = 0.0
 
 def client():
     if not os.environ.get("GEMINI_API_KEY"):
-        sys.exit("GEMINI_API_KEY absente. Dans le terminal : export GEMINI_API_KEY=... (cle Google AI Studio)")
+        raise RuntimeError("GEMINI_API_KEY absente (en local : export GEMINI_API_KEY=... ; en ligne : secrets de l'hebergeur)")
     from openai import OpenAI
     return OpenAI(api_key=os.environ["GEMINI_API_KEY"], base_url=GEMINI_URL)
 
@@ -70,7 +70,9 @@ def ask_json(cli, system, user):
     global _dernier_appel, _courant
     verifier_modele()
     quota_suite = 0
-    for attempt in range(8):
+    essais = int(os.environ.get("ETICS_LLM_ESSAIS", "8"))        # l'app web en met moins : reponse rapide
+    attente_max = float(os.environ.get("ETICS_LLM_ATTENTE_MAX", "1e9"))
+    for attempt in range(essais):
         attente = PAUSE - (time.time() - _dernier_appel)
         if attente > 0:
             time.sleep(attente)
@@ -92,8 +94,8 @@ def ask_json(cli, system, user):
                 continue
             wait = 30 * 2 ** attempt if quota else (3 if surcharge else 2 * 2 ** attempt)
             print(f"  erreur LLM ({type(e).__name__}: {str(e)[:200]}) - nouvel essai dans {wait}s")
-            time.sleep(wait)
-    raise RuntimeError("LLM indisponible apres 8 essais (quota du jour atteint ?) : relancer plus tard, "
+            time.sleep(min(wait, attente_max))
+    raise RuntimeError(f"LLM indisponible apres {essais} essais (quota du jour atteint ?) : relancer plus tard, "
                        "le script reprend la ou il s'est arrete.")
 
 
