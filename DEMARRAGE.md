@@ -2,6 +2,20 @@
 
 À faire dans l'ordre, 15 minutes avant de passer devant le prof. Chaque étape dit ce qu'on doit voir. Si on le voit, on passe à la suivante.
 
+## Lancement en une commande
+
+Le script `lancer_demo.sh` fait les étapes 1, 2 et 4 tout seul : il vérifie la clé Gemini, ouvre Docker, démarre Oracle et attend qu'il soit prêt, vérifie les fichiers, puis lance l'application et l'ouvre dans le navigateur. Il marche depuis n'importe quel dossier :
+
+```bash
+~/Downloads/EI2D/DBA/ETICS\ V2/Projet_Etics_BD/Projet_Etics_BD/lancer_demo.sh --documents
+```
+
+`--documents` ouvre aussi la présentation, le PDF INT010 et SQL Developer. `--sans-oracle` lance l'application sans Oracle. Ctrl+C arrête l'application.
+
+Il reste à faire à la main : l'étape 3 (SQL Developer), les tests des étapes 5 et 6, et l'étape 7 (Talend, Power BI).
+
+Le détail de chaque étape, si on préfère tout faire à la main :
+
 Toutes les commandes se tapent dans le Terminal, depuis le dossier du projet :
 
 ```bash
