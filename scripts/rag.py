@@ -45,7 +45,8 @@ def charger():
         from sentence_transformers import SentenceTransformer
         _cache["p"] = pd.read_csv(RAG / "passages.csv")
         _cache["e"] = np.load(RAG / "embeddings.npy").astype(np.float32)
-        _cache["m"] = SentenceTransformer(MODELE, device="mps")
+        import torch
+        _cache["m"] = SentenceTransformer(MODELE, device="mps" if torch.backends.mps.is_available() else "cpu")
     return _cache["p"], _cache["e"], _cache["m"]
 
 

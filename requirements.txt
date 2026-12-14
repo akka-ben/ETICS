@@ -1,0 +1,13 @@
+# Dependances de l'application en ligne (Streamlit Community Cloud).
+# PyTorch en version CPU : bien plus leger que la version CUDA par defaut.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+streamlit==1.68.0
+pandas==3.1.2
+altair==6.3.0
+numpy
+pymupdf==2.2
+openai==3.62.2
+detoxify==0.5.4
+transformers==5.25.1
+sentence-transformers==6.3.0

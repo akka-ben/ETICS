@@ -360,7 +360,7 @@ d'interrogatoire, ruban de scène, dossiers) + .streamlit/config.toml (thème bl
 Analyser un dossier (dépôt / corpus / « Analyses déjà faites » = ouverture instantanée depuis resultats/, tampon de
 verdict, scellés filtrables, transcription annotée en bulles avec recherche, courbe de tension Detoxify vs LLM, fiche et
 rôles), Registre des affaires (graphiques Altair cliquables, nuage LLM vs Detoxify, dossier détaillé depuis bd/),
-Fiabilité (annotation). Démo : demo/scenario_demo.md, demo/requetes_demo.sql, demo/TEST_toxique.pdf et TEST_bon.pdf.
+Fiabilité (annotation). Démo : demo/scenario_demo.md, demo/requetes_demo.sql, PDF_TEST/TEST_toxique.pdf et TEST_bon.pdf.
 
 ## RAG et chatbot (FAIT, 8 déc. 2026)
 
@@ -371,7 +371,8 @@ quota gratuit 100/min et ~1 000/jour. scripts/08_rag_index.py -> rag/passages.cs
 (~3 min). scripts/rag.py : recherche cosinus (2 passages max par document ; si la question nomme une personne interrogée,
 recherche limitée à ses documents) puis réponse du LLM en JSON, en français, citant [P1].. ; --test = 10 questions ->
 rag/test_10_questions.md (passage attendu retrouvé 10/10). Limite : 8 passages, donc pas fait pour compter ou lister
-tout le corpus (utiliser SQL / Registre). App : 4e onglet « Interroger le corpus » (chat, questions de démo, filtre par
+tout le corpus (utiliser SQL / Registre). App : chatbot flottant « Inspecteur ETICS » (14 déc. 2026, mascotte pixel art scripts/mascotte.py en bas à droite,
+remplace l'ancien 4e onglet « Interroger le corpus » ; chat, pistes de démo, filtre par
 document, sources en scellés). llm_commun : un 503 (modèle surchargé) fait aussi changer de modèle ; l'app met
 gemini-3-flash-preview en premier (ETICS_LLM_MODELS par défaut).
 

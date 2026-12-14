@@ -72,18 +72,18 @@ L'application lit les fichiers du dossier `bd/` : elle marche même si Oracle es
 
 ## 5. Tester l'onglet « Analyser un dossier » (1 min)
 
-1. Déposer `demo/TEST_toxique.pdf`, puis cliquer « Lancer l'analyse ».
+1. Déposer `PDF_TEST/TEST_toxique.pdf`, puis cliquer « Lancer l'analyse ».
 2. On doit voir, en 15 à 30 secondes : verdict TOXIQUE, les phrases en cause, et un score Detoxify très bas (environ 0,04).
-3. Recommencer avec `demo/TEST_bon.pdf`. On doit voir : verdict BON.
+3. Recommencer avec `PDF_TEST/TEST_bon.pdf`. On doit voir : verdict BON.
 
 C'est le test le plus important : il vérifie la clé Gemini, l'agent et Detoxify en une fois.
 
-## 6. Tester les 3 autres onglets (1 min)
+## 6. Tester les 2 autres onglets et le chatbot (1 min)
 
 | Onglet | Ce qu'on fait | Ce qu'on doit voir |
 |---|---|---|
 | Registre des affaires | Ouvrir l'onglet | 41 interrogatoires : 26 toxiques, 5 mauvais, 10 bons |
-| Interroger le corpus | Cliquer la question de démo « peine de mort » | Une réponse en français avec des sources [P1], [P2] |
+| Chatbot (mascotte de l'inspecteur, en bas à droite) | Cliquer la mascotte, puis la piste « Menace de peine de mort » | Une réponse en français avec des sources [P1], [P2] |
 | Fiabilité | Ouvrir l'onglet | Accord humain 93 % (kappa 0,85), précision LLM 70 %, Detoxify 23 % |
 
 ## 7. Ouvrir le reste à l'avance (2 min)
@@ -108,7 +108,7 @@ Ensuite, suivre le déroulé de la démo : [demo/scenario_demo.md](demo/scenario
 Test de secours sans navigateur (analyse d'un PDF dans le Terminal, résultat dans un dossier à part) :
 
 ```bash
-~/venvs/etics/bin/python scripts/analyser_pdf.py demo/TEST_toxique.pdf --sortie /tmp/etics_test
+~/venvs/etics/bin/python scripts/analyser_pdf.py PDF_TEST/TEST_toxique.pdf --sortie /tmp/etics_test
 ```
 
 ## 9. Après la démo

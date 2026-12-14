@@ -5,8 +5,9 @@ Onglet 1 « Analyser un dossier » : deposer un PDF, en choisir un du corpus, ou
                                    -> analyser_pdf.analyser() -> verdict (tampon), scelles (tactiques), transcription annotee,
                                    courbe de tension, roles, fiche.
 Onglet 2 « Registre des affaires » : les 41 interrogatoires du corpus (bd/), graphiques interactifs, dossier detaille.
-Onglet 3 « Interroger le corpus » : RAG (scripts/rag.py), questions en francais, reponses sourcees.
-Onglet 4 « Fiabilite » : resultats de l'annotation humaine (kappa, precision, rappel) et regle de decision.
+Onglet 3 « Fiabilite » : resultats de l'annotation humaine (kappa, precision, rappel) et regle de decision.
+Chatbot « Inspecteur ETICS » (mascotte en bas a droite, sur toutes les pages) : RAG (scripts/rag.py), questions en
+francais, reponses sourcees. Mascotte en pixel art : scripts/mascotte.py.
 
 Lancement (depuis Projet_Etics_BD/Projet_Etics_BD) :
   source ~/.zshrc; ~/venvs/etics/bin/streamlit run scripts/app_etics.py   puis http://localhost:8501
@@ -27,11 +28,18 @@ ROOT = SCRIPTS.parent
 BD, RESULTATS, ANNOT = ROOT / "bd", ROOT / "resultats", ROOT / "annotation"
 sys.path.insert(0, str(SCRIPTS))
 import os  # noqa: E402
+# En ligne (Streamlit Community Cloud) : la cle Gemini vient des « secrets » de l'hebergeur, jamais du depot
+try:
+    if "GEMINI_API_KEY" in st.secrets:
+        os.environ.setdefault("GEMINI_API_KEY", st.secrets["GEMINI_API_KEY"])
+except Exception:  # pas de fichier de secrets en local : la cle vient de ~/.zshrc
+    pass
 # Ordre des modeles gratuits : le plus fiable d'abord ; bascule automatique si quota ou surcharge (llm_commun)
 os.environ.setdefault("ETICS_LLM_MODELS", "gemini-3-flash-preview,gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview,"
                                           "gemma-4-26b-a4b-it")
 import analyser_pdf  # noqa: E402
 import app_style as S  # noqa: E402
+import mascotte  # noqa: E402
 
 CATEGORIES = {
     "menace": "Menace", "fausse_promesse": "Fausse promesse", "affirmation_preuves": "Bluff sur les preuves",
@@ -288,7 +296,10 @@ def onglet_analyse():
         st.markdown("Déposez la transcription d'un interrogatoire (PDF, en anglais). L'unité lit le document, identifie "
                     "l'enquêteur et la personne interrogée, puis recherche les méthodes contraires à l'éthique : menaces, "
                     "fausses promesses, droits refusés, pressions.")
-        source = st.segmented_control("Source", ["Déposer un PDF", "Corpus (41 dossiers)", "Analyses déjà faites"],
+        sources = ["Déposer un PDF", "Corpus (41 dossiers)", "Analyses déjà faites"]
+        if not (ROOT / "documents" / "pdf" / "interrogatoire").exists():  # en ligne : PDF du corpus absents du depot
+            sources.remove("Corpus (41 dossiers)")
+        source = st.segmented_control("Source", sources,
                                       default="Déposer un PDF", label_visibility="collapsed")
         pdf, ancienne = None, None
         if source == "Déposer un PDF":
@@ -451,11 +462,12 @@ def onglet_fiabilite():
         df = pd.DataFrame([("LLM", "Précision", e["llm_p"]), ("LLM", "Rappel", e["llm_r"]),
                            ("Detoxify", "Précision", e["det_p"]), ("Detoxify", "Rappel", e["det_r"])],
                           columns=["outil", "mesure", "valeur"])
+        df["barre"] = df.mesure + " · " + df.outil
         st.altair_chart(alt.Chart(df).mark_bar(cornerRadiusEnd=4).encode(
             x=alt.X("valeur:Q", scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format="%"), title=None),
-            y=alt.Y("outil:N", title=None), row=alt.Row("mesure:N", title=None),
+            y=alt.Y("barre:N", title=None, sort=list(df.barre)),
             color=alt.Color("outil:N", legend=None, scale=alt.Scale(domain=["LLM", "Detoxify"], range=[S.BLUE, "#94A3B8"])),
-            tooltip=["outil", "mesure", alt.Tooltip("valeur:Q", format=".0%")]).properties(height=70),
+            tooltip=["outil", "mesure", alt.Tooltip("valeur:Q", format=".0%")]).properties(height=170),
             width="stretch")
         g3 = pd.DataFrame({"gravité": ["1", "2", "3"], "précision": [e["g1"], e["g2"], e["g3"]]})
         st.altair_chart(alt.Chart(g3).mark_bar(cornerRadiusEnd=4).encode(
@@ -478,7 +490,7 @@ aux jurons et non aux méthodes. Il reste une alerte qui signale des répliques 
                     unsafe_allow_html=True)
 
 
-# ======================================================================= onglet 4 : RAG
+# ======================================================================= chatbot RAG
 QUESTIONS_DEMO = [
     "Dans quel interrogatoire l'enquêteur dit-il que les coupables n'ont pas besoin d'avocat ?",
     "Où l'enquêteur promet-il au suspect qu'il va rentrer chez lui ?",
@@ -498,7 +510,7 @@ def moteur_rag():
     return rag
 
 
-def afficher_sources(passages, sources):
+def afficher_sources(passages, sources, court=False):
     for r in passages.itertuples():
         cite = r.ref in sources
         c = S.RED if cite else "#94A3B8"
@@ -506,62 +518,142 @@ def afficher_sources(passages, sources):
         st.markdown(f"""<div class="scelle" style="opacity:{1 if cite else .7}"><div class="bande" style="background:{c}"></div>
 <div class="tete"><span class="pastille" style="background:{c}">{r.ref}</span><b>{esc(TYPE_LIBELLE.get(r.type, r.type))}</b>
  · {esc(r.doc_id)}{rangs} · proximité {r.score:.2f}<span class="num">{'CITÉ' if cite else ''}</span></div>
-<div class="just" style="white-space:pre-wrap;margin-top:6px">{esc(r.texte[:900])}</div></div>""", unsafe_allow_html=True)
+<div class="just" style="white-space:pre-wrap;margin-top:6px">{esc(r.texte[:300 if court else 900])}</div></div>""", unsafe_allow_html=True)
 
 
 def bulle_reponse(texte):
     t = esc(texte)
-    t = re.sub(r"\[(P\d+)\]", rf"<span class='pastille' style='background:{S.BLUE};font-size:.7rem'>\1</span>", t)
+    pastille = rf"<span class='pastille' style='background:{S.BLUE};font-size:.7rem'>\1</span>"
+    t = re.sub(r"\[((?:P\d+)(?:\s*,\s*P\d+)*)\]",
+               lambda m: " ".join(re.sub(r"(P\d+)", pastille, x.strip()) for x in m.group(1).split(",")), t)
     return f"<div style='font-size:1rem;line-height:1.55'>{t}</div>"
 
 
-def onglet_rag():
-    g, d = st.columns([3, 1], gap="large")
-    with d:
-        st.markdown("<div class='carte'><h4>Comment ça marche</h4><div style='font-size:.88rem;color:#334155'>"
-                    "1. Votre question est transformée en vecteur par un modèle local multilingue.<br>"
-                    "2. Le moteur cherche, parmi 10 853 passages (extraits, tactiques, fiches, décisions), les 8 plus "
-                    "proches par le sens.<br>3. Le LLM répond en français à partir de ces passages seulement et les cite."
-                    "<br><br><i>Pour compter ou lister tout le corpus, utilisez plutôt le Registre des affaires.</i>"
-                    "</div></div>", unsafe_allow_html=True)
-        dec, _, _ = corpus()
-        filtre = st.selectbox("Limiter à un document", ["Tout le corpus"] + sorted(dec.doc_id.tolist()) +
-                              [f"DEC{i:03d}" for i in range(1, 30)])
-        if st.button("Effacer la conversation", width="stretch"):
-            st.session_state["rag_histo"] = []
-    with g:
-        st.markdown("### Interroger le corpus")
-        st.caption("Posez une question en français ; les réponses citent les passages des interrogatoires.")
-        choix = st.pills("Questions de démonstration", QUESTIONS_DEMO, selection_mode="single", key="rag_pills",
-                         label_visibility="collapsed")
-        histo = st.session_state.setdefault("rag_histo", [])
-        question = st.chat_input("Ex. : où l'enquêteur refuse-t-il un avocat ?")
-        if choix and st.session_state.get("rag_dernier_pill") != choix:
-            st.session_state["rag_dernier_pill"] = choix
-            question = choix
-        for h in histo:
-            with st.chat_message("user", avatar=":material/person:"):
-                st.markdown(esc(h["q"]))
-            with st.chat_message("assistant", avatar=":material/local_police:"):
-                st.markdown(bulle_reponse(h["r"]), unsafe_allow_html=True)
-                with st.expander(f"Sources ({len(h['p'])} passages, {len(h['s'])} cités)"):
-                    afficher_sources(h["p"], h["s"])
-        if question:
-            with st.chat_message("user", avatar=":material/person:"):
-                st.markdown(esc(question))
-            with st.chat_message("assistant", avatar=":material/local_police:"):
-                with st.spinner("Recherche dans le corpus puis rédaction de la réponse…"):
-                    try:
-                        rag = moteur_rag()
-                        rep, passages, sources = rag.repondre(
-                            question, doc_id=None if filtre == "Tout le corpus" else filtre)
-                    except Exception as e:  # quota ou surcharge du LLM
-                        st.error(f"La réponse n'a pas pu être rédigée : {e}")
-                        return
-                st.markdown(bulle_reponse(rep), unsafe_allow_html=True)
-                with st.expander(f"Sources ({len(passages)} passages, {len(sources)} cités)", expanded=True):
-                    afficher_sources(passages, sources)
-            histo.append({"q": question, "r": rep, "p": passages, "s": sources})
+MASCOTTE = mascotte.data_uri()
+MASCOTTE_PETITE = mascotte.data_uri(2)
+NOMS_DEMO = ["Avocat refusé ?", "Promesse de rentrer chez soi", "Menace de peine de mort", "Propos discriminatoires",
+             "Bluff face à Dustin Paxton", "Aveux écartés par un juge"]
+
+CSS_CHAT = f"""<style>
+@keyframes flotte {{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-7px)}}}}
+@keyframes apparait {{from{{opacity:0;transform:translateY(12px) scale(.97)}}to{{opacity:1;transform:none}}}}
+@keyframes vague {{0%,100%{{transform:rotate(0)}}20%{{transform:rotate(-4deg)}}40%{{transform:rotate(3deg)}}}}
+.st-key-chat_lanceur {{position:fixed; right:26px; bottom:18px; z-index:1000; width:auto !important;}}
+.st-key-chat_bouton button {{width:112px; height:112px; border:none !important; background:url("{MASCOTTE}") no-repeat
+  center/contain !important; box-shadow:none !important; font-size:0 !important; color:transparent !important;
+  animation:flotte 3.2s ease-in-out infinite; filter:drop-shadow(0 8px 10px rgba(20,33,61,.35)); cursor:pointer;}}
+.st-key-chat_bouton button:hover {{animation:vague .9s ease-in-out; transform:scale(1.06);}}
+.st-key-chat_bouton button:focus:not(:active) {{border:none !important;}}
+.chat-bulle {{position:fixed; right:146px; bottom:92px; z-index:1000; background:#fff; color:#14213D;
+  border:2px solid #14213D; border-radius:16px 16px 4px 16px; padding:9px 14px; font-size:.9rem; line-height:1.3;
+  box-shadow:4px 4px 0 #14213D; animation:apparait .5s ease-out both; max-width:230px;}}
+.chat-bulle b {{color:#C8102E;}}
+.st-key-chat_panneau {{position:fixed; right:26px; bottom:142px; z-index:1001; width:430px !important;
+  max-width:calc(100vw - 40px); background:#fff; border-radius:18px; border:2px solid #14213D;
+  box-shadow:0 18px 48px rgba(20,33,61,.35); padding:0 14px 12px; gap:.55rem; animation:apparait .25s ease-out both;
+  max-height:calc(100vh - 160px); overflow:hidden; flex-wrap:nowrap;}}
+.st-key-chat_panneau > div {{flex-shrink:0;}}
+.st-key-chat_panneau > div:has(.st-key-chat_fil) {{flex-shrink:1; min-height:0; display:flex;}}
+.chat-tete {{margin:0 -14px; padding:12px 16px; background:#14213D; color:#fff; border-radius:16px 16px 0 0;
+  display:flex; align-items:center; gap:12px; background-image:repeating-linear-gradient(135deg,#14213D 0 14px,#1a2a4d 14px 28px);}}
+.chat-tete img {{width:48px; height:48px; image-rendering:pixelated; background:#F3F5F9; border-radius:12px; padding:3px;}}
+.chat-tete .nom {{font-family:Oswald, sans-serif; letter-spacing:.06em; font-size:1.05rem;}}
+.chat-tete .etat {{font-size:.76rem; color:#CBD5E1;}}
+.chat-tete .etat:before {{content:""; display:inline-block; width:8px; height:8px; border-radius:50%; background:#22C55E;
+  margin-right:6px; box-shadow:0 0 0 3px rgba(34,197,94,.25);}}
+.st-key-chat_fermer {{position:absolute; top:14px; right:12px; z-index:2;}}
+.st-key-chat_fermer button {{background:transparent !important; color:#fff !important; border:1px solid #fff5 !important;}}
+.st-key-chat_fil {{background:#F3F5F9; border-radius:12px; flex:1 1 auto; height:auto !important;
+  max-height:360px; min-height:120px; overflow-y:auto;}}
+.st-key-chat_panneau [data-testid="stChatMessage"] {{padding:.4rem .5rem; font-size:.9rem;}}
+.st-key-chat_panneau .scelle .just {{font-size:.8rem;}}
+.chat-accueil {{background:#fff; border:1px solid #E2E8F0; border-left:4px solid #C8102E; border-radius:10px;
+  padding:10px 12px; font-size:.88rem; color:#1F2937;}}
+[data-testid="stMainBlockContainer"] {{padding-bottom:140px;}}
+.st-key-chat_panneau [data-testid="stHorizontalBlock"] {{flex-wrap:nowrap !important;}}
+.st-key-chat_panneau [data-testid="stHorizontalBlock"] > div {{min-width:0 !important;}}
+@media (max-width:640px) {{
+  .chat-bulle {{display:none;}}
+  .st-key-chat_lanceur {{right:12px; bottom:12px;}}
+  .st-key-chat_bouton button {{width:76px; height:76px;}}
+  .st-key-chat_panneau {{left:8px; right:8px; bottom:96px; width:auto !important; max-width:none;
+    max-height:calc(100dvh - 110px); padding:0 10px 10px;}}
+  .chat-tete {{margin:0 -10px; padding:10px 12px;}}
+  .chat-tete img {{width:40px; height:40px;}}
+  .st-key-chat_fermer {{top:16px; right:10px;}}
+  .st-key-chat_fermer button p {{display:none;}}
+  .chat-tete .etat {{padding-right:44px;}}
+  .st-key-chat_fil {{max-height:none;}}
+  [data-testid="stMainBlockContainer"] {{padding-bottom:110px;}}
+}}
+</style>"""
+
+
+def bascule_chat():
+    st.session_state["chat_ouvert"] = not st.session_state.get("chat_ouvert", False)
+
+
+def chatbot_flottant():
+    """Chatbot RAG en bas a droite de la page : la mascotte ouvre une fenetre de discussion."""
+    st.markdown(CSS_CHAT, unsafe_allow_html=True)
+    ouvert = st.session_state.get("chat_ouvert", False)
+    if ouvert:
+        with st.container(key="chat_panneau"):
+            st.markdown(f"""<div class="chat-tete"><img src="{MASCOTTE_PETITE}" alt="">
+<div><div class="nom">INSPECTEUR ETICS</div><div class="etat">en service · fouille les 70 PDF du corpus</div></div></div>""",
+                        unsafe_allow_html=True)
+            st.button("Fermer", icon=":material/close:", key="chat_fermer", on_click=bascule_chat)
+            dec, _, _ = corpus()
+            histo = st.session_state.setdefault("rag_histo", [])
+            cf, cn = st.columns([3, 2], vertical_alignment="center")
+            filtre = cf.selectbox("Dossier", ["Tout le corpus"] + sorted(dec.doc_id.tolist()) +
+                                  [f"DEC{i:03d}" for i in range(1, 30)], key="chat_filtre", label_visibility="collapsed")
+            if cn.button("Nouvelle enquête", icon=":material/restart_alt:", key="chat_effacer", type="tertiary",
+                         disabled=not histo):
+                st.session_state["rag_histo"] = []
+                st.session_state.pop("chat_pills", None)
+                st.rerun()
+            fil = st.container(height=340, key="chat_fil")
+            question = st.chat_input("Votre question…", key="chat_question")
+            with fil:
+                with st.chat_message("assistant", avatar=MASCOTTE_PETITE):
+                    st.markdown("<div class='chat-accueil'>Bonjour, je suis l'<b>inspecteur ETICS</b>. Je fouille les "
+                                "41 interrogatoires et les 29 décisions de justice, puis je réponds en français en citant "
+                                "mes pièces [P1], [P2]…</div>", unsafe_allow_html=True)
+                    if not histo:
+                        choix = st.pills("Pistes", NOMS_DEMO, selection_mode="single", key="chat_pills",
+                                         label_visibility="collapsed")
+                        if choix:
+                            question = QUESTIONS_DEMO[NOMS_DEMO.index(choix)]
+                for h in histo:
+                    with st.chat_message("user", avatar=":material/person:"):
+                        st.markdown(esc(h["q"]))
+                    with st.chat_message("assistant", avatar=MASCOTTE_PETITE):
+                        st.markdown(bulle_reponse(h["r"]), unsafe_allow_html=True)
+                        with st.expander(f"Pièces ({len(h['s'])} citées sur {len(h['p'])})"):
+                            afficher_sources(h["p"], h["s"], court=True)
+                if question:
+                    with st.chat_message("user", avatar=":material/person:"):
+                        st.markdown(esc(question))
+                    with st.chat_message("assistant", avatar=MASCOTTE_PETITE):
+                        with st.spinner("L'inspecteur fouille les dossiers…"):
+                            try:
+                                rag = moteur_rag()
+                                rep, passages, sources = rag.repondre(
+                                    question, doc_id=None if filtre == "Tout le corpus" else filtre)
+                            except Exception as e:  # quota ou surcharge du LLM
+                                st.error(f"Enquête interrompue : {e}")
+                                return
+                        st.markdown(bulle_reponse(rep), unsafe_allow_html=True)
+                        with st.expander(f"Pièces ({len(sources)} citées sur {len(passages)})"):
+                            afficher_sources(passages, sources, court=True)
+                    histo.append({"q": question, "r": rep, "p": passages, "s": sources})
+    else:
+        st.markdown("<div class='chat-bulle'>Une question sur les dossiers ?<br><b>Je mène l'enquête.</b></div>",
+                    unsafe_allow_html=True)
+    with st.container(key="chat_lanceur"):
+        st.button("Inspecteur ETICS", key="chat_bouton", on_click=bascule_chat,
+                  help="Fermer l'inspecteur" if ouvert else "Interroger le corpus avec l'inspecteur ETICS")
 
 
 # ======================================================================= page
@@ -582,14 +674,13 @@ with st.sidebar:
     st.markdown("\n".join(f"- {v}" for v in CATEGORIES.values()))
     st.caption("Un verdict « toxique » est un signal éthique, pas une décision juridique.")
 
-t1, t2, t4, t3 = st.tabs(["Analyser un dossier", "Registre des affaires", "Interroger le corpus", "Fiabilité"])
+t1, t2, t3 = st.tabs(["Analyser un dossier", "Registre des affaires", "Fiabilité"])
 with t1:
     onglet_analyse()
 with t2:
     onglet_corpus()
-with t4:
-    onglet_rag()
 with t3:
     onglet_fiabilite()
 st.markdown("<div class='pied'>PROJET ETICS · GROUPE P02 · M2 EID2 · DES DONNÉES NON STRUCTURÉES VERS LES DONNÉES "
             "STRUCTURÉES</div>", unsafe_allow_html=True)
+chatbot_flottant()

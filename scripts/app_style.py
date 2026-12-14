@@ -104,6 +104,14 @@ div[data-testid="stMetricValue"] {{ font-family:'Oswald'; color:{NAVY}; }}
   text-transform:uppercase; padding:.55rem 1.6rem; }}
 .stButton>button[kind="primary"]:hover {{ background:#B91C1C; border-color:#B91C1C; }}
 .pied {{ text-align:center; color:#94A3B8; font-size:.78rem; margin:28px 0 10px 0; letter-spacing:.06em; }}
+@media (max-width: 640px) {{
+  .etics-hero h1 {{ font-size:1.45rem; }}
+  .etiquettes {{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }}
+  .etiquette {{ padding:6px 8px 6px 20px; }}
+  .etiquette b {{ font-size:1.25rem; }}
+  .etiquette span {{ font-size:.66rem; letter-spacing:.04em; }}
+  .tampon {{ font-size:2.2rem !important; padding:4px 14px; }}
+}}
 </style>
 """
 

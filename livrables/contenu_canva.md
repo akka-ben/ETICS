@@ -179,7 +179,7 @@ Captures d'écran de l'application à faire (http://localhost:8501) pour la diap
   - le tampon TOXIQUE sur le dossier INT030 ;
   - les pièces à conviction ;
   - la transcription annotée.
-- Test en direct sur un PDF jamais vu (`demo/TEST_toxique.pdf`) : TOXIQUE, alors que Detoxify ne donne que 0,04.
+- Test en direct sur un PDF jamais vu (`PDF_TEST/TEST_toxique.pdf`) : TOXIQUE, alors que Detoxify ne donne que 0,04.
 - Phrase à dire : « Un filtre de mots ne voit rien, notre LLM comprend la menace. »
 
 ### 18. Le LLM validé par 2 annotateurs

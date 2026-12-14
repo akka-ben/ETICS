@@ -84,7 +84,7 @@ fi
 
 # 4. Fichiers de la demo
 manque=0
-for f in bd/decision_finale.csv bd/repliques.csv rag/embeddings.npy demo/TEST_toxique.pdf demo/TEST_bon.pdf; do
+for f in bd/decision_finale.csv bd/repliques.csv rag/embeddings.npy PDF_TEST/TEST_toxique.pdf PDF_TEST/TEST_bon.pdf; do
   [[ -f $f ]] || { ko "Fichier manquant : $f"; manque=1; }
 done
 (( manque )) || ok "Donnees et PDF de test presents"
@@ -94,7 +94,8 @@ if (( DOCUMENTS )); then
   [[ -f livrables/ETICS_presentation_finale.pdf ]] && open livrables/ETICS_presentation_finale.pdf
   [[ -f documents/pdf/interrogatoire/INT010.pdf ]] && open documents/pdf/interrogatoire/INT010.pdf
   [[ -d /Applications/SQLDeveloper.app ]] && open -a SQLDeveloper
-  ok "Presentation, INT010.pdf et SQL Developer ouverts (requetes : demo/requetes_demo.sql)"
+  open PDF_TEST
+  ok "Presentation, INT010.pdf, dossier PDF_TEST et SQL Developer ouverts (requetes : demo/requetes_demo.sql)"
 fi
 
 # 6. Application Streamlit
@@ -106,7 +107,7 @@ fi
 
 echo
 ok "Lancement de l'application : http://localhost:$PORT  (Ctrl+C pour arreter)"
-echo "Test rapide : onglet 'Analyser un dossier', deposer demo/TEST_toxique.pdf -> TOXIQUE"
+echo "Test rapide : onglet 'Analyser un dossier', deposer PDF_TEST/TEST_toxique.pdf -> TOXIQUE"
 echo
 ( sleep 4; open "http://localhost:$PORT" ) &
-HF_HUB_OFFLINE=1 exec $ST run scripts/app_etics.py --server.port $PORT --server.headless true
+HF_HUB_OFFLINE=1 exec $ST run --server.port $PORT --server.headless true scripts/app_etics.py
