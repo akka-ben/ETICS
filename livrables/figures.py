@@ -11,8 +11,8 @@ from matplotlib.patches import FancyBboxPatch
 ROOT = Path(__file__).resolve().parent.parent
 BD, FIG = ROOT / "bd", ROOT / "livrables" / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
-BLEU, VERT, OCRE, ROUGE, GRIS = "#1E3A5F", "#1f7a4d", "#b7791f", "#c53030", "#8a94a6"
-plt.rcParams.update({"font.family": "Helvetica", "font.size": 11, "axes.spines.top": False,
+NUIT, BLEU, VERT, OCRE, ROUGE, GRIS = "#0A1A33", "#1D4ED8", "#15803D", "#B45309", "#DC2626", "#94A3B8"
+plt.rcParams.update({"font.family": "Arial", "font.size": 11, "axes.spines.top": False,
                      "axes.spines.right": False})
 
 dec = pd.read_csv(BD / "decision_finale.csv")
@@ -99,11 +99,11 @@ for i, (t, s) in enumerate(etapes):
     x = i * 1.55 + 0.05
     llm = "LLM" in t
     ax.add_patch(FancyBboxPatch((x, 0.12), 1.3, 0.95, boxstyle="round,pad=0.02",
-                                fc="#e8eef6" if llm else "#f4f5f7", ec=BLEU, lw=1.6 if llm else 0.8))
-    ax.text(x + 0.65, 0.82, t, ha="center", va="center", fontweight="bold", fontsize=10, color=BLEU)
+                                fc="#E3EAFB" if llm else "#EEF1F5", ec=BLEU if llm else NUIT, lw=1.6 if llm else 0.8))
+    ax.text(x + 0.65, 0.82, t, ha="center", va="center", fontweight="bold", fontsize=10, color=NUIT)
     ax.text(x + 0.65, 0.42, s, ha="center", va="center", fontsize=8.5)
     if i < len(etapes) - 1:
-        ax.annotate("", xy=(x + 1.53, 0.6), xytext=(x + 1.36, 0.6), arrowprops=dict(arrowstyle="->", color=BLEU))
+        ax.annotate("", xy=(x + 1.53, 0.6), xytext=(x + 1.36, 0.6), arrowprops=dict(arrowstyle="->", color=ROUGE))
 fig.tight_layout()
 fig.savefig(FIG / "chaine.png", dpi=200)
 plt.close(fig)
